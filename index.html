@@ -1,0 +1,1938 @@
+<!DOCTYPE html><html lang='ja'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>芋づる式検索 — 調査ボード</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Hiragino Sans','Noto Sans JP',sans-serif;background:#f3efe7;color:#1c1a17}
+.layout{display:flex;min-height:100vh}
+aside{width:260px;flex:0 0 260px;background:#1c1a17;color:#f3efe7;padding:1.2rem 1rem;position:sticky;top:0;height:100vh;overflow:auto}
+aside h1{font-size:1.05rem;margin:.2rem 0 1rem;color:#e8c96a;letter-spacing:.08em}
+aside input{width:100%;padding:.55rem .7rem;border-radius:8px;border:1px solid #444;background:#2a2723;color:#fff;margin-bottom:1rem}
+.topic{display:block;width:100%;text-align:left;background:transparent;border:1px solid #3a362f;color:#f3efe7;border-radius:10px;padding:.7rem .8rem;margin-bottom:.5rem;cursor:pointer}
+.topic.active{background:#b03a1e;border-color:#b03a1e}
+.topic small{display:block;opacity:.75;margin-top:.25rem}
+main{flex:1;padding:1.4rem;max-width:1180px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:#fff;border:1px solid #ddd3c2;border-radius:12px;padding:1rem}
+.stat b{font-size:1.6rem;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:.9rem}
+.card{background:#fff;border:1px solid #ddd3c2;border-radius:12px;padding:1rem 1.1rem;margin-bottom:.9rem}
+.card h3{margin:.1rem 0 .6rem;font-size:1rem;color:#7a2d16}
+blockquote{margin:.5rem 0;padding:.55rem .8rem;background:#faf7f1;border-left:4px solid #c9a227;font-size:.92rem;line-height:1.65}
+.ja{margin:.2rem 0 .4rem;padding:.45rem .8rem;background:#fdf6e3;border-left:4px solid #b03a1e;font-size:.88rem;color:#4a4238;line-height:1.65}
+.fig svg{width:100%;height:auto;display:block}
+.figcap{font-size:.82rem;color:#6b655c;margin-top:.5rem;line-height:1.6}
+.src{font-size:.75rem;color:#6b655c;margin:.1rem 0 .7rem}
+.tag{display:inline-block;background:#efe6d2;border-radius:999px;padding:.1rem .55rem;font-size:.72rem;margin-right:.3rem}
+details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
+.digest h3{margin-top:1.4rem;color:#7a2d16}.digest blockquote{white-space:normal}
+.muted{color:#6b655c;font-size:.85rem}
+@media(max-width:760px){.layout{flex-direction:column}aside{width:100%;flex:none;height:auto;position:static}}
+</style><link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#1c1a17">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./favicon-32.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="芋づるボード">
+<script src="./pwa.js" defer></script>
+</head><body><div class='layout'>
+<aside><h1>IMOZURU BOARD</h1><input placeholder='トピック・論点を検索' oninput='filt(this.value)'>
+<button class='topic' data-slug='hiphop-drum-patterns' onclick="show('hiphop-drum-patterns')">hiphopにおける、ドラムパターンと考え方 — 調査地図<small>原文 21件 / 抜き書き 39件 / 6周</small></button>
+<button class='topic' data-slug='hiphop-production-mix' onclick="show('hiphop-production-mix')">hiphopにおける作成工程の主流と良いmixについて — 調査地図<small>原文 26件 / 抜き書き 45件 / 5周</small></button>
+<button class='topic' data-slug='kokeshi-shiroishi' onclick="show('kokeshi-shiroishi')">調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）<small>原文 12件 / 抜き書き 30件 / 0周</small></button>
+<p class='muted' style='color:#a89f91'>原文は要約せず保存。抜き書きは全件機械照合済み。</p></aside><main>
+<section class='panel' data-slug='hiphop-drum-patterns' style='display:block'>
+<h2 style='margin:.2rem 0'>hiphopにおける、ドラムパターンと考え方 — 調査地図</h2>
+<div class='stats'><div class='stat'><b>3</b>トピック</div><div class='stat'><b>21</b>原文ファイル</div><div class='stat'><b>39</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>6</b>周回</div></div>
+<div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き39件、全件照合OK）。G-funk固有の本人証言は薄く、Kajikawa書評＋Danielsen論文の東西海岸言及で補った範囲が限界 — digest の Lv3 に未決着として明記する。 新規検索（第2周のG-funk／Kajikawa検索）でも既出媒体への再着地が大半で、飽和にも近い。</p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>本人 27</span> <span class='tag'>観察 2</span> <span class='tag'>公式 7</span> <span class='tag'>まとめ 2</span> <span class='tag'>論文 9</span> <span class='tag'>原文 12</span></p></div>
+<h3>図解</h3><div class='grid'>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">Dilla型のずれ ― パートごとに違うずれを、機械で置く</text>
+<line x1="190" y1="80" x2="190" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="270" y1="80" x2="270" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="350" y1="80" x2="350" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="430" y1="80" x2="430" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="510" y1="80" x2="510" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="590" y1="80" x2="590" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="670" y1="80" x2="670" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="750" y1="80" x2="750" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="830" y1="80" x2="830" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="190" y="68" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">正確な位置（グリッド）＝縦線</text>
+<text x="45" y="110" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">キック</text>
+<circle cx="190" cy="105" r="11" fill="#b03a1e"/>
+<circle cx="364" cy="105" r="11" fill="#b03a1e"/>
+<text x="364" y="83" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+14</text>
+<circle cx="514" cy="105" r="11" fill="#b03a1e"/>
+<text x="514" y="83" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+4</text>
+<circle cx="688" cy="105" r="11" fill="#b03a1e"/>
+<text x="688" y="83" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+18</text>
+<text x="45" y="165" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">スネア</text>
+<circle cx="212" cy="160" r="11" fill="#c9a227"/>
+<text x="212" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+22</text>
+<circle cx="380" cy="160" r="11" fill="#c9a227"/>
+<text x="380" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+30</text>
+<circle cx="528" cy="160" r="11" fill="#c9a227"/>
+<text x="528" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+18</text>
+<circle cx="698" cy="160" r="11" fill="#c9a227"/>
+<text x="698" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+28</text>
+<text x="45" y="220" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">ハイハット</text>
+<circle cx="178" cy="215" r="11" fill="#2a6f6a"/>
+<text x="178" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">-12</text>
+<circle cx="358" cy="215" r="11" fill="#2a6f6a"/>
+<text x="358" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+8</text>
+<circle cx="504" cy="215" r="11" fill="#2a6f6a"/>
+<text x="504" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">-6</text>
+<circle cx="682" cy="215" r="11" fill="#2a6f6a"/>
+<text x="682" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+12</text>
+<text x="45" y="292" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">通説「クオンタイズを切って人間らしく」だけではない。MPCのタイミング機能を使い、</text>
+<text x="45" y="316" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">キック・スネア・ハットをそれぞれ違う量だけずらし、要素同士をぶつけるのがポイント。</text>
+<text x="45" y="344" font-size="13" fill="#b03a1e" font-weight="400" text-anchor="start">※ ずらし量の数値は模式的なイメージで、実測値ではない。</text>
+<text x="28" y="384" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：ron_charnas-dillatime-iaspm_論文.txt（Charnas）／hon_rbma-questlove-lecture_本人.txt（Questlove）。</text>
+</svg><p class='figcap'>図解：Dilla型のずれ（パートごとに異なるオフセットをMPCのタイミング機能で配置する模式図）｜根拠：ron_charnas-dillatime-iaspm_論文.txt／hon_rbma-questlove-lecture_本人.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">ブレイクのループ ― Merry-Go-Round（メリーゴーラウンド）</text>
+<circle cx="230" cy="170" r="95" fill="#2a2723"/>
+<circle cx="230" cy="170" r="62" fill="#44403a"/>
+<circle cx="230" cy="170" r="16" fill="#c9a227"/>
+<text x="230" y="292" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="middle">ターンテーブル A</text>
+<text x="230" y="150" font-size="14" fill="#f3efe7" font-weight="700" text-anchor="middle">同じレコード</text>
+<text x="230" y="195" font-size="14" fill="#b03a1e" font-weight="700" text-anchor="middle">ブレイク部分</text>
+<circle cx="620" cy="170" r="95" fill="#2a2723"/>
+<circle cx="620" cy="170" r="62" fill="#44403a"/>
+<circle cx="620" cy="170" r="16" fill="#c9a227"/>
+<text x="620" y="292" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="middle">ターンテーブル B</text>
+<text x="620" y="150" font-size="14" fill="#f3efe7" font-weight="700" text-anchor="middle">同じレコード</text>
+<text x="620" y="195" font-size="14" fill="#b03a1e" font-weight="700" text-anchor="middle">ブレイク部分</text>
+<line x1="330" y1="140" x2="520" y2="140" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="520" y1="205" x2="330" y2="205" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="425" y="125" font-size="14" fill="#1c1a17" font-weight="400" text-anchor="middle">Aのブレイクが終わる直前に</text>
+<text x="425" y="232" font-size="14" fill="#1c1a17" font-weight="400" text-anchor="middle">Bを頭からつなぐ（逆も同じ）</text>
+<text x="60" y="330" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">① 同じレコードを2枚用意する</text>
+<text x="60" y="354" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">② 数秒の「ブレイク」（ドラムだけの部分）だけをかける</text>
+<text x="60" y="378" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">③ 交互につないで、ブレイクを途切れず何度でも繰り返す</text>
+<text x="560" y="354" font-size="15" fill="#b03a1e" font-weight="700" text-anchor="start">→ 踊る人たちはブレイクで盛り上がり続ける</text>
+<text x="28" y="388" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：hon_spin-koolherc_本人.txt（Herc本人）／hon_knkx-flash-freshair_本人.txt（Flash本人、Quick Mix Theory）。</text>
+</svg><p class='figcap'>図解：ブレイクを2台のターンテーブルで繰り返す Merry-Go-Round の仕組み｜根拠：hon_spin-koolherc_本人.txt／hon_knkx-flash-freshair_本人.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="470" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">ブーンバップとトラップ ― 1小節16ステップの配置の違い</text>
+<text x="28" y="101" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">ブーンバップ</text>
+<text x="234.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">1拍目</text>
+<text x="406.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">2拍目</text>
+<text x="578.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">3拍目</text>
+<text x="750.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">4拍目</text>
+<line x1="170" y1="95" x2="170" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="213" y1="95" x2="213" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="256" y1="95" x2="256" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="299" y1="95" x2="299" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="342" y1="95" x2="342" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="385" y1="95" x2="385" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="428" y1="95" x2="428" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="471" y1="95" x2="471" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="514" y1="95" x2="514" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="557" y1="95" x2="557" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="600" y1="95" x2="600" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="643" y1="95" x2="643" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="686" y1="95" x2="686" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="729" y1="95" x2="729" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="772" y1="95" x2="772" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="815" y1="95" x2="815" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="858" y1="95" x2="858" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<text x="40" y="124" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">キック</text>
+<circle cx="191.5" cy="119" r="10" fill="#b03a1e"/>
+<circle cx="234.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="406.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="578.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="664.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="750.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="156" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">スネア</text>
+<circle cx="191.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="234.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="151" r="10" fill="#c9a227"/>
+<circle cx="406.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="578.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="664.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="151" r="10" fill="#c9a227"/>
+<circle cx="750.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="188" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">ハット</text>
+<circle cx="191.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="241.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="277.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="327.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="363.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="413.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="449.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="499.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="535.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="585.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="621.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="671.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="707.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="757.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="793.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="843.5" cy="183" r="10" fill="#2a6f6a"/>
+<text x="170" y="223" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">ハットの偶数番目の16分は少し後ろへずれる（スウィング）。キックは1拍目、スネアは2・4拍目が骨格。</text>
+<text x="28" y="291" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">トラップ</text>
+<text x="234.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">1拍目</text>
+<text x="406.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">2拍目</text>
+<text x="578.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">3拍目</text>
+<text x="750.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">4拍目</text>
+<line x1="170" y1="285" x2="170" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="213" y1="285" x2="213" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="256" y1="285" x2="256" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="299" y1="285" x2="299" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="342" y1="285" x2="342" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="385" y1="285" x2="385" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="428" y1="285" x2="428" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="471" y1="285" x2="471" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="514" y1="285" x2="514" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="557" y1="285" x2="557" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="600" y1="285" x2="600" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="643" y1="285" x2="643" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="686" y1="285" x2="686" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="729" y1="285" x2="729" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="772" y1="285" x2="772" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="815" y1="285" x2="815" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="858" y1="285" x2="858" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<text x="40" y="314" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">キック/808</text>
+<circle cx="191.5" cy="309" r="10" fill="#b03a1e"/>
+<circle cx="234.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="406.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="578.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="309" r="10" fill="#b03a1e"/>
+<circle cx="664.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="750.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="346" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">スネア/クラップ</text>
+<circle cx="191.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="234.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="406.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="341" r="10" fill="#c9a227"/>
+<circle cx="578.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="664.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="750.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="378" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">ハット</text>
+<circle cx="191.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="234.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="277.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="320.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="363.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="406.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="449.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="492.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="535.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="578.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="621.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="664.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="707.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="750.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="793.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="836.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="741.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="759.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="784.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="802.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="827.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="845.5" cy="373" r="5" fill="#2a6f6a"/>
+<text x="170" y="413" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">スネアは3拍目だけ（ハーフタイムの感じ）。808はキックと一体で動き、ハットはロールや三連符で忙しくなる。</text>
+<text x="28" y="458" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：ken_bap-boombap-patterns_観察.txt（ブーンバップ）／mat_violet-trap-patterns_まとめ.txt（トラップ）。配置は原文の記述に基づく模式図。</text>
+</svg><p class='figcap'>図解：ブーンバップとトラップの16ステップ配置図（模式図）｜根拠：ken_bap-boombap-patterns_観察.txt／mat_violet-trap-patterns_まとめ.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="430" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">スウィングとは ― 偶数番目の16分を少し後ろへずらす</text>
+<text x="28" y="92" font-size="17" fill="#1c1a17" font-weight="700" text-anchor="start">ストレート（スウィング50%）</text>
+<line x1="150" y1="110" x2="150" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="150" cy="130" r="11" fill="#2a6f6a"/>
+<line x1="300" y1="110" x2="300" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="300" cy="130" r="11" fill="#c9a227"/>
+<line x1="450" y1="110" x2="450" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="450" cy="130" r="11" fill="#2a6f6a"/>
+<line x1="600" y1="110" x2="600" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="600" cy="130" r="11" fill="#c9a227"/>
+<text x="150" y="178" font-size="14" fill="#6b655c" font-weight="400" text-anchor="start">等間隔。2つの音の長さは 1 : 1</text>
+<text x="28" y="232" font-size="17" fill="#1c1a17" font-weight="700" text-anchor="start">スウィング（後ろへずらす）</text>
+<line x1="150" y1="250" x2="150" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="150" cy="270" r="11" fill="#2a6f6a"/>
+<line x1="345" y1="250" x2="345" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="345" cy="270" r="11" fill="#c9a227"/>
+<line x1="450" y1="250" x2="450" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="450" cy="270" r="11" fill="#2a6f6a"/>
+<line x1="645" y1="250" x2="645" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="645" cy="270" r="11" fill="#c9a227"/>
+<line x1="150" y1="315" x2="345" y2="315" stroke="#b03a1e" stroke-width="3"/>
+<line x1="345" y1="315" x2="450" y2="315" stroke="#c9a227" stroke-width="3"/>
+<text x="247" y="340" font-size="14" fill="#b03a1e" font-weight="700" text-anchor="middle">長い</text>
+<text x="397" y="340" font-size="14" fill="#6b655c" font-weight="400" text-anchor="middle">短い</text>
+<text x="520" y="92" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">スウィング比の目安（長：短）</text>
+<text x="520" y="112" font-size="13.5" fill="#1c1a17" font-weight="400" text-anchor="start">ブレイク実測の中央値 1.2 : 1</text>
+<rect x="520" y="120" width="132" height="18" rx="4" fill="#b03a1e" stroke="none" stroke-width="1.5"/>
+<rect x="655" y="120" width="110" height="18" rx="4" fill="#ddd3c2" stroke="none" stroke-width="1.5"/>
+<text x="520" y="164" font-size="13.5" fill="#1c1a17" font-weight="400" text-anchor="start">ジャズ級 2 : 1</text>
+<rect x="520" y="172" width="176" height="18" rx="4" fill="#c9a227" stroke="none" stroke-width="1.5"/>
+<rect x="699" y="172" width="88" height="18" rx="4" fill="#ddd3c2" stroke="none" stroke-width="1.5"/>
+<text x="520" y="216" font-size="13.5" fill="#1c1a17" font-weight="400" text-anchor="start">ストレート 1 : 1</text>
+<rect x="520" y="224" width="110" height="18" rx="4" fill="#2a6f6a" stroke="none" stroke-width="1.5"/>
+<rect x="633" y="224" width="110" height="18" rx="4" fill="#ddd3c2" stroke="none" stroke-width="1.5"/>
+<text x="520" y="300" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">MPCのスウィング設定は50〜75%。</text>
+<text x="520" y="322" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">ブレイクの実測は意外と控えめ（1.2:1）。</text>
+<text x="28" y="412" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：kou_mpc60-manual-v31_公式.txt（50〜75%）／ron_frane-swing-breakbeats_論文.txt（中央値1.2:1）。位置は模式図。</text>
+</svg><p class='figcap'>図解：スウィングの考え方（ストレート50%と偶数16分の後ろ倒し、実測1.2:1の位置づけ）｜根拠：kou_mpc60-manual-v31_公式.txt／ron_frane-swing-breakbeats_論文.txt</p></div>
+</div>
+<h3>論点ボード</h3><div class='grid'>
+<div class='card'><h3>1. 基本パターンの構造：キック／スネア配置と機材のグリッド・クオンタイズ</h3>
+<blockquote>Boom bap is one drum pattern - a hard kick on 1, a snare cracking on 2 and 4, swung 16ths between them</blockquote>
+<p class='ja'>訳：ブーンバップは1つのドラムパターンだ――1拍目にハードなキック、2拍目と4拍目に鋭く割れるようなスネア、その間をスウィングした16分音符でつなぐ。</p>
+<p class='src'>出典: sources/ken_bap-boombap-patterns_観察.txt 273行目付近</p>
+<blockquote>all eight put the loud snare on 2 and 4, the tempos span only 80 to 94 BPM, and swing runs from 14 to 30</blockquote>
+<p class='ja'>訳：8曲すべてが大きなスネアを2拍目と4拍目に置き、テンポは80〜94 BPMの範囲にのみ収まり、スウィングは14〜30の範囲だった。</p>
+<p class='src'>出典: sources/ken_bap-boombap-patterns_観察.txt 274行目付近</p>
+<blockquote>The MPC60 corrects timing errors made as you are recording by moving notes to the nearest perfect timing location.</blockquote>
+<p class='ja'>訳：MPC60は、録音の際に生じたタイミングの誤差を、ノートを最も近い完璧なタイミング位置へ移動させることで修正する。</p>
+<p class='src'>出典: sources/kou_mpc60-manual-v31_公式.txt 2319行目付近</p>
+<blockquote>Whereas normal timing correction moves your notes to perfect 1/16- or 1/8-note intervals, the swing feature moves your notes to swing-timing intervals. The amount of swing is measured as a percentage of time given to the first note in each pair of 1/16- or 1/8-notes. The range of values is from 50% to 75%.</blockquote>
+<p class='ja'>訳：通常のタイミング修正がノートを完璧な16分音符または8分音符の間隔へ移動させるのに対し、スウィング機能はノートをスウィング・タイミングの間隔へ移動させる。スウィング量は、16分音符または8分音符のペアのうち最初のノートに与えられる時間の割合（パーセンテージ）で測られ、値の範囲は50%から75%である。</p>
+<p class='src'>出典: sources/kou_mpc60-manual-v31_公式.txt 2378行目付近</p>
+<blockquote>Sample memory: 10 seconds total, split into four 2.5-second zones; no single sample can be longer than 2.5 seconds.</blockquote>
+<p class='ja'>訳：サンプルメモリー：合計10秒を、2.5秒ずつの4つのゾーンに分割する。1つのサンプルは2.5秒を超えることはできない。</p>
+<p class='src'>出典: sources/ron_tapechild-sp1200_まとめ.txt 35行目付近</p>
+<blockquote>The SP-1200 sounds gritty because of four design decisions working together: a low sample rate, 12-bit words, no reconstruction filter after the converter, and a crude pitch-shifting method.</blockquote>
+<p class='ja'>訳：SP-1200がザラついた音に聴こえるのは、4つの設計上の決定が組み合わさって働くためだ：低いサンプルレート、12-bitのワード長、コンバーター後にリコンストラクション・フィルターがないこと、そして粗いピッチシフト方式である。</p>
+<p class='src'>出典: sources/ron_tapechild-sp1200_まとめ.txt 42行目付近</p>
+<blockquote>The Roland TR-808 was officially in production for just two years—from 1980 to 1982. Around 12,000 units were manufactured</blockquote>
+<p class='ja'>訳：Roland TR-808は公式にはわずか2年間だけ、1980年から1982年まで生産された。約12,000台が製造された。</p>
+<p class='src'>出典: sources/kou_roland-tr808-story_公式.txt 111行目付近</p>
+<blockquote>The drums have to smack</blockquote>
+<p class='ja'>訳：ドラムは強く当たらなければならない（smack しなければならない）。</p>
+<p class='src'>出典: sources/hon_rbma-boombap_本人.txt 15行目付近</p>
+<blockquote>the SP-1200, MPC-60 and Akai-900 were the technological tools of choice that got him “that 16-bit boom bap sound.”</blockquote>
+<p class='ja'>訳：SP-1200、MPC-60、Akai-900こそが、彼に『あの16-bitブーンバップ・サウンド』をもたらした、選ばれた技術的道具だった。</p>
+<p class='src'>出典: sources/hon_rbma-boombap_本人.txt 15行目付近</p>
+</div>
+<div class='card'><h3>2. スウィング／グルーヴの考え方：クオンタイズ外しとマイクロタイミング、J Dilla</h3>
+<blockquote>Dilla, more than any of his contemporaries, really wanted to play with time, and with the sound of error.</blockquote>
+<p class='ja'>訳：Dillaは同時代の誰よりも、本当に時間と、エラーの音で遊びたがっていた。</p>
+<p class='src'>出典: sources/ron_charnas-dillatime-iaspm_論文.txt 65行目付近</p>
+<blockquote>wasn’t simply about him not quantizing or turning off the timing correct functions of the drum machine</blockquote>
+<p class='ja'>訳：（彼のやり方は）ドラムマシンのクオンタイズをしないこと、あるいはタイミング修正機能をオフにすることだけではなかった。</p>
+<p class='src'>出典: sources/ron_charnas-dillatime-iaspm_論文.txt 74行目付近</p>
+<blockquote>He actually used the timing functions of the MPC machine [MIDI Production Center by Akai] to displace elements and set them in conflict with each other.</blockquote>
+<p class='ja'>訳：彼は実際には、MPCマシン［AkaiのMIDI Production Center］のタイミング機能を使って、要素同士をずらし、互いに対立するように配置していた。</p>
+<p class='src'>出典: sources/ron_charnas-dillatime-iaspm_論文.txt 81行目付近</p>
+<blockquote>he sounds human, but is sloppy as I don’t know what, but is so perfect with his execution</blockquote>
+<p class='ja'>訳：彼は人間らしく聴こえるが、どうしようもなくルーズで、それでいて実行（演奏）の完璧さはこの上ない。</p>
+<p class='src'>出典: sources/hon_rbma-questlove-lecture_本人.txt 907行目付近</p>
+<blockquote>If it is a drum break for 32 bars, J would take like nine snares, nine kicks, nine hi-hats, because each of them has a different dynamic.</blockquote>
+<p class='ja'>訳：32小節のドラムブレイクなら、Jはスネアを9つ、キックを9つ、ハイハットを9つ用意するような具合だった。なぜなら、それぞれが異なるダイナミクス（強弱）を持っているからだ。</p>
+<p class='src'>出典: sources/hon_rbma-questlove-lecture_本人.txt 924行目付近</p>
+<blockquote>several of the hip-hop producers reported a strong propensity towards unquantised recording and sequencing, or intuitively working ‘off-the-grid’ in digital sequencers.</blockquote>
+<p class='ja'>訳：ヒップホップのプロデューサーの何人かは、クオンタイズしない録音やシーケンスへの強い傾向、あるいはデジタル・シーケンサーで直感的に『グリッドの外』で作業することを報告した。</p>
+<p class='src'>出典: sources/ron_danielsen-shaping-rhythm_論文.txt 475行目付近</p>
+<blockquote>he decided to stop quantising and instead practice playing and triggering his own drums and samples until he felt like he had established and naturalised ‘his own swing’</blockquote>
+<p class='ja'>訳：彼はクオンタイズをやめることに決め、代わりに、自分自身のドラムとサンプルを、自分自身のスウィングを確立し自然なものにできたと感じるまで、演奏しトリガーする練習をした。</p>
+<p class='src'>出典: sources/ron_danielsen-shaping-rhythm_論文.txt 484行目付近</p>
+</div>
+<div class='card'><h3>3. ブレイクビーツの伝統：ループの起源とサンプリング・ドラムの系譜</h3>
+<blockquote>I was watching a crowd, and everybody was waiting for the breaks to come in. I said, I’m going to do something tonight. I’m going to call it the Merry-Go-Round. I’ll put on two copies of a record, James Brown, “Give it Up or Turnit a Loose,” and just play the break.</blockquote>
+<p class='ja'>訳：俺は観客を見ていて、みんながブレイクが来るのを待っていた。『今夜、何かやるぞ。それをメリーゴーラウンド（Merry-Go-Round）と呼ぶことにする。James Brownの“Give it Up or Turnit a Loose”のレコードを2枚用意して、ブレイクだけをかけるんだ』と俺は言った。</p>
+<p class='src'>出典: sources/hon_spin-koolherc_本人.txt 99行目付近</p>
+<blockquote>I can take the most exciting part of a record, which we call the break, and sort of extend that, because a lot of these songs that I was listening to were, like, obscure funk tunes where the break section was, like, maybe 10 seconds long.</blockquote>
+<p class='ja'>訳：俺たちはブレイクと呼ぶ、レコードの中で最も盛り上がる部分を取り出して、それをある程度伸ばすことができる。なぜなら、俺が聴いていた曲の多くは、ブレイクのセクションがせいぜい10秒ほどしかない、無名のファンク曲だったからだ。</p>
+<p class='src'>出典: sources/hon_knkx-flash-freshair_本人.txt 269行目付近</p>
+<blockquote>my thoughts manifested into creating an art form called the quick-mix theory, which is actually taking a passage of music or two duplicate copies of vinyl and sort of moving the disc back and forth and repeating a section of the passage</blockquote>
+<p class='ja'>訳：俺の考えは、クイックミックス理論（quick-mix theory）と呼ぶアートフォームを生み出す形になった。それは実際には、音楽の一節を取り、あるいはヴァイナル（レコード）を2枚複製して、盤を前後に動かしながら、その一節の一部を繰り返すことだ。</p>
+<p class='src'>出典: sources/hon_knkx-flash-freshair_本人.txt 270行目付近</p>
+<blockquote>the section of a funk or reggae track where pitched instruments drop out, leaving drums and percussion to play unadorned for a few bars</blockquote>
+<p class='ja'>訳：ファンクやレゲエのトラックの中で、音程のある楽器が抜け落ち、ドラムとパーカッションだけが数小節の間、飾りなく演奏するセクション。</p>
+<p class='src'>出典: sources/ron_whelan-amen-break_論文.txt 13行目付近</p>
+<blockquote>around one and a half minutes into it, there are four bars (about seven seconds in duration) where the other players fall silent while Coleman’s drumming continues: this is the amen break</blockquote>
+<p class='ja'>訳：開始から約1分半のところに、他の演奏者が静かになる一方でColemanのドラミングが続く4小節（約7秒間）がある。これがアーメン・ブレイク（the amen break）だ。</p>
+<p class='src'>出典: sources/ron_whelan-amen-break_論文.txt 13行目付近</p>
+<blockquote>They&#x27;re originally recorded from vinyl records. Segmented and manipulated in samplers. And then rearranged through the use of sequencers.</blockquote>
+<p class='ja'>訳：それらはもともとヴァイナル・レコードから録音されたものだ。サンプラーで切り分けられ、操作される。そしてシーケンサーを通じて再構成される。</p>
+<p class='src'>出典: sources/hon_hockman-breakbeat-talk_本人.txt 21行目付近</p>
+</div>
+<div class='card'><h3>4. 地域・時代のパターンの違いと考え方</h3>
+<blockquote>a snare or clap landing on beat 3, a sparse kick locked to a sliding 808, and a busy hi-hat line stitched together with rolls and triplets</blockquote>
+<p class='ja'>訳：3拍目に着地するスネアまたはクラップ、滑るように動く808にロックされたまばらなキック、そしてロールと三連符で縫い合わされた忙しいハイハットのライン。</p>
+<p class='src'>出典: sources/mat_violet-trap-patterns_まとめ.txt 43行目付近</p>
+<blockquote>In trap the kick and the 808 are effectively one instrument. The 808 is your bassline and your kick drum at the same time</blockquote>
+<p class='ja'>訳：トラップではキックと808は実質的に1つの楽器だ。808はあなたのベースラインであり、同時にあなたのキックドラムでもある。</p>
+<p class='src'>出典: sources/mat_violet-trap-patterns_まとめ.txt 56行目付近</p>
+<blockquote>If he is producing East or West Coast hip-hop, he consciously moves events off the grid. If he is producing southern trap, the ideal is very different: ‘May I call it robotic?’ he asked rhetorically.</blockquote>
+<p class='ja'>訳：彼が東海岸または西海岸のヒップホップをプロデュースするとき、彼は意識的にイベントをグリッドから外す。彼が南部のトラップをプロデュースするとき、その理想はまったく違う。『ロボット的、と呼んでいいですか？』と彼は修辞的に尋ねた。</p>
+<p class='src'>出典: sources/ron_danielsen-shaping-rhythm_論文.txt 496行目付近</p>
+<blockquote>helped to give the later West Coast G-funk style its signature, somewhat lilting, laid-back sound (104)</blockquote>
+<p class='ja'>訳：後の西海岸G-funkスタイルに、その特徴である、やや揺れるような、リラックスした（laid-back）サウンドを与える助けとなった（104ページ）。</p>
+<p class='src'>出典: sources/ron_mcmullen-kajikawa-review_論文.txt 13行目付近</p>
+<blockquote>People use them clean ass hi-hats. My hi-hats are dirty and grimy. Nothing clean about that</blockquote>
+<p class='ja'>訳：人々はクリーンなハイハットを使う。俺のハイハットは汚くてザラついている。クリーンなところなんて何もない。</p>
+<p class='src'>出典: sources/hon_wire-timbaland_本人.txt 13行目付近</p>
+</div>
+<div class='card'><h3>5. 制作者本人の証言</h3>
+<blockquote>The ‘boom’ is the kick drum and the ‘bap’ is the snare. Boom bap is a style of music where the drums are highly emphasized, even exaggerated and distorted.</blockquote>
+<p class='ja'>訳：『ブーム』はキックドラムで、『バップ』はスネアだ。ブーンバップは、ドラムが非常に強調され、誇張され、歪まされさえする音楽スタイルだ。</p>
+<p class='src'>出典: sources/hon_rbma-boombap_本人.txt 16行目付近</p>
+<blockquote>The vibe of boom bap is to use the least amount of instruments to create the most amount of rhythmic sound</blockquote>
+<p class='ja'>訳：ブーンバップの雰囲気（vibe）は、最小限の楽器を使って、最大限のリズムの音を生み出すことだ。</p>
+<p class='src'>出典: sources/hon_rbma-boombap_本人.txt 16行目付近</p>
+<blockquote>Thanks to Showbiz and Large Professor, I learned how to chop samples.</blockquote>
+<p class='ja'>訳：ShowbizとLarge Professorのおかげで、俺はサンプルをチョップする方法を学んだ。</p>
+<p class='src'>出典: sources/hon_premier-stepinthearena_本人.txt 20行目付近</p>
+<blockquote>I’m always trying to find a way to be unique with my drum sounds, and the way I chop.</blockquote>
+<p class='ja'>訳：俺はいつも、自分のドラムサウンドと、自分のチョップのやり方でユニークになる方法を探している。</p>
+<p class='src'>出典: sources/hon_premier-stepinthearena_本人.txt 20行目付近</p>
+<blockquote>I started out playing the drums at first, at a church. From there, I got a DJ set [together] and started to learn about BPMs, bars and measurements.</blockquote>
+<p class='ja'>訳：俺は最初、教会でドラムを演奏することから始めた。そこからDJセットを（揃えて）、BPM、小節、そして拍の測り方を学び始めた。</p>
+<p class='src'>出典: sources/hon_rbma-lexluger_本人.txt 13行目付近</p>
+</div>
+<div class='card'><h3>6. 学術的分析</h3>
+<blockquote>subtle (median swing ratio ¼ 1.2:1)</blockquote>
+<p class='ja'>訳：控えめである（スウィング比の中央値＝1.2:1）。※原文の「¼」はPDF抽出時の文字化けで、等号に相当する。</p>
+<p class='src'>出典: sources/ron_frane-swing-breakbeats_論文.txt 28行目付近</p>
+<blockquote>the rhythmic density among only a specific subset of divisions, namely the even-numbered divisions at the swing level</blockquote>
+<p class='ja'>訳：スウィング・レベルにおける偶数番目の分割だけという、特定の部分集合の中でのリズムの密度。</p>
+<p class='src'>出典: sources/ron_frane-swing-breakbeats_論文.txt 200行目付近</p>
+<blockquote>The hypothesis that microtiming is essential for triggering groove originated in Charles Keil&#x27;s Theory of Participatory Discrepancies or PD Theory (Keil, 1987, 1995, 2010).</blockquote>
+<p class='ja'>訳：マイクロタイミングがグルーヴを引き起こすために不可欠だという仮説は、Charles Keilの参加的不一致の理論、すなわちPD理論（Keil、1987年、1995年、2010年）に由来する。</p>
+<p class='src'>出典: sources/ron_senn-frontiers-microtiming_論文.txt 341行目付近</p>
+<blockquote>The question of whether and how different microtiming patterns affect the emotional reactions of listeners cannot be conclusively answered from the data available.</blockquote>
+<p class='ja'>訳：異なるマイクロタイミング・パターンが聴き手の感情的反応にどのような影響を与えるか、そもそも影響するのかという問いは、入手可能なデータからは決定的に答えることができない。</p>
+<p class='src'>出典: sources/ron_senn-frontiers-microtiming_論文.txt 618行目付近</p>
+<blockquote>This article explores the concept of flow in rap, a term which I use to encompass all of the ways in which a rapper uses rhythm and articulation in his/her lyrical delivery.</blockquote>
+<p class='ja'>訳：本稿はラップにおけるフロー（flow）の概念を探る。フローとは、ラッパーがリリック（歌詞）の表現においてリズムとアーティキュレーション（音の区切り方）を使うあらゆる方法を包含するために私が使う用語である。</p>
+<p class='src'>出典: sources/ron_adams-metrical-flow_論文.txt 42行目付近</p>
+<blockquote>I present methods for measuring and visualizing the alignment of syllable onsets (i.e., the flow) with events in the accompanying instrumental streams (i.e., the beat).</blockquote>
+<p class='ja'>訳：私は、音節の開始時点（すなわちフロー）と、伴奏のインストゥルメンタルな流れの中のイベント（すなわちビート）との整列（アラインメント）を測定し、可視化する方法を提示する。</p>
+<p class='src'>出典: sources/ron_ohriner-mto-flow_論文.txt 27行目付近</p>
+<blockquote>In the present study, we expand the perspective to all aspects of microrhythmic variation</blockquote>
+<p class='ja'>訳：本研究では、私たちは視野を、マイクロリズム（microrhythm）の変動のあらゆる側面へと拡張する。</p>
+<p class='src'>出典: sources/ron_danielsen-shaping-rhythm_論文.txt 49行目付近</p>
+</div>
+</div>
+<details class='card digest'><summary>詳細レポート Lv1〜Lv3 を開く</summary><p>原文39件（全件機械照合済み）に基づく解説。引用はすべて原文ママで、出典ファイル名を併記した。抜き書きの一覧は report.html を参照。</p>
+<hr>
+<h3>Lv1 — 前提知識なし向け：ヒップホップのドラムは「ずらし方」の音楽</h3>
+<p><strong>まず言葉だけ（前提知識ゼロで読むために）</strong>：ブレイク＝曲の中でドラムだけになる数秒の部分。キック＝足で踏む低い太鼓の音（「ブーム」）、スネア＝バシッと鳴る太鼓（「バップ」）。サンプラー＝録音した音を切り貼りして楽器のように鳴らす機械。クオンタイズ＝演奏のタイミングを機械的に正確な位置へ揃えること。スウィング＝16分音符（1拍を4つに割った音符）の偶数番目を少し後ろへずらしてノリを作ること。808＝TR-808というドラムマシンの低いキック音で、ベース代わりにも使われる。</p>
+<p>ヒップホップのドラムは、もともとレコードの中の「ドラムだけになる数秒間」を繰り返すことから始まった。当事者のDJ Kool Hercは、その発想をこう語っている。</p>
+<blockquote>
+&quot;I was watching a crowd, and everybody was waiting for the breaks to come in. I said, I’m going to do something tonight. I’m going to call it the Merry-Go-Round. I’ll put on two copies of a record, James Brown, “Give it Up or Turnit a Loose,” and just play the break.&quot;
+訳：俺は観客を見ていて、みんながブレイクが来るのを待っていた。『今夜、何かやるぞ。それをメリーゴーラウンド（Merry-Go-Round）と呼ぶことにする。James Brownの“Give it Up or Turnit a Loose”のレコードを2枚用意して、ブレイクだけをかけるんだ』と俺は言った。
+（hon_spin-koolherc_本人.txt 99行目付近）
+</blockquote>
+<p>Grandmaster Flashは、長さ10秒ほどのその部分を「伸ばす」技術に変えた。</p>
+<blockquote>
+&quot;I can take the most exciting part of a record, which we call the break, and sort of extend that, because a lot of these songs that I was listening to were, like, obscure funk tunes where the break section was, like, maybe 10 seconds long.&quot;
+訳：俺たちはブレイクと呼ぶ、レコードの中で最も盛り上がる部分を取り出して、それをある程度伸ばすことができる。なぜなら、俺が聴いていた曲の多くは、ブレイクのセクションがせいぜい10秒ほどしかない、無名のファンク曲だったからだ。
+（hon_knkx-flash-freshair_本人.txt 269行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">ブレイクのループ ― Merry-Go-Round（メリーゴーラウンド）</text>
+<circle cx="230" cy="170" r="95" fill="#2a2723"/>
+<circle cx="230" cy="170" r="62" fill="#44403a"/>
+<circle cx="230" cy="170" r="16" fill="#c9a227"/>
+<text x="230" y="292" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="middle">ターンテーブル A</text>
+<text x="230" y="150" font-size="14" fill="#f3efe7" font-weight="700" text-anchor="middle">同じレコード</text>
+<text x="230" y="195" font-size="14" fill="#b03a1e" font-weight="700" text-anchor="middle">ブレイク部分</text>
+<circle cx="620" cy="170" r="95" fill="#2a2723"/>
+<circle cx="620" cy="170" r="62" fill="#44403a"/>
+<circle cx="620" cy="170" r="16" fill="#c9a227"/>
+<text x="620" y="292" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="middle">ターンテーブル B</text>
+<text x="620" y="150" font-size="14" fill="#f3efe7" font-weight="700" text-anchor="middle">同じレコード</text>
+<text x="620" y="195" font-size="14" fill="#b03a1e" font-weight="700" text-anchor="middle">ブレイク部分</text>
+<line x1="330" y1="140" x2="520" y2="140" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="520" y1="205" x2="330" y2="205" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="425" y="125" font-size="14" fill="#1c1a17" font-weight="400" text-anchor="middle">Aのブレイクが終わる直前に</text>
+<text x="425" y="232" font-size="14" fill="#1c1a17" font-weight="400" text-anchor="middle">Bを頭からつなぐ（逆も同じ）</text>
+<text x="60" y="330" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">① 同じレコードを2枚用意する</text>
+<text x="60" y="354" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">② 数秒の「ブレイク」（ドラムだけの部分）だけをかける</text>
+<text x="60" y="378" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">③ 交互につないで、ブレイクを途切れず何度でも繰り返す</text>
+<text x="560" y="354" font-size="15" fill="#b03a1e" font-weight="700" text-anchor="start">→ 踊る人たちはブレイクで盛り上がり続ける</text>
+<text x="28" y="388" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：hon_spin-koolherc_本人.txt（Herc本人）／hon_knkx-flash-freshair_本人.txt（Flash本人、Quick Mix Theory）。</text>
+</svg><p class='figcap'>図解：ブレイクを2台のターンテーブルで繰り返す Merry-Go-Round の仕組み｜根拠：hon_spin-koolherc_本人.txt／hon_knkx-flash-freshair_本人.txt</p></div>
+<p>やがてドラムはサンプラーやドラムマシンで作るものになった。代表的な型がブーンバップで、構造はシンプルだ。</p>
+<blockquote>
+&quot;Boom bap is one drum pattern - a hard kick on 1, a snare cracking on 2 and 4, swung 16ths between them&quot;
+訳：ブーンバップは1つのドラムパターンだ――1拍目にハードなキック、2拍目と4拍目に鋭く割れるようなスネア、その間をスウィングした16分音符でつなぐ。
+（ken_bap-boombap-patterns_観察.txt 273行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="470" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">ブーンバップとトラップ ― 1小節16ステップの配置の違い</text>
+<text x="28" y="101" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">ブーンバップ</text>
+<text x="234.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">1拍目</text>
+<text x="406.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">2拍目</text>
+<text x="578.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">3拍目</text>
+<text x="750.5" y="77" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">4拍目</text>
+<line x1="170" y1="95" x2="170" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="213" y1="95" x2="213" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="256" y1="95" x2="256" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="299" y1="95" x2="299" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="342" y1="95" x2="342" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="385" y1="95" x2="385" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="428" y1="95" x2="428" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="471" y1="95" x2="471" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="514" y1="95" x2="514" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="557" y1="95" x2="557" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="600" y1="95" x2="600" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="643" y1="95" x2="643" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="686" y1="95" x2="686" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="729" y1="95" x2="729" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="772" y1="95" x2="772" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="815" y1="95" x2="815" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="858" y1="95" x2="858" y2="191" stroke="#d8cfbc" stroke-width="1"/>
+<text x="40" y="124" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">キック</text>
+<circle cx="191.5" cy="119" r="10" fill="#b03a1e"/>
+<circle cx="234.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="406.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="578.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="664.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="750.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="119" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="156" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">スネア</text>
+<circle cx="191.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="234.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="151" r="10" fill="#c9a227"/>
+<circle cx="406.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="578.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="664.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="151" r="10" fill="#c9a227"/>
+<circle cx="750.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="151" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="188" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">ハット</text>
+<circle cx="191.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="241.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="277.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="327.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="363.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="413.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="449.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="499.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="535.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="585.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="621.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="671.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="707.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="757.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="793.5" cy="183" r="10" fill="#2a6f6a"/>
+<circle cx="843.5" cy="183" r="10" fill="#2a6f6a"/>
+<text x="170" y="223" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">ハットの偶数番目の16分は少し後ろへずれる（スウィング）。キックは1拍目、スネアは2・4拍目が骨格。</text>
+<text x="28" y="291" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">トラップ</text>
+<text x="234.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">1拍目</text>
+<text x="406.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">2拍目</text>
+<text x="578.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">3拍目</text>
+<text x="750.5" y="267" font-size="13" fill="#6b655c" font-weight="400" text-anchor="middle">4拍目</text>
+<line x1="170" y1="285" x2="170" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="213" y1="285" x2="213" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="256" y1="285" x2="256" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="299" y1="285" x2="299" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="342" y1="285" x2="342" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="385" y1="285" x2="385" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="428" y1="285" x2="428" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="471" y1="285" x2="471" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="514" y1="285" x2="514" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="557" y1="285" x2="557" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="600" y1="285" x2="600" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="643" y1="285" x2="643" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="686" y1="285" x2="686" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="729" y1="285" x2="729" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="772" y1="285" x2="772" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="815" y1="285" x2="815" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<line x1="858" y1="285" x2="858" y2="381" stroke="#d8cfbc" stroke-width="1"/>
+<text x="40" y="314" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">キック/808</text>
+<circle cx="191.5" cy="309" r="10" fill="#b03a1e"/>
+<circle cx="234.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="406.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="578.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="309" r="10" fill="#b03a1e"/>
+<circle cx="664.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="750.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="309" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="346" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">スネア/クラップ</text>
+<circle cx="191.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="234.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="277.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="320.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="363.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="406.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="449.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="492.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="535.5" cy="341" r="10" fill="#c9a227"/>
+<circle cx="578.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="621.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="664.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="707.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="750.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="793.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<circle cx="836.5" cy="341" r="3.5" fill="#cfc6b2"/>
+<text x="40" y="378" font-size="15" fill="#1c1a17" font-weight="700" text-anchor="start">ハット</text>
+<circle cx="191.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="234.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="277.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="320.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="363.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="406.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="449.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="492.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="535.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="578.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="621.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="664.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="707.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="750.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="793.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="836.5" cy="373" r="10" fill="#2a6f6a"/>
+<circle cx="741.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="759.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="784.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="802.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="827.5" cy="373" r="5" fill="#2a6f6a"/>
+<circle cx="845.5" cy="373" r="5" fill="#2a6f6a"/>
+<text x="170" y="413" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">スネアは3拍目だけ（ハーフタイムの感じ）。808はキックと一体で動き、ハットはロールや三連符で忙しくなる。</text>
+<text x="28" y="458" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：ken_bap-boombap-patterns_観察.txt（ブーンバップ）／mat_violet-trap-patterns_まとめ.txt（トラップ）。配置は原文の記述に基づく模式図。</text>
+</svg><p class='figcap'>図解：ブーンバップとトラップの16ステップ配置図（模式図）｜根拠：ken_bap-boombap-patterns_観察.txt／mat_violet-trap-patterns_まとめ.txt</p></div>
+<p>KRS-Oneは名前そのものを分解して説明している。</p>
+<blockquote>
+&quot;The ‘boom’ is the kick drum and the ‘bap’ is the snare.&quot;
+訳：『ブーム』はキックドラムで、『バップ』はスネアだ。
+（hon_rbma-boombap_本人.txt 16行目付近）
+</blockquote>
+<p>大事なのは、機械で作るのに「ぴったり正確」にはしないことだ。ドラマーのQuestloveは、プロデューサーJ Dillaの打ち込みをこう評した。</p>
+<blockquote>
+&quot;he sounds human, but is sloppy as I don’t know what, but is so perfect with his execution&quot;
+訳：彼は人間らしく聴こえるが、どうしようもなくルーズで、それでいて実行（演奏）の完璧さはこの上ない。
+（hon_rbma-questlove-lecture_本人.txt 907行目付近）
+</blockquote>
+<p>つまりヒップホップのドラムの面白さは、正確なリズムと、そこから意図的にずらす感覚のあいだにある。時代が下ると型も変わる。トラップではスネアの位置が変わり、低音の808がキックと一体になる。</p>
+<blockquote>
+&quot;a snare or clap landing on beat 3, a sparse kick locked to a sliding 808, and a busy hi-hat line stitched together with rolls and triplets&quot;
+訳：3拍目に着地するスネアまたはクラップ、滑るように動く808にロックされたまばらなキック、そしてロールと三連符で縫い合わされた忙しいハイハットのライン。
+（mat_violet-trap-patterns_まとめ.txt 43行目付近）
+</blockquote>
+<blockquote>
+&quot;In trap the kick and the 808 are effectively one instrument.&quot;
+訳：トラップでは、キックと808は実質的に1つの楽器だ。
+（mat_violet-trap-patterns_まとめ.txt 56行目付近）
+</blockquote>
+<hr>
+<h3>Lv2 — 近い分野を知る人向け：グリッドを前提に、どこを外すかが流派になる</h3>
+<h4>機材のグリッドが「正確さ」の定義を作った</h4>
+<p>MPC60のマニュアル（Roger Linnら著）は、クオンタイズ＝Timing Correctをこう定義する。</p>
+<blockquote>
+&quot;The MPC60 corrects timing errors made as you are recording by moving notes to the nearest perfect timing location.&quot;
+訳：MPC60は、録音の際に生じたタイミングの誤差を、ノートを最も近い完璧なタイミング位置へ移動させることで修正する。
+（kou_mpc60-manual-v31_公式.txt 2319行目付近）
+</blockquote>
+<p>そしてスウィングは、その補正のバリエーションとして実装された。</p>
+<blockquote>
+&quot;Whereas normal timing correction moves your notes to perfect 1/16- or 1/8-note intervals, the swing feature moves your notes to swing-timing intervals. The amount of swing is measured as a percentage of time given to the first note in each pair of 1/16- or 1/8-notes. The range of values is from 50% to 75%.&quot;
+訳：通常のタイミング修正がノートを完璧な16分音符または8分音符の間隔へ移動させるのに対し、スウィング機能はノートをスウィング・タイミングの間隔へ移動させる。スウィング量は、16分音符または8分音符のペアのうち最初のノートに与えられる時間の割合（パーセンテージ）で測られ、値の範囲は50%から75%である。
+（kou_mpc60-manual-v31_公式.txt 2378行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="430" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">スウィングとは ― 偶数番目の16分を少し後ろへずらす</text>
+<text x="28" y="92" font-size="17" fill="#1c1a17" font-weight="700" text-anchor="start">ストレート（スウィング50%）</text>
+<line x1="150" y1="110" x2="150" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="150" cy="130" r="11" fill="#2a6f6a"/>
+<line x1="300" y1="110" x2="300" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="300" cy="130" r="11" fill="#c9a227"/>
+<line x1="450" y1="110" x2="450" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="450" cy="130" r="11" fill="#2a6f6a"/>
+<line x1="600" y1="110" x2="600" y2="150" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="600" cy="130" r="11" fill="#c9a227"/>
+<text x="150" y="178" font-size="14" fill="#6b655c" font-weight="400" text-anchor="start">等間隔。2つの音の長さは 1 : 1</text>
+<text x="28" y="232" font-size="17" fill="#1c1a17" font-weight="700" text-anchor="start">スウィング（後ろへずらす）</text>
+<line x1="150" y1="250" x2="150" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="150" cy="270" r="11" fill="#2a6f6a"/>
+<line x1="345" y1="250" x2="345" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="345" cy="270" r="11" fill="#c9a227"/>
+<line x1="450" y1="250" x2="450" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="450" cy="270" r="11" fill="#2a6f6a"/>
+<line x1="645" y1="250" x2="645" y2="290" stroke="#d8cfbc" stroke-width="1.5"/>
+<circle cx="645" cy="270" r="11" fill="#c9a227"/>
+<line x1="150" y1="315" x2="345" y2="315" stroke="#b03a1e" stroke-width="3"/>
+<line x1="345" y1="315" x2="450" y2="315" stroke="#c9a227" stroke-width="3"/>
+<text x="247" y="340" font-size="14" fill="#b03a1e" font-weight="700" text-anchor="middle">長い</text>
+<text x="397" y="340" font-size="14" fill="#6b655c" font-weight="400" text-anchor="middle">短い</text>
+<text x="520" y="92" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">スウィング比の目安（長：短）</text>
+<text x="520" y="112" font-size="13.5" fill="#1c1a17" font-weight="400" text-anchor="start">ブレイク実測の中央値 1.2 : 1</text>
+<rect x="520" y="120" width="132" height="18" rx="4" fill="#b03a1e" stroke="none" stroke-width="1.5"/>
+<rect x="655" y="120" width="110" height="18" rx="4" fill="#ddd3c2" stroke="none" stroke-width="1.5"/>
+<text x="520" y="164" font-size="13.5" fill="#1c1a17" font-weight="400" text-anchor="start">ジャズ級 2 : 1</text>
+<rect x="520" y="172" width="176" height="18" rx="4" fill="#c9a227" stroke="none" stroke-width="1.5"/>
+<rect x="699" y="172" width="88" height="18" rx="4" fill="#ddd3c2" stroke="none" stroke-width="1.5"/>
+<text x="520" y="216" font-size="13.5" fill="#1c1a17" font-weight="400" text-anchor="start">ストレート 1 : 1</text>
+<rect x="520" y="224" width="110" height="18" rx="4" fill="#2a6f6a" stroke="none" stroke-width="1.5"/>
+<rect x="633" y="224" width="110" height="18" rx="4" fill="#ddd3c2" stroke="none" stroke-width="1.5"/>
+<text x="520" y="300" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">MPCのスウィング設定は50〜75%。</text>
+<text x="520" y="322" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">ブレイクの実測は意外と控えめ（1.2:1）。</text>
+<text x="28" y="412" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：kou_mpc60-manual-v31_公式.txt（50〜75%）／ron_frane-swing-breakbeats_論文.txt（中央値1.2:1）。位置は模式図。</text>
+</svg><p class='figcap'>図解：スウィングの考え方（ストレート50%と偶数16分の後ろ倒し、実測1.2:1の位置づけ）｜根拠：kou_mpc60-manual-v31_公式.txt／ron_frane-swing-breakbeats_論文.txt</p></div>
+<p>SP-1200側の制約はもっと物理的で、サンプリング時間の上限がチョップの技法を規定した。</p>
+<blockquote>
+&quot;Sample memory: 10 seconds total, split into four 2.5-second zones; no single sample can be longer than 2.5 seconds.&quot;
+訳：サンプルメモリー：合計10秒を、2.5秒ずつの4つのゾーンに分割する。1つのサンプルは2.5秒を超えることはできない。
+（ron_tapechild-sp1200_まとめ.txt 35行目付近）
+</blockquote>
+<blockquote>
+&quot;The SP-1200 sounds gritty because of four design decisions working together: a low sample rate, 12-bit words, no reconstruction filter after the converter, and a crude pitch-shifting method.&quot;
+訳：SP-1200がザラついた音に聴こえるのは、4つの設計上の決定が組み合わさって働くためだ：低いサンプルレート、12-bitのワード長、コンバーター後にリコンストラクション・フィルターがないこと、そして粗いピッチシフト方式である。
+（ron_tapechild-sp1200_まとめ.txt 42行目付近）
+</blockquote>
+<h4>Dillaの「ずれ」は無補正ではない</h4>
+<p>通説では「Dillaはクオンタイズを切った」と言われがちだが、『Dilla Time』の著者Dan Charnasは本人取材と機材知識からこれを否定する。</p>
+<blockquote>
+&quot;Dilla, more than any of his contemporaries, really wanted to play with time, and with the sound of error.&quot;
+訳：Dillaは同時代の誰よりも、本当に時間と、エラーの音で遊びたがっていた。
+（ron_charnas-dillatime-iaspm_論文.txt 65行目付近）
+</blockquote>
+<blockquote>
+&quot;wasn’t simply about him not quantizing or turning off the timing correct functions of the drum machine&quot;
+訳：（彼のやり方は）ドラムマシンのクオンタイズをしないこと、あるいはタイミング修正機能をオフにすることだけではなかった。
+（ron_charnas-dillatime-iaspm_論文.txt 74行目付近）
+</blockquote>
+<blockquote>
+&quot;He actually used the timing functions of the MPC machine [MIDI Production Center by Akai] to displace elements and set them in conflict with each other.&quot;
+訳：彼は実際には、MPCマシン［AkaiのMIDI Production Center］のタイミング機能を使って、要素同士をずらし、互いに対立するように配置していた。
+（ron_charnas-dillatime-iaspm_論文.txt 81行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">Dilla型のずれ ― パートごとに違うずれを、機械で置く</text>
+<line x1="190" y1="80" x2="190" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="270" y1="80" x2="270" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="350" y1="80" x2="350" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="430" y1="80" x2="430" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="510" y1="80" x2="510" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="590" y1="80" x2="590" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="670" y1="80" x2="670" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="750" y1="80" x2="750" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<line x1="830" y1="80" x2="830" y2="250" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="190" y="68" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">正確な位置（グリッド）＝縦線</text>
+<text x="45" y="110" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">キック</text>
+<circle cx="190" cy="105" r="11" fill="#b03a1e"/>
+<circle cx="364" cy="105" r="11" fill="#b03a1e"/>
+<text x="364" y="83" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+14</text>
+<circle cx="514" cy="105" r="11" fill="#b03a1e"/>
+<text x="514" y="83" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+4</text>
+<circle cx="688" cy="105" r="11" fill="#b03a1e"/>
+<text x="688" y="83" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+18</text>
+<text x="45" y="165" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">スネア</text>
+<circle cx="212" cy="160" r="11" fill="#c9a227"/>
+<text x="212" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+22</text>
+<circle cx="380" cy="160" r="11" fill="#c9a227"/>
+<text x="380" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+30</text>
+<circle cx="528" cy="160" r="11" fill="#c9a227"/>
+<text x="528" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+18</text>
+<circle cx="698" cy="160" r="11" fill="#c9a227"/>
+<text x="698" y="138" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+28</text>
+<text x="45" y="220" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">ハイハット</text>
+<circle cx="178" cy="215" r="11" fill="#2a6f6a"/>
+<text x="178" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">-12</text>
+<circle cx="358" cy="215" r="11" fill="#2a6f6a"/>
+<text x="358" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+8</text>
+<circle cx="504" cy="215" r="11" fill="#2a6f6a"/>
+<text x="504" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">-6</text>
+<circle cx="682" cy="215" r="11" fill="#2a6f6a"/>
+<text x="682" y="193" font-size="12" fill="#6b655c" font-weight="400" text-anchor="middle">+12</text>
+<text x="45" y="292" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">通説「クオンタイズを切って人間らしく」だけではない。MPCのタイミング機能を使い、</text>
+<text x="45" y="316" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="start">キック・スネア・ハットをそれぞれ違う量だけずらし、要素同士をぶつけるのがポイント。</text>
+<text x="45" y="344" font-size="13" fill="#b03a1e" font-weight="400" text-anchor="start">※ ずらし量の数値は模式的なイメージで、実測値ではない。</text>
+<text x="28" y="384" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：ron_charnas-dillatime-iaspm_論文.txt（Charnas）／hon_rbma-questlove-lecture_本人.txt（Questlove）。</text>
+</svg><p class='figcap'>図解：Dilla型のずれ（パートごとに異なるオフセットをMPCのタイミング機能で配置する模式図）｜根拠：ron_charnas-dillatime-iaspm_論文.txt／hon_rbma-questlove-lecture_本人.txt</p></div>
+<p>つまりDillaのグルーヴは「機械の正確さの放棄」ではなく、パートごとに異なるずれを機械のタイミング機能で能動的に配置した結果だというのが、現在の最も一次資料に近い理解になる。Questloveの証言するダイナミクスへの異常な注意もこれを裏づける。</p>
+<blockquote>
+&quot;If it is a drum break for 32 bars, J would take like nine snares, nine kicks, nine hi-hats, because each of them has a different dynamic.&quot;
+訳：32小節のドラムブレイクなら、Jはスネアを9つ、キックを9つ、ハイハットを9つ用意するような具合だった。なぜなら、それぞれが異なるダイナミクス（強弱）を持っているからだ。
+（hon_rbma-questlove-lecture_本人.txt 924行目付近）
+</blockquote>
+<h4>現場のプロデューサーも「外し方」を言語化している</h4>
+<p>Danielsenらの査読論文（Popular Music, 2023）が集めた制作者インタビューでは、ヒップホップのプロデューサーの多くが意図的にグリッド外しを選ぶ。</p>
+<blockquote>
+&quot;several of the hip-hop producers reported a strong propensity towards unquantised recording and sequencing, or intuitively working ‘off-the-grid’ in digital sequencers.&quot;
+訳：ヒップホップのプロデューサーの何人かは、クオンタイズしない録音やシーケンスへの強い傾向、あるいはデジタル・シーケンサーで直感的に『グリッドの外』で作業することを報告した。
+（ron_danielsen-shaping-rhythm_論文.txt 475行目付近）
+</blockquote>
+<blockquote>
+&quot;he decided to stop quantising and instead practice playing and triggering his own drums and samples until he felt like he had established and naturalised ‘his own swing’&quot;
+訳：彼はクオンタイズをやめることに決め、代わりに、自分自身のドラムとサンプルを、自分自身のスウィングを確立し自然なものにできたと感じるまで、演奏しトリガーする練習をした。
+（ron_danielsen-shaping-rhythm_論文.txt 484行目付近、Tommy Teeの実践）
+</blockquote>
+<p>地域差もタイミングの理想の違いとして語られている。東西海岸ではグリッドから外すのが前提で、南部のトラップでは逆に機械的な正確さが理想になる。</p>
+<blockquote>
+&quot;If he is producing East or West Coast hip-hop, he consciously moves events off the grid. If he is producing southern trap, the ideal is very different: ‘May I call it robotic?’ he asked rhetorically.&quot;
+訳：彼が東海岸または西海岸のヒップホップをプロデュースするとき、彼は意識的にイベントをグリッドから外す。彼が南部のトラップをプロデュースするとき、その理想はまったく違う。『ロボット的、と呼んでいいですか？』と彼は修辞的に尋ねた。
+（ron_danielsen-shaping-rhythm_論文.txt 496行目付近）
+</blockquote>
+<p>G-funkについては、Kajikawa『Sounding Race in Rap Songs』の書評が、長いフレーズが西海岸の laid-back な質感を作るという分析を紹介している。</p>
+<blockquote>
+&quot;helped to give the later West Coast G-funk style its signature, somewhat lilting, laid-back sound (104)&quot;
+訳：後の西海岸G-funkスタイルに、その特徴である、やや揺れるような、リラックスした（laid-back）サウンドを与える助けとなった（104ページ）。
+（ron_mcmullen-kajikawa-review_論文.txt 13行目付近）
+</blockquote>
+<h4>ブレイク側の実測値</h4>
+<p>ループの素材となった往年のファンクのドラム自体にも、すでにスウィングが入っていた。Franeがブレイクビーツ・カノン30曲を実測した論文では、その量は控えめだ。</p>
+<blockquote>
+&quot;subtle (median swing ratio ¼ 1.2:1)&quot;
+訳：控えめである（スウィング比の中央値＝1.2:1）。※原文の「¼」はPDF抽出時の文字化けで、等号に相当する。
+（ron_frane-swing-breakbeats_論文.txt 28行目付近。¼は原文PDFの等号の文字化け）
+</blockquote>
+<p>また、スウィングの知覚は比率だけでなく「スウィングする位置にどれだけ打音があるか」にも左右されるという提案がなされている。</p>
+<blockquote>
+&quot;the rhythmic density among only a specific subset of divisions, namely the even-numbered divisions at the swing level&quot;
+訳：スウィング・レベルにおける偶数番目の分割だけという、特定の部分集合の中でのリズムの密度。
+（ron_frane-swing-breakbeats_論文.txt 200行目付近、swing densityの定義部）
+</blockquote>
+<hr>
+<h3>Lv3 — 専門家向け：通説の修正と未決着点</h3>
+<h4>修正1：「Dilla＝クオンタイズ・オフ」は一次資料と矛盾する</h4>
+<p>Charnasの対談（IASPM Journal）が示す通り、Dillaの時間操作は少なくとも3層ある：①クオンタイズを切る、②サンプル素材側のタイミング（減速して人間のエラーを拡大する）、③MPCのタイミング機能で要素同士を意図的に対立させる。通説は①だけを取り出して「人間味」の物語に回収してきたが、③はむしろ機械でしか作れないずれであり、「ドラマーがドラムマシンを弾いた」という比喩では説明できない。この点はLv2で引用した3つの引用が直接の根拠になる。</p>
+<h4>修正2：ブレイクのスウィングは「大きく揺れている」わけではない</h4>
+<p>Franeの実測ではカノン30曲のスウィング比中央値は1.2:1で、ジャズのスウィング（2:1級）とは別物だ。さらに本調査で引用できた範囲では、beat 2の遅れ（backbeat delay）とbeat 1の「on top」な早さが同時に起きている可能性が議論されている。つまりブレイクのグルーヴは単一のスウィング量ではなく、打点ごとの非対称な配置として記述すべき対象で、MPCのSwing%（ペア単位の一律遅延）とは構造が違う。機材のスウィング機能がブレイク由来のグルーヴを再現する際の限界がここにある。</p>
+<h4>未決着1：マイクロタイミングがグルーヴを引き起こすかは、実験的には決着していない</h4>
+<p>Sennらのレビューが整理する通り、KeilのPD理論以来の仮説には支持と反証が混在する。</p>
+<blockquote>
+&quot;The hypothesis that microtiming is essential for triggering groove originated in Charles Keil&#x27;s Theory of Participatory Discrepancies or PD Theory (Keil, 1987, 1995, 2010).&quot;
+訳：マイクロタイミングがグルーヴを引き起こすために不可欠だという仮説は、Charles Keilの参加的不一致の理論、すなわちPD理論（Keil、1987年、1995年、2010年）に由来する。
+（ron_senn-frontiers-microtiming_論文.txt 341行目付近）
+</blockquote>
+<blockquote>
+&quot;The question of whether and how different microtiming patterns affect the emotional reactions of listeners cannot be conclusively answered from the data available.&quot;
+訳：異なるマイクロタイミング・パターンが聴き手の感情的反応にどのような影響を与えるか、そもそも影響するのかという問いは、入手可能なデータからは決定的に答えることができない。
+（ron_senn-frontiers-microtiming_論文.txt 618行目付近）
+</blockquote>
+<p>Danielsenらがタイミングだけでなくアタックや音色まで含む microrhythm の枠組みへ拡張したのは、この行き詰まりへの応答と読める。</p>
+<blockquote>
+&quot;In the present study, we expand the perspective to all aspects of microrhythmic variation&quot;
+訳：本研究では、私たちは視野を、マイクロリズム（microrhythm）の変動のあらゆる側面へと拡張する。
+（ron_danielsen-shaping-rhythm_論文.txt 49行目付近）
+</blockquote>
+<h4>未決着2：学術分析の重心はドラムそのものより flow 側にある</h4>
+<p>MTO系の分析（Adams 2009、Ohriner 2019）は方法論として成熟しているが、対象は主にラップ声とビートの関係で、ドラムパターン自体の構造分析はFraneのような例外を除き薄い。</p>
+<blockquote>
+&quot;This article explores the concept of flow in rap, a term which I use to encompass all of the ways in which a rapper uses rhythm and articulation in his/her lyrical delivery.&quot;
+訳：本稿はラップにおけるフロー（flow）の概念を探る。フローとは、ラッパーがリリック（歌詞）の表現においてリズムとアーティキュレーション（音の区切り方）を使うあらゆる方法を包含するために私が使う用語である。
+（ron_adams-metrical-flow_論文.txt 42行目付近）
+</blockquote>
+<blockquote>
+&quot;I present methods for measuring and visualizing the alignment of syllable onsets (i.e., the flow) with events in the accompanying instrumental streams (i.e., the beat).&quot;
+訳：私は、音節の開始時点（すなわちフロー）と、伴奏のインストゥルメンタルな流れの中のイベント（すなわちビート）との整列（アラインメント）を測定し、可視化する方法を提示する。
+（ron_ohriner-mto-flow_論文.txt 27行目付近）
+</blockquote>
+<h4>本調査の限界（未到達の一次資料）</h4>
+<ul>
+<li>J Dilla本人の発言はScratch誌最終インタビューの引用転載（Equipboard）が403で取得できず、本人の言葉は今回の原文集合に含まれない。Dilla像はCharnas・Questloveという関係者証言に依存している</li>
+<li>G-funk固有の本人証言（Dr. Dre本人のドラム制作インタビュー）は両系統の検索で発見できず、論点4の西海岸部分はKajikawa書評とDanielsen論文の言及範囲に限られる。Kajikawa書籍本文も未入手</li>
+<li>JPMS &quot;Functions of Expressive Timing in Hip-Hop Flow&quot;（2022）は403で要旨のみ。表現的タイミングの3分類（swung/lagging/conversational）の本文検証は今後の課題</li>
+<li>Karriem RigginsのWhoSampledインタビュー、Smithsonian NMAAHCの所蔵品解説も403で未取得</li>
+<li>Schloss『Making Beats』、Charnas『Dilla Time』はいずれも書籍本文未入手（対談・書誌のみ）</li>
+</ul></details>
+<details class='card'><summary>原文一覧（21件）</summary><ul>
+<li><span class='tag'>本人</span>hon_hockman-breakbeat-talk_本人.txt</li>
+<li><span class='tag'>本人</span>hon_knkx-flash-freshair_本人.txt</li>
+<li><span class='tag'>本人</span>hon_premier-stepinthearena_本人.txt</li>
+<li><span class='tag'>本人</span>hon_rbma-boombap_本人.txt</li>
+<li><span class='tag'>本人</span>hon_rbma-lexluger_本人.txt</li>
+<li><span class='tag'>本人</span>hon_rbma-questlove-lecture_本人.txt</li>
+<li><span class='tag'>本人</span>hon_spin-koolherc_本人.txt</li>
+<li><span class='tag'>本人</span>hon_wire-timbaland_本人.txt</li>
+<li><span class='tag'>観察</span>ken_bap-boombap-patterns_観察.txt</li>
+<li><span class='tag'>公式</span>kou_mpc60-manual-v31_公式.txt</li>
+<li><span class='tag'>公式</span>kou_roland-tr808-story_公式.txt</li>
+<li><span class='tag'>まとめ</span>mat_violet-trap-patterns_まとめ.txt</li>
+<li><span class='tag'>論文</span>ron_adams-metrical-flow_論文.txt</li>
+<li><span class='tag'>論文</span>ron_charnas-dillatime-iaspm_論文.txt</li>
+<li><span class='tag'>論文</span>ron_danielsen-shaping-rhythm_論文.txt</li>
+<li><span class='tag'>論文</span>ron_frane-swing-breakbeats_論文.txt</li>
+<li><span class='tag'>論文</span>ron_mcmullen-kajikawa-review_論文.txt</li>
+<li><span class='tag'>論文</span>ron_ohriner-mto-flow_論文.txt</li>
+<li><span class='tag'>論文</span>ron_senn-frontiers-microtiming_論文.txt</li>
+<li><span class='tag'>論文</span>ron_tapechild-sp1200_まとめ.txt</li>
+<li><span class='tag'>論文</span>ron_whelan-amen-break_論文.txt</li>
+</ul></details></section>
+<section class='panel' data-slug='hiphop-production-mix' style='display:none'>
+<h2 style='margin:.2rem 0'>hiphopにおける作成工程の主流と良いmixについて — 調査地図</h2>
+<div class='stats'><div class='stat'><b>3</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
+<div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き45件、全件照合OK）。地図づくりの2系統が同じ媒体・人物へ高率で再着地しており、新規検索でも既出への再着地が大半と見込まれるため飽和にも近い。 論点6（学術）は AES 本文と学術書が届かず、公式・専門資料＋本人証言の範囲が限界 — digest の Lv3 に未決着として明記した。</p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>本人 27</span> <span class='tag'>観察 2</span> <span class='tag'>公式 7</span> <span class='tag'>まとめ 2</span> <span class='tag'>論文 9</span> <span class='tag'>原文 12</span></p></div>
+<h3>図解</h3><div class='grid'>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="420" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">キックと808の共存 ― ぶつかる低音を、役割と自動制御で分ける</text>
+<text x="28" y="90" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">そのまま重ねると…</text>
+<rect x="28" y="105" width="400" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<path d="M45,190 L75,190 L88,120 L100,190 L150,190" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<path d="M45,205 Q120,160 200,205 T355,205 T430,205" fill="none" stroke="#c9a227" stroke-width="3"/>
+<text x="45" y="250" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">キック（赤）＝音の立ち上がり／808（黄）＝長く伸びる低音。</text>
+<text x="45" y="272" font-size="13.5" fill="#b03a1e" font-weight="400" text-anchor="start">同じ低音域でぶつかり、濁る。</text>
+<text x="470" y="90" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">サイドチェインで分ける</text>
+<rect x="470" y="105" width="400" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<path d="M485,150 L800,150" stroke="#d8cfbc" stroke-width="1.5"/>
+<path d="M485,150 L545,150 L560,195 L600,158 L660,150 L715,150 L730,195 L770,158 L860,150" fill="none" stroke="#c9a227" stroke-width="3"/>
+<circle cx="560" cy="128" r="7" fill="#b03a1e"/>
+<circle cx="730" cy="128" r="7" fill="#b03a1e"/>
+<text x="485" y="250" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">キックが鳴る瞬間だけ、808を 3〜6 dB 下げる（ダッキング）。</text>
+<text x="485" y="272" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">戻り（リリース）は速く 50〜100 ms。</text>
+<text x="28" y="322" font-size="15.5" fill="#1c1a17" font-weight="400" text-anchor="start">① チューニングを合わせる（808の音程を曲に合わせる）</text>
+<text x="28" y="348" font-size="15.5" fill="#1c1a17" font-weight="400" text-anchor="start">② 役割分担：キック＝当たる瞬間、808＝持続する低音とベースライン</text>
+<text x="28" y="374" font-size="15.5" fill="#1c1a17" font-weight="400" text-anchor="start">③ サイドチェイン：上の図のように、キックの瞬間だけ808が譲る</text>
+<text x="28" y="406" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：mat_unveil-lowend_まとめ.txt（3〜6 dB／50〜100 ms、キックと808は1つの楽器）。数値は原文の値。</text>
+</svg><p class='figcap'>図解：キックと808の共存（チューニング／役割分担／サイドチェイン3〜6 dB・リリース50〜100 ms）｜根拠：mat_unveil-lowend_まとめ.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="430" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">LUFSの誤解 ― -14 は「目標」ではなく、配信側が揃える参照値</text>
+<line x1="90" y1="120" x2="860" y2="120" stroke="#1c1a17" stroke-width="2"/>
+<line x1="90.0" y1="112" x2="90.0" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="90.0" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-18</text>
+<line x1="175.55555555555554" y1="112" x2="175.55555555555554" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="175.55555555555554" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-16</text>
+<line x1="261.1111111111111" y1="112" x2="261.1111111111111" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="261.1111111111111" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-14</text>
+<line x1="346.6666666666667" y1="112" x2="346.6666666666667" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="346.6666666666667" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-12</text>
+<line x1="432.22222222222223" y1="112" x2="432.22222222222223" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="432.22222222222223" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-10</text>
+<line x1="517.7777777777778" y1="112" x2="517.7777777777778" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="517.7777777777778" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-8</text>
+<line x1="603.3333333333334" y1="112" x2="603.3333333333334" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="603.3333333333334" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-6</text>
+<line x1="688.8888888888889" y1="112" x2="688.8888888888889" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="688.8888888888889" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-4</text>
+<line x1="774.4444444444445" y1="112" x2="774.4444444444445" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="774.4444444444445" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-2</text>
+<line x1="860.0" y1="112" x2="860.0" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="860.0" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">0</text>
+<text x="90" y="88" font-size="14" fill="#6b655c" font-weight="400" text-anchor="start">音の大きさ（LUFS、右ほど大きい）</text>
+<rect x="432.22222222222223" y="96" width="171.11111111111114" height="48" rx="6" fill="#b03a1e" stroke="none" stroke-width="1.5"/>
+<text x="517.7777777777778" y="82" font-size="14.5" fill="#b03a1e" font-weight="700" text-anchor="middle">商業ヒップホップの実測が多い範囲 -10〜-6</text>
+<line x1="175.55555555555554" y1="150" x2="175.55555555555554" y2="185" stroke="#2a6f6a" stroke-width="2.5"/>
+<text x="175.55555555555554" y="205" font-size="13" fill="#2a6f6a" font-weight="700" text-anchor="middle">Apple Music -16</text>
+<line x1="261.1111111111111" y1="150" x2="261.1111111111111" y2="185" stroke="#2a6f6a" stroke-width="2.5"/>
+<text x="261.1111111111111" y="205" font-size="13" fill="#2a6f6a" font-weight="700" text-anchor="middle">Spotify / YouTube / Tidal -14</text>
+<text x="450" y="238" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="middle">プラットフォーム側は、大きすぎる曲をこの参照値まで下げて再生する（正規化）。</text>
+<text x="450" y="262" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="middle">だから作る側が -14 に合わせて小さく作る必要はない、というのが公式・現場の証言。</text>
+<text x="28" y="302" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">チェックは「数値」だけでなく、環境を変えて聴く</text>
+<rect x="28" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="94" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">モノで聴く</text>
+<text x="94" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">（Auratone 1本など）</text>
+<rect x="173" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="239" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">車で聴く</text>
+<rect x="318" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="384" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">ヘッドホン</text>
+<rect x="463" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="529" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">ATC / NS10など</text>
+<text x="529" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">複数モニター巡回</text>
+<rect x="608" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="674" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">ラップトップや</text>
+<text x="674" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">小音量</text>
+<rect x="753" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="819" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">クラブと小型</text>
+<text x="819" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">スピーカーの両立</text>
+<text x="28" y="416" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：kou_splice-ozone-limiting_公式.txt（-16/-14）／mat_unveil-lowend_まとめ.txt・ken_prodbyaamir-loudness_観察.txt（実測）／hon_sos-mixedbyali-tpab_本人.txt ほか（チェック環境）。</text>
+</svg><p class='figcap'>図解：LUFSの誤解図（-14は正規化の参照値で目標ではない、商業実測-6〜-10との対比）とチェック環境｜根拠：kou_splice-ozone-limiting_公式.txt／mat_unveil-lowend_まとめ.txt／ken_prodbyaamir-loudness_観察.txt／hon_sos-mixedbyali-tpab_本人.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">ボーカルチェーンの順序 ― 録音側の定番と、mix側の処理</text>
+<text x="28" y="88" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">録音するとき（ハードウェア）</text>
+<rect x="28" y="105" width="262" height="78" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="42" y="133" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">Sony C800G</text>
+<text x="42" y="158" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">マイク</text>
+<line x1="292" y1="144" x2="316" y2="144" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="105" width="262" height="78" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="334" y="133" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">Neve 1073</text>
+<text x="334" y="158" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">プリアンプ</text>
+<line x1="584" y1="144" x2="608" y2="144" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="105" width="262" height="78" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="626" y="133" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">Tube-Tech CL-1B / LA-2A</text>
+<text x="626" y="158" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">コンプレッサー</text>
+<text x="626" y="176" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">（音量のばらつきを整える）</text>
+<text x="28" y="222" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">ミックスするとき（プラグイン）― Polo G のセッションの例</text>
+<rect x="28" y="238" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="40" y="263" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Auto-Tune EFX+</text>
+<text x="40" y="285" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">ピッチ補正は最初に、</text>
+<line x1="292" y1="268" x2="316" y2="268" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="238" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="332" y="263" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Soothe 2</text>
+<text x="332" y="285" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">耳に痛い響きを抑える</text>
+<line x1="584" y1="268" x2="608" y2="268" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="238" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="624" y="263" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-DS</text>
+<text x="624" y="285" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">「サ行」の刺さりを抑える</text>
+<rect x="28" y="310" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="40" y="335" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-C 2</text>
+<text x="40" y="357" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">コンプレッサー</text>
+<line x1="292" y1="340" x2="316" y2="340" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="310" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="332" y="335" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-Q 3</text>
+<text x="332" y="357" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">EQ（音の明るさ・太さ）</text>
+<line x1="584" y1="340" x2="608" y2="340" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="310" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="624" y="335" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-DS → SurferEQ 2</text>
+<text x="624" y="357" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">もう一度ディエッサー等</text>
+<text x="28" y="392" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：hon_sos-polog-hurtt_本人.txt（チェーン実例）／kou_antares-pitch-guide_公式.txt（ピッチ補正は最初に、という公式原則）。</text>
+</svg><p class='figcap'>図解：ボーカルチェーンの順序図（録音側 C800G→Neve 1073→CL-1B/LA-2A と mix側プラグイン列）｜根拠：hon_sos-polog-hurtt_本人.txt／kou_antares-pitch-guide_公式.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="430" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">作成工程の主流 ― 2-track先行、ステム後追い</text>
+<rect x="28" y="70" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="44" y="102" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">1. ビートが届く</text>
+<text x="44" y="130" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">ビートメイカーがステレオ1本</text>
+<text x="44" y="152" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">（2-track）をメール等で送る</text>
+<text x="44" y="178" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：ビートメイカー</text>
+<line x1="292" y1="130" x2="316" y2="130" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="70" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="336" y="102" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">2. 乗せて録る</text>
+<text x="336" y="130" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">ラッパーがビートを選んで</text>
+<text x="336" y="152" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">即興でラップ／録音</text>
+<text x="336" y="178" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：アーティスト＋録音エンジニア</text>
+<line x1="584" y1="130" x2="608" y2="130" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="70" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="628" y="102" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">3. 採用が決まる</text>
+<text x="628" y="130" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">曲として採用されて</text>
+<text x="628" y="152" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">初めて次へ進む</text>
+<text x="628" y="178" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：アーティスト側</text>
+<line x1="742" y1="192" x2="742" y2="230" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="28" y="235" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="44" y="267" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">4. ステムが来る</text>
+<text x="44" y="295" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">キック／スネア／ベース等</text>
+<text x="44" y="317" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">要素別のトラックが届く</text>
+<text x="44" y="343" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：プロデューサー</text>
+<line x1="292" y1="295" x2="316" y2="295" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="235" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="336" y="267" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">5. 本mix</text>
+<text x="336" y="295" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">ボーカルを前に、低音を整え</text>
+<text x="336" y="317" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">全体のバランスを作る</text>
+<text x="336" y="343" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：ミックスエンジニア</text>
+<line x1="584" y1="295" x2="608" y2="295" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="235" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="628" y="267" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">6. マスタリング</text>
+<text x="628" y="295" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">最終仕上げをして配信へ</text>
+<text x="628" y="343" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：マスタリングエンジニア</text>
+<line x1="742" y1="190" x2="742" y2="228" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="28" y="418" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：hon_sos-bainz-ski_本人.txt／hon_sos-future-firkins_本人.txt／hon_sos-trippie-heldens_本人.txt。Mike Deanのような一人一貫体制も併存する。</text>
+</svg><p class='figcap'>図解：作成工程フロー（2-track先行→ボーカル録音→ステム到着→本mix→マスタリングと分業）｜根拠：hon_sos-bainz-ski_本人.txt／hon_sos-future-firkins_本人.txt／hon_sos-trippie-heldens_本人.txt</p></div>
+</div>
+<h3>論点ボード</h3><div class='grid'>
+<div class='card'><h3>1. 作成工程の主流：工程順序と分業の実態</h3>
+<blockquote>The process is always the same. Young Thug, Gunna or another rapper from YSL Records comes into the studio, and they choose a beat to work with. The beat is loaded as a 2‑track into my Pro Tools recording template, and they start improvising over it. Thug often spends a lot of time chopping up the beat in Pro Tools and rearranging it, to get the exact structure he wants.</blockquote>
+<p class='ja'>訳：工程はいつも同じだ。Young Thug、Gunna、あるいはYSL Recordsの別のラッパーがスタジオに来て、作業するビートを選ぶ。そのビートは2-trackとして私のPro Tools録音テンプレートに読み込まれ、彼らはその上で即興を始める。Thugはしばしば、望む正確な構成を得るために、Pro Toolsでビートをチョップして並べ替えることに多くの時間を費やす。</p>
+<p class='src'>出典: sources/hon_sos-bainz-ski_本人.txt 93行目付近</p>
+<blockquote>The beatmakers will send me stereo mixes of their beats via email or drop them off in person. As a result I always have a large folder full of beats. Future and I work together in all sorts of situations: studios, hotel rooms, the tour bus, sometimes in my studio. He’ll be going through the folder with beats and will ask me to pull one out, and he’ll then overdub his vocals to it.</blockquote>
+<p class='ja'>訳：ビートメイカーたちは、自分のビートのステレオミックスをメールで送ってくるか、直接持ってくる。その結果、私はいつもビートでいっぱいの大きなフォルダを持っている。Futureと私はあらゆる状況で一緒に作業する：スタジオ、ホテルの部屋、ツアーバス、時には私のスタジオで。彼はビートの入ったフォルダを眺めていて、1つ取り出すよう私に頼み、そしてそれに自分のボーカルを重ね録り（オーバーダブ）する。</p>
+<p class='src'>出典: sources/hon_sos-future-firkins_本人.txt 100行目付近</p>
+<blockquote>I get the stems from the producer, and I do a rough mix from them. With stems I mean every individual track, like kick, snare, hi-hat, bass and so on.</blockquote>
+<p class='ja'>訳：私はプロデューサーからステムを受け取り、それらからラフミックスを作る。ステムとは、キック、スネア、ハイハット、ベースなど、すべての個別トラックのことだ。</p>
+<p class='src'>出典: sources/hon_sos-future-firkins_本人.txt 113行目付近</p>
+<blockquote>whenever somebody sends me a two‑track with vocals, the first thing I request is the full tracked‑out instrumental. If they don’t have it, I respectfully decline the job.</blockquote>
+<p class='ja'>訳：誰かがボーカル入りの2-track（two-track）を送ってくるたびに、私が最初に要求するのは、完全にトラック分けされた（tracked-out）インストゥルメンタルだ。それが無ければ、私は丁重にその仕事を断る。</p>
+<p class='src'>出典: sources/hon_sos-trippie-heldens_本人.txt 103行目付近</p>
+<blockquote>Mastering is just kind of the last step in the creative process and the first step in the sort of technical process of releasing a record.</blockquote>
+<p class='ja'>訳：マスタリングは、創造的プロセスの最後のステップのようなものであり、レコードをリリースするという技術的プロセスの最初のステップだ。</p>
+<p class='src'>出典: sources/hon_izotope-mancini_本人.txt 1559行目付近</p>
+<blockquote>Instead, I mix a little, I produce a little, I engineer a little, I master a little, and so on.</blockquote>
+<p class='ja'>訳：そうではなく、私は少しミックスし、少しプロデュースし、少しエンジニアリングし、少しマスタリングし、といった具合に（役割を行き来する）。</p>
+<p class='src'>出典: sources/hon_sos-mikedean_本人.txt 93行目付近</p>
+<blockquote>Everybody loved the sample, so No ID constructed a beat to it in 15‑20 minutes, and everybody was just going crazy.</blockquote>
+<p class='ja'>訳：みんなそのサンプルを気に入ったので、No IDが15〜20分でそれにビートを構築し、みんなはただ熱狂していた。</p>
+<p class='src'>出典: sources/hon_sos-youngguru_本人.txt 39行目付近</p>
+</div>
+<div class='card'><h3>2. ビートメイク工程の主流：サンプリング／プログラミング／DAW</h3>
+<blockquote>I started getting my beats out through a lot of different ways. I was emailing them. I’d be on Twitter and submit beats.</blockquote>
+<p class='ja'>訳：俺はいろいろな方法で自分のビートを外に出し始めた。メールで送っていた。Twitterにいて、ビートを投稿（submit）していた。</p>
+<p class='src'>出典: sources/hon_rbma-metroboomin_本人.txt 16行目付近</p>
+<blockquote>I tend to do drums in Ableton, or in FL Studio if you want the particular sound of that DAW.</blockquote>
+<p class='ja'>訳：俺はドラムをAbletonでやる傾向がある。あるいは、そのDAW特有の音が欲しいならFL Studioでやる。</p>
+<p class='src'>出典: sources/hon_sos-mikedean_本人.txt 121行目付近</p>
+<blockquote>is a pattern-based grid sequencer ideal for creating drum loops when Channels are loaded with the native Sampler, that holds a single percussion sample per Channel.</blockquote>
+<p class='ja'>訳：（FL StudioのStep Sequencerは）パターン・ベースのグリッド・シーケンサーで、チャンネルにネイティブのSamplerが読み込まれている場合にドラムループを作るのに理想的だ。そのSamplerは、チャンネルごとに1つのパーカッション・サンプルを保持する。</p>
+<p class='src'>出典: sources/kou_flstudio-workflow_公式.txt 31行目付近</p>
+<blockquote>I asked them to show me how to use it and I made a beat, I took that little Fabolous &quot;Holla Back,&quot; played that over and made into like a Southern No Limit-sounding beat.</blockquote>
+<p class='ja'>訳：使い方を教えてくれるよう頼んで、ビートを作った。Fabolousの“Holla Back”のあの小さな部分を取り、その上で演奏して、Southern（南部風）のNo Limitのようなサウンドのビートに仕上げた。</p>
+<p class='src'>出典: sources/hon_fader-mikewill_本人.txt 44行目付近</p>
+<blockquote>He works by sampling a section, and then cutting it up and putting words and phrases and chord changes under different keyboard keys, in this case on the Ensoniq ASR10.</blockquote>
+<p class='ja'>訳：彼は、あるセクションをサンプリングし、それを切り刻んで、言葉やフレーズやコード変化を異なるキーボードの鍵盤の下に配置することで作業する。この場合はEnsoniq ASR10で。</p>
+<p class='src'>出典: sources/hon_sos-marroquin_本人.txt 36行目付近</p>
+<blockquote>Thug often spends a lot of time chopping up the beat in Pro Tools and rearranging it,</blockquote>
+<p class='ja'>訳：Thugはしばしば、Pro Toolsでビートをチョップして並べ替えることに多くの時間を費やす、</p>
+<p class='src'>出典: sources/hon_sos-bainz-ski_本人.txt 93行目付近</p>
+<blockquote>Drake asking for the drums to be taken out of a track, or for me to &#x27;lo-fi&#x27; an entire song, and me initially saying, &#x27;You can&#x27;t take the drums out, the record won&#x27;t move,&#x27; or &#x27;You can&#x27;t take all the top end out&#x27; — and then me realising that I could, and that it would give a unique perspective on his message.</blockquote>
+<p class='ja'>訳：Drakeが、トラックからドラムを取り除くよう、あるいは曲全体を『ローファイ（lo-fi）』にするよう求め、私が最初は『ドラムは取り除けない、レコードが動かなくなる』とか『トップエンド（高音域）は全部取り除けない』と言い――そしてその後、自分にはそれができて、それが彼のメッセージに独特の視点を与えるだろうと気づいたこと。</p>
+<p class='src'>出典: sources/hon_sos-40shebib_本人.txt 30行目付近</p>
+</div>
+<div class='card'><h3>3. ボーカル録音・処理の工程：チェーンの順序と役割</h3>
+<blockquote>Our primary vocal chain is a Sony C800G, going into a Neve 1073, and then a Tube‑Tech CL‑1B or an LA‑2A.</blockquote>
+<p class='ja'>訳：私たちの主要なボーカルチェーンは、Sony C800GからNeve 1073に入り、次にTube-Tech CL-1BまたはLA-2Aへ行く。</p>
+<p class='src'>出典: sources/hon_sos-polog-hurtt_本人.txt 41行目付近</p>
+<blockquote>All vocal audio tracks have the same plug‑in chain on the inserts: Antares Auto‑Tune EFX+, Oeksound Soothe 2, FabFilter Pro‑DS, FabFilter Pro‑C 2, FabFilter Pro‑Q 3, another Pro‑DS, and the Focusrite [Sound Radix] SurferEQ 2.</blockquote>
+<p class='ja'>訳：すべてのボーカル・オーディオ・トラックは、インサートに同じプラグインチェーンを持っている：Antares Auto-Tune EFX+、Oeksound Soothe 2、FabFilter Pro-DS、FabFilter Pro-C 2、FabFilter Pro-Q 3、もう1つのPro-DS、そしてFocusrite［Sound Radix］SurferEQ 2。</p>
+<p class='src'>出典: sources/hon_sos-polog-hurtt_本人.txt 67行目付近</p>
+<blockquote>signal chain comprising Antares Auto-Tune, UAD 1176LN E, Waves Renaissance Vox, FabFilter Pro-DS, Waves C6, another Pro-DS, FabFilter Pro-Q2 and another C6,</blockquote>
+<p class='ja'>訳：Antares Auto-Tune、UAD 1176LN E、Waves Renaissance Vox、FabFilter Pro-DS、Waves C6、もう1つのPro-DS、FabFilter Pro-Q2、そしてもう1つのC6から構成されるシグナルチェーン、</p>
+<p class='src'>出典: sources/hon_sos-21savage-maddmix_本人.txt 57行目付近</p>
+<blockquote>Next is the RVox, which is also is a good plug-in for bringing the vocals up front and making them really full. It is very subtle, but it makes a big difference. If I feel like the vocal does not sit up front enough I put that on, compress it a little bit, and it usually fixes the problem for me.</blockquote>
+<p class='ja'>訳：次はRVoxで、これもボーカルを前に出し、とても豊かにするための良いプラグインだ。とても繊細（subtle）だが、大きな違いを生む。ボーカルが十分に前に出ていないと感じたら、それを入れて少しコンプレッサーをかけると、大抵は私の問題を解決してくれる。</p>
+<p class='src'>出典: sources/hon_sos-21savage-maddmix_本人.txt 60行目付近</p>
+<blockquote>Pitch correction should run early in the signal chain, on a clean, dry, uncompressed signal — before EQ, compression, reverb, and effects.</blockquote>
+<p class='ja'>訳：ピッチ補正は、シグナルチェーンの早い段階で、クリーンでドライな、コンプレッサーのかかっていない信号に対して実行すべきだ――EQ、コンプレッション、リバーブ、エフェクトの前に。</p>
+<p class='src'>出典: sources/kou_antares-pitch-guide_公式.txt 25行目付近</p>
+<blockquote>Set retune speed to 0 and AutoTune stops correcting — it starts performing.</blockquote>
+<p class='ja'>訳：リチューン・スピード（retune speed）を0に設定すると、AutoTuneは補正をやめる――演奏し始めるのだ。</p>
+<p class='src'>出典: sources/kou_antares-rap-autotune_公式.txt 14行目付近</p>
+<blockquote>I set up a mono record track for his vocal, and the output of that mono track goes to bus 1 and 2. I also set up an aux track with input from bus 1 and 2, so that anything I put on, plug-in-wise, is not printed on the record track, but you are still able to hear the effects in real time while recording.</blockquote>
+<p class='ja'>訳：私は彼のボーカル用にモノの録音トラックを設定し、そのモノトラックの出力はバス1と2へ行く。私はまた、バス1と2からの入力を持つauxトラックも設定する。そうすることで、私がプラグインでかけるものは何であれ、録音トラックには印刷（プリント＝固定）されず、それでも録音中にリアルタイムでエフェクトを聴くことができる。</p>
+<p class='src'>出典: sources/hon_sos-future-firkins_本人.txt 108行目付近</p>
+</div>
+<div class='card'><h3>4. 良いmixの判断基準：本人の言語化（ローエンド／ボーカル／ラウドネス）</h3>
+<blockquote>you are being paid for your taste. You&#x27;re not hired just to make the rough mix sound better. You are the last line of defence, creatively,</blockquote>
+<p class='ja'>訳：あなたは自分のテイスト（taste＝判断・好み）に対して報酬を受け取っている。ラフミックスをより良く聴かせるためだけに雇われているのではない。あなたは創造的な意味で最後の防衛線なのだ、</p>
+<p class='src'>出典: sources/hon_sos-jaycenjoshua_本人.txt 94行目付近</p>
+<blockquote>my idea of mixing is to make listening to a record like a movie experience. Every song is like a story,</blockquote>
+<p class='ja'>訳：ミックスについての私の考えは、レコードを聴くことを映画の体験のようにすることだ。すべての曲は物語のようなものだ、</p>
+<p class='src'>出典: sources/hon_sos-jaycenjoshua_本人.txt 94行目付近</p>
+<blockquote>Hip-hop mixes are usually judged on two things before anything else: does the low end hit, and can you hear every word of the vocal.</blockquote>
+<p class='ja'>訳：ヒップホップのミックスは通常、他の何よりもまず2つのことで判断される：ローエンド（低音）は当たるか、そしてボーカルのすべての言葉が聞こえるか。</p>
+<p class='src'>出典: sources/mat_unveil-lowend_まとめ.txt 14行目付近</p>
+<blockquote>Sidechain ducking of the 808 from the kick, 3 to 6 dB with a fast release of 50 to 100 ms, keeps the transient clear</blockquote>
+<p class='ja'>訳：キックによる808のサイドチェイン・ダッキングを、速いリリース50〜100 msで3〜6 dB行うことで、トランジェント（音の立ち上がり）をクリアに保つ。</p>
+<p class='src'>出典: sources/mat_unveil-lowend_まとめ.txt 18行目付近</p>
+<blockquote>Rap vocals are usually dry, upfront and dense.</blockquote>
+<p class='ja'>訳：ラップのボーカルは通常、ドライで、前方にあり（upfront）、密度が高い。</p>
+<p class='src'>出典: sources/mat_unveil-lowend_まとめ.txt 20行目付近</p>
+<blockquote>I am not willing to sacrifice the dynamic range of a song just to get a loud 808.</blockquote>
+<p class='ja'>訳：私は、大きな808を得るためだけに、曲のダイナミックレンジを犠牲にするつもりはない。</p>
+<p class='src'>出典: sources/hon_sos-future-firkins_本人.txt 98行目付近</p>
+<blockquote>But if you pan it just to the left or the right, you will be surprised how much the vocal suddenly becomes more clear and more to the forefront.</blockquote>
+<p class='ja'>訳：しかし、それ（ハイハット等）を左か右に少しだけパン（定位）すれば、ボーカルが突然どれほどクリアになり、どれほど前面に出るかに驚くだろう。</p>
+<p class='src'>出典: sources/hon_sos-trippie-heldens_本人.txt 123行目付近</p>
+<blockquote>I have a parallel distortion aux track on the 808, with the UAD TS Overdrive for some colour, followed by the Waves RBass. The distortion adds to the perception of the 808. It is just a vibe. For some reason a bit of distortion on an 808 makes it feel like it hits a little harder.</blockquote>
+<p class='ja'>訳：私には808にパラレル（並行）の歪みauxトラックがあり、色付けのためにUAD TS Overdrive、その後にWaves RBassが続く。その歪みは808の知覚を増す。それはまさに雰囲気（vibe）だ。なぜか、808に少し歪みがあると、少し強く当たるように感じるのだ。</p>
+<p class='src'>出典: sources/hon_sos-tillie-lilbaby_本人.txt 74行目付近</p>
+<blockquote>The song was about the sample, the vocals, and the kick drums, and I wanted Kanye’s vocal and the lyrics to be the focal point,</blockquote>
+<p class='ja'>訳：その曲はサンプル、ボーカル、そしてキックドラムについてのもので、私はKanyeのボーカルとリリック（歌詞）を焦点（focal point）にしたかった、</p>
+<p class='src'>出典: sources/hon_sos-marroquin_本人.txt 37行目付近</p>
+</div>
+<div class='card'><h3>5. ミックスの実務的なチェック方法：モノ／再生環境／リファレンス</h3>
+<blockquote>when you listen in mono, you can gauge the true value of how everything sits in the mix.</blockquote>
+<p class='ja'>訳：モノで聴くと、ミックスの中で全てがどのように収まっているかの真の価値を測ることができる。</p>
+<p class='src'>出典: sources/hon_sos-mixedbyali-tpab_本人.txt 133行目付近</p>
+<blockquote>spend a day living with the mix, listening to it on all sorts of different speakers and in different situations.</blockquote>
+<p class='ja'>訳：ミックスと1日一緒に過ごし、あらゆる種類の異なるスピーカーで、異なる状況で聴くこと。</p>
+<p class='src'>出典: sources/hon_sos-mixedbyali-tpab_本人.txt 118行目付近</p>
+<blockquote>put it on a flash drive and listen in the car.</blockquote>
+<p class='ja'>訳：フラッシュドライブ（USBメモリ）に入れて、車で聴く。</p>
+<p class='src'>出典: sources/hon_sos-future-firkins_本人.txt 119行目付近</p>
+<blockquote>but I also want my mixes to sound good on headphones, in the car, on laptop speakers, and so on.</blockquote>
+<p class='ja'>訳：しかし私はまた、自分のミックスがヘッドホンで、車で、ラップトップのスピーカーで、といった具合に良く聴こえることも望んでいる。</p>
+<p class='src'>出典: sources/hon_sos-future-firkins_本人.txt 98行目付近</p>
+<blockquote>One of the biggest challenges with urban music is always to make it sound big in the clubs, but also on small home speakers.</blockquote>
+<p class='ja'>訳：アーバン・ミュージックにおける最大の課題の1つは常に、クラブで大きく聴こえるようにすることだが、小さな家庭用スピーカーでも（同じように）聴こえるようにすることだ。</p>
+<p class='src'>出典: sources/hon_sos-marroquin_本人.txt 68行目付近</p>
+<blockquote>I start mixing on my headphones, the open-backed Sennheiser HD 800S, and then I&#x27;ll flick to the ATCs, and then the NS10s, and then I go back to the headphones.</blockquote>
+<p class='ja'>訳：私はヘッドホン、開放型のSennheiser HD 800Sでミックスを始め、次にATC（モニター）に切り替え、次にNS10に切り替え、そしてヘッドホンに戻る。</p>
+<p class='src'>出典: sources/hon_sos-21savage-maddmix_本人.txt 48行目付近</p>
+<blockquote>we did 90 percent of the mix of that song the day we tracked it.</blockquote>
+<p class='ja'>訳：私たちはその曲のミックスの90パーセントを、録音（トラッキング）したその日に終えた。</p>
+<p class='src'>出典: sources/hon_sos-stuartwhite_本人.txt 29行目付近</p>
+</div>
+<div class='card'><h3>6. 専門資料の知見と通説とのズレ：ラウドネスとマスタリング</h3>
+<blockquote>genres that rely heavily on rhythm shouldn’t be pushed as hard as others. Since the drums are likely the loudest mix elements, they’ll hit the limiter first, and will be more and more compressed the harder we push the limiter. We’re met with the choice, get another dB or two in overall level, or let the kick really hit.</blockquote>
+<p class='ja'>訳：リズムに強く依存するジャンルは、他のジャンルほど強く押すべきではない。ドラムはおそらく最も大きなミックス要素であるため、最初にリミッターに当たることになり、リミッターを強く押せば押すほど、ますますコンプレッションがかかることになる。私たちは、全体のレベルでもう1〜2 dB得るか、それともキックを本当に当たらせるか、という選択に直面する。</p>
+<p class='src'>出典: sources/kou_izotope-wyner_公式.txt 1595行目付近</p>
+<blockquote>make a separate master for every streaming option, and you shouldn’t worry about hitting some LUFS level that’s etched in stone.</blockquote>
+<p class='ja'>訳：ストリーミングの選択肢ごとに別々のマスターを作る必要はなく、石に刻まれたようなLUFSレベルに当てることを心配すべきではない。</p>
+<p class='src'>出典: sources/kou_izotope-wyner_公式.txt 1597行目付近</p>
+<blockquote>Spotify does not penalize loud masters, and major label mastering engineers do not master to -14 LUFS.</blockquote>
+<p class='ja'>訳：Spotifyは大きな（音圧の高い）マスターを罰することはなく、メジャーレーベルのマスタリングエンジニアは-14 LUFSに合わせてマスターしない。</p>
+<p class='src'>出典: sources/ken_prodbyaamir-loudness_観察.txt 38行目付近</p>
+<blockquote>Commercial rap, trap, pop, EDM, and modern rock tracks are consistently mastered between -9 LUFS and -6 LUFS Integrated.</blockquote>
+<p class='ja'>訳：商業的なラップ、トラップ、ポップ、EDM、そしてモダンロックのトラックは、一貫してIntegrated（統合値）で-9 LUFSから-6 LUFSの間でマスターされている。</p>
+<p class='src'>出典: sources/ken_prodbyaamir-loudness_観察.txt 39行目付近</p>
+<blockquote>Apple Music: -16 LUFS
+YouTube: -14 LUFS
+Spotify: -14 LUFS
+Tidal: -14 LUFS</blockquote>
+<p class='ja'>訳：Apple Music：-16 LUFS／YouTube：-14 LUFS／Spotify：-14 LUFS／Tidal：-14 LUFS</p>
+<p class='src'>出典: sources/kou_splice-ozone-limiting_公式.txt 124行目付近</p>
+<blockquote>I leave everything to do with the loudness wars for Colin to do. I actually hate the loudness wars.</blockquote>
+<p class='ja'>訳：ラウドネス戦争（音圧競争）に関する全てはColinに任せている。私は実はラウドネス戦争が大嫌いだ。</p>
+<p class='src'>出典: sources/hon_sos-tillie-lilbaby_本人.txt 70行目付近</p>
+<blockquote>My mastering is more about the vibe of the music than technically being perfect.</blockquote>
+<p class='ja'>訳：私のマスタリングは、技術的に完璧であることよりも、音楽の雰囲気（vibe）についてのものだ。</p>
+<p class='src'>出典: sources/hon_audiofanzine-leonard_本人.txt 712行目付近</p>
+<blockquote>Commercial hip-hop masters are often reported around -6 to -10 LUFS integrated, among the louder releases in popular music; treat that as an observed range, not a rule.</blockquote>
+<p class='ja'>訳：商業的なヒップホップのマスターは、Integrated（統合値）で-6〜-10 LUFS前後と報告されることが多く、ポピュラー音楽の中でも大きな（音圧の高い）リリースの部類に入る；これは規則ではなく、観測された範囲として扱うこと。</p>
+<p class='src'>出典: sources/mat_unveil-lowend_まとめ.txt 23行目付近</p>
+</div>
+</div>
+<details class='card digest'><summary>詳細レポート Lv1〜Lv3 を開く</summary><p>原文26件（取得成功・本人／公式が中心）から抜き書き45件（全件機械照合済み）に基づく解説。引用はすべて原文ママで、出典ファイル名を併記した。抜き書きの一覧は report.html、ボード形式のまとめは調査ボード（index.html）を参照。</p>
+<hr>
+<h3>Lv1 — 前提知識なし向け：ビートが先、歌は後。良いmixとは「低音が効いて、言葉が全部聞こえる」こと</h3>
+<p><strong>まず言葉だけ（前提知識ゼロで読むために）</strong>：ビート＝ラップの伴奏トラック。2-track＝キックやスネアなどが全部混ざったステレオ1本の状態。ステム＝キック／スネア／ベースなど要素ごとに分かれたトラック。コンプ（コンプレッサー）＝音量のばらつきを整える道具。EQ＝音の明るさや太さを調整する道具。mix（ミックス）＝各トラックの音量・音質・位置を整えて1曲にまとめる作業。マスタリング＝完成したmixへの最終仕上げ。LUFS＝音の大きさ（ラウドネス）の単位。</p>
+<p>今のヒップホップは、まず「ビート」と呼ばれる伴奏トラックが先にあり、ラッパーがその場でそれに合わせて歌う／ラップする形が主流だ。YSLのエンジニア Bainz は工程をこう語る。</p>
+<blockquote>
+&quot;The process is always the same. Young Thug, Gunna or another rapper from YSL Records comes into the studio, and they choose a beat to work with. The beat is loaded as a 2‑track into my Pro Tools recording template, and they start improvising over it. Thug often spends a lot of time chopping up the beat in Pro Tools and rearranging it, to get the exact structure he wants.&quot;
+訳：工程はいつも同じだ。Young Thug、Gunna、あるいはYSL Recordsの別のラッパーがスタジオに来て、作業するビートを選ぶ。そのビートは2-trackとして私のPro Tools録音テンプレートに読み込まれ、彼らはその上で即興を始める。Thugはしばしば、望む正確な構成を得るために、Pro Toolsでビートをチョップして並べ替えることに多くの時間を費やす。
+（hon_sos-bainz-ski_本人.txt 93行目付近）
+</blockquote>
+<p>ビートは作り手（ビートメイカー）からステレオ1本の形で届くのが普通で、Future のエンジニア Seth Firkins はその受け渡しをこう証言する。</p>
+<blockquote>
+&quot;The beatmakers will send me stereo mixes of their beats via email or drop them off in person. As a result I always have a large folder full of beats. Future and I work together in all sorts of situations: studios, hotel rooms, the tour bus, sometimes in my studio. He’ll be going through the folder with beats and will ask me to pull one out, and he’ll then overdub his vocals to it.&quot;
+訳：ビートメイカーたちは、自分のビートのステレオミックスをメールで送ってくるか、直接持ってくる。その結果、私はいつもビートでいっぱいの大きなフォルダを持っている。Futureと私はあらゆる状況で一緒に作業する：スタジオ、ホテルの部屋、ツアーバス、時には私のスタジオで。彼はビートの入ったフォルダを眺めていて、1つ取り出すよう私に頼み、そしてそれに自分のボーカルを重ね録り（オーバーダブ）する。
+（hon_sos-future-firkins_本人.txt 100行目付近）
+</blockquote>
+<p>その上で「良いmix」の物差しは、意外なほどシンプルだ。教育コンテンツ Unveil Academy の整理では、ヒップホップのmixはまず2点で判断される。</p>
+<blockquote>
+&quot;Hip-hop mixes are usually judged on two things before anything else: does the low end hit, and can you hear every word of the vocal.&quot;
+訳：ヒップホップのミックスは通常、他の何よりもまず2つのことで判断される：ローエンド（低音）は当たるか、そしてボーカルのすべての言葉が聞こえるか。
+（mat_unveil-lowend_まとめ.txt 14行目付近）
+</blockquote>
+<p>ラップの声は「乾いて、前に出て、密度が高い」のが標準形だという。</p>
+<blockquote>
+&quot;Rap vocals are usually dry, upfront and dense.&quot;
+訳：ラップのボーカルは通常、ドライで、前方にあり（upfront）、密度が高い。
+（mat_unveil-lowend_まとめ.txt 20行目付近）
+</blockquote>
+<p>そして曲の最後の仕上げ＝マスタリングについて、Kendrick Lamar 等を手がけた Emerson Mancini は、その位置づけをこう定義する。</p>
+<blockquote>
+&quot;Mastering is just kind of the last step in the creative process and the first step in the sort of technical process of releasing a record.&quot;
+訳：マスタリングは、創造的プロセスの最後のステップのようなものであり、レコードをリリースするという技術的プロセスの最初のステップだ。
+（hon_izotope-mancini_本人.txt 1559行目付近）
+</blockquote>
+<hr>
+<h3>Lv2 — 近い分野を知る人向け：2-track先行・ステム後追いの分業と、テンプレートの両義性</h3>
+<h4>工程の実態：採用が決まってからステムが来る</h4>
+<p>Firkins の証言では、アルバム収録が決まった段階で初めて要素別トラック（ステム）が届き、そこで初めて本当の意味のmixができる。</p>
+<blockquote>
+&quot;I get the stems from the producer, and I do a rough mix from them. With stems I mean every individual track, like kick, snare, hi-hat, bass and so on.&quot;
+訳：私はプロデューサーからステムを受け取り、それらからラフミックスを作る。ステムとは、キック、スネア、ハイハット、ベースなど、すべての個別トラックのことだ。
+（hon_sos-future-firkins_本人.txt 113行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="430" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">作成工程の主流 ― 2-track先行、ステム後追い</text>
+<rect x="28" y="70" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="44" y="102" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">1. ビートが届く</text>
+<text x="44" y="130" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">ビートメイカーがステレオ1本</text>
+<text x="44" y="152" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">（2-track）をメール等で送る</text>
+<text x="44" y="178" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：ビートメイカー</text>
+<line x1="292" y1="130" x2="316" y2="130" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="70" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="336" y="102" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">2. 乗せて録る</text>
+<text x="336" y="130" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">ラッパーがビートを選んで</text>
+<text x="336" y="152" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">即興でラップ／録音</text>
+<text x="336" y="178" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：アーティスト＋録音エンジニア</text>
+<line x1="584" y1="130" x2="608" y2="130" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="70" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="628" y="102" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">3. 採用が決まる</text>
+<text x="628" y="130" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">曲として採用されて</text>
+<text x="628" y="152" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">初めて次へ進む</text>
+<text x="628" y="178" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：アーティスト側</text>
+<line x1="742" y1="192" x2="742" y2="230" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="28" y="235" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="44" y="267" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">4. ステムが来る</text>
+<text x="44" y="295" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">キック／スネア／ベース等</text>
+<text x="44" y="317" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">要素別のトラックが届く</text>
+<text x="44" y="343" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：プロデューサー</text>
+<line x1="292" y1="295" x2="316" y2="295" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="235" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="336" y="267" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">5. 本mix</text>
+<text x="336" y="295" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">ボーカルを前に、低音を整え</text>
+<text x="336" y="317" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">全体のバランスを作る</text>
+<text x="336" y="343" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：ミックスエンジニア</text>
+<line x1="584" y1="295" x2="608" y2="295" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="235" width="262" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="628" y="267" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">6. マスタリング</text>
+<text x="628" y="295" font-size="14.5" fill="#1c1a17" font-weight="400" text-anchor="start">最終仕上げをして配信へ</text>
+<text x="628" y="343" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">担当：マスタリングエンジニア</text>
+<line x1="742" y1="190" x2="742" y2="228" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="28" y="418" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：hon_sos-bainz-ski_本人.txt／hon_sos-future-firkins_本人.txt／hon_sos-trippie-heldens_本人.txt。Mike Deanのような一人一貫体制も併存する。</text>
+</svg><p class='figcap'>図解：作成工程フロー（2-track先行→ボーカル録音→ステム到着→本mix→マスタリングと分業）｜根拠：hon_sos-bainz-ski_本人.txt／hon_sos-future-firkins_本人.txt／hon_sos-trippie-heldens_本人.txt</p></div>
+<p>逆に Trippie Redd の Koen Heldens は、ステムが無い仕事そのものを断る側だ。</p>
+<blockquote>
+&quot;whenever somebody sends me a two‑track with vocals, the first thing I request is the full tracked‑out instrumental. If they don’t have it, I respectfully decline the job.&quot;
+訳：誰かがボーカル入りの2-track（two-track）を送ってくるたびに、私が最初に要求するのは、完全にトラック分けされた（tracked-out）インストゥルメンタルだ。それが無ければ、私は丁重にその仕事を断る。
+（hon_sos-trippie-heldens_本人.txt 103行目付近）
+</blockquote>
+<p>制作の速さも特徴で、Young Guru の証言では No ID がサンプルからビートを組み立てるのに要したのは15〜20分だった。</p>
+<blockquote>
+&quot;Everybody loved the sample, so No ID constructed a beat to it in 15‑20 minutes, and everybody was just going crazy.&quot;
+訳：みんなそのサンプルを気に入ったので、No IDが15〜20分でそれにビートを構築し、みんなはただ熱狂していた。
+（hon_sos-youngguru_本人.txt 39行目付近）
+</blockquote>
+<p>分業は絶対ではなく、Mike Dean はプロデュース／エンジニアリング／mix／マスタリングを一人で行き来する体制を語る。</p>
+<blockquote>
+&quot;Instead, I mix a little, I produce a little, I engineer a little, I master a little, and so on.&quot;
+訳：そうではなく、私は少しミックスし、少しプロデュースし、少しエンジニアリングし、少しマスタリングし、といった具合に（役割を行き来する）。
+（hon_sos-mikedean_本人.txt 93行目付近）
+</blockquote>
+<p>ビート供給の経路はメールとSNSが主流化した。Metro Boomin 本人の語り：</p>
+<blockquote>
+&quot;I started getting my beats out through a lot of different ways. I was emailing them. I’d be on Twitter and submit beats.&quot;
+訳：俺はいろいろな方法で自分のビートを外に出し始めた。メールで送っていた。Twitterにいて、ビートを投稿（submit）していた。
+（hon_rbma-metroboomin_本人.txt 16行目付近）
+</blockquote>
+<p>機材面では、Mike Dean はドラム制作に Ableton や FL Studio を使い分ける。</p>
+<blockquote>
+&quot;I tend to do drums in Ableton, or in FL Studio if you want the particular sound of that DAW.&quot;
+訳：俺はドラムをAbletonでやる傾向がある。あるいは、そのDAW特有の音が欲しいならFL Studioでやる。
+（hon_sos-mikedean_本人.txt 121行目付近）
+</blockquote>
+<p>FL Studio 公式マニュアルは、その核となる Step Sequencer をこう定義する。</p>
+<blockquote>
+&quot;is a pattern-based grid sequencer ideal for creating drum loops when Channels are loaded with the native Sampler, that holds a single percussion sample per Channel.&quot;
+訳：（FL StudioのStep Sequencerは）パターン・ベースのグリッド・シーケンサーで、チャンネルにネイティブのSamplerが読み込まれている場合にドラムループを作るのに理想的だ。そのSamplerは、チャンネルごとに1つのパーカッション・サンプルを保持する。
+（kou_flstudio-workflow_公式.txt 31行目付近）
+</blockquote>
+<p>サンプリング側の古典形は Kanye West の ASR-10 の使い方で、Marroquin の記事が伝える。</p>
+<blockquote>
+&quot;He works by sampling a section, and then cutting it up and putting words and phrases and chord changes under different keyboard keys, in this case on the Ensoniq ASR10.&quot;
+訳：彼は、あるセクションをサンプリングし、それを切り刻んで、言葉やフレーズやコード変化を異なるキーボードの鍵盤の下に配置することで作業する。この場合はEnsoniq ASR10で。
+（hon_sos-marroquin_本人.txt 36行目付近）
+</blockquote>
+<p>録音現場ではアーティスト側がビートを切り刻んで構成を作り替えることも工程の一部になっている（Bainz）。</p>
+<blockquote>
+&quot;Thug often spends a lot of time chopping up the beat in Pro Tools and rearranging it,&quot;
+訳：Thugはしばしば、Pro Toolsでビートをチョップして並べ替えることに多くの時間を費やす、
+（hon_sos-bainz-ski_本人.txt 93行目付近）
+</blockquote>
+<h4>ボーカルチェーン：録音側の定番と、mix側の「前に出す」処理</h4>
+<p>Polo G の Todd Hurtt の録音チェーンは、C800G→Neve 1073→CL-1B／LA-2A という定番だ。</p>
+<blockquote>
+&quot;Our primary vocal chain is a Sony C800G, going into a Neve 1073, and then a Tube‑Tech CL‑1B or an LA‑2A.&quot;
+訳：私たちの主要なボーカルチェーンは、Sony C800GからNeve 1073に入り、次にTube-Tech CL-1BまたはLA-2Aへ行く。
+（hon_sos-polog-hurtt_本人.txt 41行目付近）
+</blockquote>
+<p>同じセッションのmix側チェーンは、Auto-Tune EFX+ から始まるプラグイン列だった。</p>
+<blockquote>
+&quot;All vocal audio tracks have the same plug‑in chain on the inserts: Antares Auto‑Tune EFX+, Oeksound Soothe 2, FabFilter Pro‑DS, FabFilter Pro‑C 2, FabFilter Pro‑Q 3, another Pro‑DS, and the Focusrite [Sound Radix] SurferEQ 2.&quot;
+訳：すべてのボーカル・オーディオ・トラックは、インサートに同じプラグインチェーンを持っている：Antares Auto-Tune EFX+、Oeksound Soothe 2、FabFilter Pro-DS、FabFilter Pro-C 2、FabFilter Pro-Q 3、もう1つのPro-DS、そしてFocusrite［Sound Radix］SurferEQ 2。
+（hon_sos-polog-hurtt_本人.txt 67行目付近）
+</blockquote>
+<p>21 Savage の Maddmix のチェーンは、Auto-Tune→1176→R-Vox→Pro-DS→C6→Pro-DS→Pro-Q2→C6 という多段構成で、R-Vox の役割は本人が「前に出す」ことだと説明する。</p>
+<blockquote>
+&quot;signal chain comprising Antares Auto-Tune, UAD 1176LN E, Waves Renaissance Vox, FabFilter Pro-DS, Waves C6, another Pro-DS, FabFilter Pro-Q2 and another C6,&quot;
+訳：Antares Auto-Tune、UAD 1176LN E、Waves Renaissance Vox、FabFilter Pro-DS、Waves C6、もう1つのPro-DS、FabFilter Pro-Q2、そしてもう1つのC6から構成されるシグナルチェーン、
+（hon_sos-21savage-maddmix_本人.txt 57行目付近）
+</blockquote>
+<blockquote>
+&quot;Next is the RVox, which is also is a good plug-in for bringing the vocals up front and making them really full. It is very subtle, but it makes a big difference. If I feel like the vocal does not sit up front enough I put that on, compress it a little bit, and it usually fixes the problem for me.&quot;
+訳：次はRVoxで、これもボーカルを前に出し、とても豊かにするための良いプラグインだ。とても繊細（subtle）だが、大きな違いを生む。ボーカルが十分に前に出ていないと感じたら、それを入れて少しコンプレッサーをかけると、大抵は私の問題を解決してくれる。
+（hon_sos-21savage-maddmix_本人.txt 60行目付近）
+</blockquote>
+<p>メーカー公式の原則は逆にシンプルで、ピッチ補正はチェーンの最初、ドライな信号に置く。</p>
+<blockquote>
+&quot;Pitch correction should run early in the signal chain, on a clean, dry, uncompressed signal — before EQ, compression, reverb, and effects.&quot;
+訳：ピッチ補正は、シグナルチェーンの早い段階で、クリーンでドライな、コンプレッサーのかかっていない信号に対して実行すべきだ――EQ、コンプレッション、リバーブ、エフェクトの前に。
+（kou_antares-pitch-guide_公式.txt 25行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="400" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">ボーカルチェーンの順序 ― 録音側の定番と、mix側の処理</text>
+<text x="28" y="88" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">録音するとき（ハードウェア）</text>
+<rect x="28" y="105" width="262" height="78" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="42" y="133" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">Sony C800G</text>
+<text x="42" y="158" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">マイク</text>
+<line x1="292" y1="144" x2="316" y2="144" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="105" width="262" height="78" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="334" y="133" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">Neve 1073</text>
+<text x="334" y="158" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">プリアンプ</text>
+<line x1="584" y1="144" x2="608" y2="144" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="105" width="262" height="78" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="626" y="133" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">Tube-Tech CL-1B / LA-2A</text>
+<text x="626" y="158" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">コンプレッサー</text>
+<text x="626" y="176" font-size="13" fill="#6b655c" font-weight="400" text-anchor="start">（音量のばらつきを整える）</text>
+<text x="28" y="222" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">ミックスするとき（プラグイン）― Polo G のセッションの例</text>
+<rect x="28" y="238" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="40" y="263" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Auto-Tune EFX+</text>
+<text x="40" y="285" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">ピッチ補正は最初に、</text>
+<line x1="292" y1="268" x2="316" y2="268" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="238" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="332" y="263" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Soothe 2</text>
+<text x="332" y="285" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">耳に痛い響きを抑える</text>
+<line x1="584" y1="268" x2="608" y2="268" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="238" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="624" y="263" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-DS</text>
+<text x="624" y="285" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">「サ行」の刺さりを抑える</text>
+<rect x="28" y="310" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="40" y="335" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-C 2</text>
+<text x="40" y="357" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">コンプレッサー</text>
+<line x1="292" y1="340" x2="316" y2="340" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="310" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="332" y="335" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-Q 3</text>
+<text x="332" y="357" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">EQ（音の明るさ・太さ）</text>
+<line x1="584" y1="340" x2="608" y2="340" stroke="#b03a1e" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="612" y="310" width="262" height="60" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="624" y="335" font-size="14.5" fill="#1c1a17" font-weight="700" text-anchor="start">Pro-DS → SurferEQ 2</text>
+<text x="624" y="357" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="start">もう一度ディエッサー等</text>
+<text x="28" y="392" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：hon_sos-polog-hurtt_本人.txt（チェーン実例）／kou_antares-pitch-guide_公式.txt（ピッチ補正は最初に、という公式原則）。</text>
+</svg><p class='figcap'>図解：ボーカルチェーンの順序図（録音側 C800G→Neve 1073→CL-1B/LA-2A と mix側プラグイン列）｜根拠：hon_sos-polog-hurtt_本人.txt／kou_antares-pitch-guide_公式.txt</p></div>
+<p>そして trap における Auto-Tune は「補正」ではなく「演奏」だというのが Antares 公式自身の説明だ。</p>
+<blockquote>
+&quot;Set retune speed to 0 and AutoTune stops correcting — it starts performing.&quot;
+訳：リチューン・スピード（retune speed）を0に設定すると、AutoTuneは補正をやめる――演奏し始めるのだ。
+（kou_antares-rap-autotune_公式.txt 14行目付近）
+</blockquote>
+<p>録音時にエフェクトを聞かせながら録る方式も主流で、Firkins は Future の録音で Auto-Tune／ディレイ／リバーブをリアルタイムで返していた。</p>
+<blockquote>
+&quot;I set up a mono record track for his vocal, and the output of that mono track goes to bus 1 and 2. I also set up an aux track with input from bus 1 and 2, so that anything I put on, plug-in-wise, is not printed on the record track, but you are still able to hear the effects in real time while recording.&quot;
+訳：私は彼のボーカル用にモノの録音トラックを設定し、そのモノトラックの出力はバス1と2へ行く。私はまた、バス1と2からの入力を持つauxトラックも設定する。そうすることで、私がプラグインでかけるものは何であれ、録音トラックには印刷（プリント＝固定）されず、それでも録音中にリアルタイムでエフェクトを聴くことができる。
+（hon_sos-future-firkins_本人.txt 108行目付近）
+</blockquote>
+<h4>良いmixの言語化：taste、物語、そしてローエンド</h4>
+<p>Jaycen Joshua は上位ミキサーの価値を「taste（好み・判断）」と定義する。</p>
+<blockquote>
+&quot;you are being paid for your taste. You&#x27;re not hired just to make the rough mix sound better. You are the last line of defence, creatively,&quot;
+訳：あなたは自分のテイスト（taste＝判断・好み）に対して報酬を受け取っている。ラフミックスをより良く聴かせるためだけに雇われているのではない。あなたは創造的な意味で最後の防衛線なのだ、
+（hon_sos-jaycenjoshua_本人.txt 94行目付近）
+</blockquote>
+<blockquote>
+&quot;my idea of mixing is to make listening to a record like a movie experience. Every song is like a story,&quot;
+訳：ミックスについての私の考えは、レコードを聴くことを映画の体験のようにすることだ。すべての曲は物語のようなものだ、
+（hon_sos-jaycenjoshua_本人.txt 94行目付近）
+</blockquote>
+<p>ローエンドの実務数値は Unveil の整理が具体的で、キックと808の共存はサイドチェインの数値まで落ちている。</p>
+<blockquote>
+&quot;Sidechain ducking of the 808 from the kick, 3 to 6 dB with a fast release of 50 to 100 ms, keeps the transient clear&quot;
+訳：キックによる808のサイドチェイン・ダッキングを、速いリリース50〜100 msで3〜6 dB行うことで、トランジェント（音の立ち上がり）をクリアに保つ。
+（mat_unveil-lowend_まとめ.txt 18行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="420" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">キックと808の共存 ― ぶつかる低音を、役割と自動制御で分ける</text>
+<text x="28" y="90" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">そのまま重ねると…</text>
+<rect x="28" y="105" width="400" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<path d="M45,190 L75,190 L88,120 L100,190 L150,190" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<path d="M45,205 Q120,160 200,205 T355,205 T430,205" fill="none" stroke="#c9a227" stroke-width="3"/>
+<text x="45" y="250" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">キック（赤）＝音の立ち上がり／808（黄）＝長く伸びる低音。</text>
+<text x="45" y="272" font-size="13.5" fill="#b03a1e" font-weight="400" text-anchor="start">同じ低音域でぶつかり、濁る。</text>
+<text x="470" y="90" font-size="16" fill="#1c1a17" font-weight="700" text-anchor="start">サイドチェインで分ける</text>
+<rect x="470" y="105" width="400" height="120" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<path d="M485,150 L800,150" stroke="#d8cfbc" stroke-width="1.5"/>
+<path d="M485,150 L545,150 L560,195 L600,158 L660,150 L715,150 L730,195 L770,158 L860,150" fill="none" stroke="#c9a227" stroke-width="3"/>
+<circle cx="560" cy="128" r="7" fill="#b03a1e"/>
+<circle cx="730" cy="128" r="7" fill="#b03a1e"/>
+<text x="485" y="250" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">キックが鳴る瞬間だけ、808を 3〜6 dB 下げる（ダッキング）。</text>
+<text x="485" y="272" font-size="13.5" fill="#6b655c" font-weight="400" text-anchor="start">戻り（リリース）は速く 50〜100 ms。</text>
+<text x="28" y="322" font-size="15.5" fill="#1c1a17" font-weight="400" text-anchor="start">① チューニングを合わせる（808の音程を曲に合わせる）</text>
+<text x="28" y="348" font-size="15.5" fill="#1c1a17" font-weight="400" text-anchor="start">② 役割分担：キック＝当たる瞬間、808＝持続する低音とベースライン</text>
+<text x="28" y="374" font-size="15.5" fill="#1c1a17" font-weight="400" text-anchor="start">③ サイドチェイン：上の図のように、キックの瞬間だけ808が譲る</text>
+<text x="28" y="406" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：mat_unveil-lowend_まとめ.txt（3〜6 dB／50〜100 ms、キックと808は1つの楽器）。数値は原文の値。</text>
+</svg><p class='figcap'>図解：キックと808の共存（チューニング／役割分担／サイドチェイン3〜6 dB・リリース50〜100 ms）｜根拠：mat_unveil-lowend_まとめ.txt</p></div>
+<p>808 を「聴かせる」工夫として、Tillie はパラレルの歪みを使う。</p>
+<blockquote>
+&quot;I have a parallel distortion aux track on the 808, with the UAD TS Overdrive for some colour, followed by the Waves RBass. The distortion adds to the perception of the 808. It is just a vibe. For some reason a bit of distortion on an 808 makes it feel like it hits a little harder.&quot;
+訳：私には808にパラレル（並行）の歪みauxトラックがあり、色付けのためにUAD TS Overdrive、その後にWaves RBassが続く。その歪みは808の知覚を増す。それはまさに雰囲気（vibe）だ。なぜか、808に少し歪みがあると、少し強く当たるように感じるのだ。
+（hon_sos-tillie-lilbaby_本人.txt 74行目付近）
+</blockquote>
+<p>一方で Firkins は、音圧のためにダイナミックレンジを犠牲にしないと明言する。</p>
+<blockquote>
+&quot;I am not willing to sacrifice the dynamic range of a song just to get a loud 808.&quot;
+訳：私は、大きな808を得るためだけに、曲のダイナミックレンジを犠牲にするつもりはない。
+（hon_sos-future-firkins_本人.txt 98行目付近）
+</blockquote>
+<p>ボーカルを前に出す小技として、Heldens はハイハットのパンをモノで確認しながら少しずらす。</p>
+<blockquote>
+&quot;But if you pan it just to the left or the right, you will be surprised how much the vocal suddenly becomes more clear and more to the forefront.&quot;
+訳：しかし、それ（ハイハット等）を左か右に少しだけパン（定位）すれば、ボーカルが突然どれほどクリアになり、どれほど前面に出るかに驚くだろう。
+（hon_sos-trippie-heldens_本人.txt 123行目付近）
+</blockquote>
+<h4>チェック方法：モノ、車、複数スピーカー、小音量</h4>
+<p>MixedByAli はモノで聴くことでバランスの「真の値」が見えると言う。</p>
+<blockquote>
+&quot;when you listen in mono, you can gauge the true value of how everything sits in the mix.&quot;
+訳：モノで聴くと、ミックスの中で全てがどのように収まっているかの真の価値を測ることができる。
+（hon_sos-mixedbyali-tpab_本人.txt 133行目付近）
+</blockquote>
+<p>仕上げたmixとは「一日一緒に過ごす」ものだというのが Ali の手順だ。</p>
+<blockquote>
+&quot;spend a day living with the mix, listening to it on all sorts of different speakers and in different situations.&quot;
+訳：ミックスと1日一緒に過ごし、あらゆる種類の異なるスピーカーで、異なる状況で聴くこと。
+（hon_sos-mixedbyali-tpab_本人.txt 118行目付近）
+</blockquote>
+<p>Firkins の最終確認は車だ。</p>
+<blockquote>
+&quot;put it on a flash drive and listen in the car.&quot;
+訳：フラッシュドライブ（USBメモリ）に入れて、車で聴く。
+（hon_sos-future-firkins_本人.txt 119行目付近）
+</blockquote>
+<blockquote>
+&quot;but I also want my mixes to sound good on headphones, in the car, on laptop speakers, and so on.&quot;
+訳：しかし私はまた、自分のミックスがヘッドホンで、車で、ラップトップのスピーカーで、といった具合に良く聴こえることも望んでいる。
+（hon_sos-future-firkins_本人.txt 98行目付近）
+</blockquote>
+<p>Marroquin はクラブと家庭用小型スピーカーの両立自体を「最大の課題」と位置づける。</p>
+<blockquote>
+&quot;One of the biggest challenges with urban music is always to make it sound big in the clubs, but also on small home speakers.&quot;
+訳：アーバン・ミュージックにおける最大の課題の1つは常に、クラブで大きく聴こえるようにすることだが、小さな家庭用スピーカーでも（同じように）聴こえるようにすることだ。
+（hon_sos-marroquin_本人.txt 68行目付近）
+</blockquote>
+<p>Maddmix はヘッドホン→ATC→NS10→ヘッドホンとモニターを巡回する。</p>
+<blockquote>
+&quot;I start mixing on my headphones, the open-backed Sennheiser HD 800S, and then I&#x27;ll flick to the ATCs, and then the NS10s, and then I go back to the headphones.&quot;
+訳：私はヘッドホン、開放型のSennheiser HD 800Sでミックスを始め、次にATC（モニター）に切り替え、次にNS10に切り替え、そしてヘッドホンに戻る。
+（hon_sos-21savage-maddmix_本人.txt 48行目付近）
+</blockquote>
+<p>そして Beyoncé の Stuart White の証言では、録音当日にmixの90%が終わっていることすらある。</p>
+<blockquote>
+&quot;we did 90 percent of the mix of that song the day we tracked it.&quot;
+訳：私たちはその曲のミックスの90パーセントを、録音（トラッキング）したその日に終えた。
+（hon_sos-stuartwhite_本人.txt 29行目付近）
+</blockquote>
+<hr>
+<h3>Lv3 — 専門家向け：通説の修正と未決着点</h3>
+<h4>修正1：「-14 LUFS に合わせてマスターする」は、原文をたどると成り立たない</h4>
+<p>Splice（iZotope教程）が示すプラットフォーム別目標は、Apple Music -16／YouTube・Spotify・Tidal -14 LUFS で、これは配信側の正規化の話だ。</p>
+<blockquote>
+&quot;Apple Music: -16 LUFS
+訳：Apple Music：-16 LUFS／YouTube：-14 LUFS／Spotify：-14 LUFS／Tidal：-14 LUFS
+</blockquote>
+<p>YouTube: -14 LUFS</p>
+<p>Spotify: -14 LUFS</p>
+<p>Tidal: -14 LUFS&quot;</p>
+<blockquote>
+（kou_splice-ozone-limiting_公式.txt 124行目付近）
+</blockquote>
+<p>iZotope の Wyner は、プラットフォームごとに別マスターを作る必要はないと明言する。</p>
+<blockquote>
+&quot;make a separate master for every streaming option, and you shouldn’t worry about hitting some LUFS level that’s etched in stone.&quot;
+訳：ストリーミングの選択肢ごとに別々のマスターを作る必要はなく、石に刻まれたようなLUFSレベルに当てることを心配すべきではない。
+（kou_izotope-wyner_公式.txt 1597行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
+<rect x="0" y="0" width="900" height="430" fill="#fffdf7"/>
+<text x="28" y="40" font-size="22" font-weight="700" fill="#1c1a17">LUFSの誤解 ― -14 は「目標」ではなく、配信側が揃える参照値</text>
+<line x1="90" y1="120" x2="860" y2="120" stroke="#1c1a17" stroke-width="2"/>
+<line x1="90.0" y1="112" x2="90.0" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="90.0" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-18</text>
+<line x1="175.55555555555554" y1="112" x2="175.55555555555554" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="175.55555555555554" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-16</text>
+<line x1="261.1111111111111" y1="112" x2="261.1111111111111" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="261.1111111111111" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-14</text>
+<line x1="346.6666666666667" y1="112" x2="346.6666666666667" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="346.6666666666667" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-12</text>
+<line x1="432.22222222222223" y1="112" x2="432.22222222222223" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="432.22222222222223" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-10</text>
+<line x1="517.7777777777778" y1="112" x2="517.7777777777778" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="517.7777777777778" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-8</text>
+<line x1="603.3333333333334" y1="112" x2="603.3333333333334" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="603.3333333333334" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-6</text>
+<line x1="688.8888888888889" y1="112" x2="688.8888888888889" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="688.8888888888889" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-4</text>
+<line x1="774.4444444444445" y1="112" x2="774.4444444444445" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="774.4444444444445" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">-2</text>
+<line x1="860.0" y1="112" x2="860.0" y2="128" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="860.0" y="148" font-size="12.5" fill="#6b655c" font-weight="400" text-anchor="middle">0</text>
+<text x="90" y="88" font-size="14" fill="#6b655c" font-weight="400" text-anchor="start">音の大きさ（LUFS、右ほど大きい）</text>
+<rect x="432.22222222222223" y="96" width="171.11111111111114" height="48" rx="6" fill="#b03a1e" stroke="none" stroke-width="1.5"/>
+<text x="517.7777777777778" y="82" font-size="14.5" fill="#b03a1e" font-weight="700" text-anchor="middle">商業ヒップホップの実測が多い範囲 -10〜-6</text>
+<line x1="175.55555555555554" y1="150" x2="175.55555555555554" y2="185" stroke="#2a6f6a" stroke-width="2.5"/>
+<text x="175.55555555555554" y="205" font-size="13" fill="#2a6f6a" font-weight="700" text-anchor="middle">Apple Music -16</text>
+<line x1="261.1111111111111" y1="150" x2="261.1111111111111" y2="185" stroke="#2a6f6a" stroke-width="2.5"/>
+<text x="261.1111111111111" y="205" font-size="13" fill="#2a6f6a" font-weight="700" text-anchor="middle">Spotify / YouTube / Tidal -14</text>
+<text x="450" y="238" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="middle">プラットフォーム側は、大きすぎる曲をこの参照値まで下げて再生する（正規化）。</text>
+<text x="450" y="262" font-size="15" fill="#1c1a17" font-weight="400" text-anchor="middle">だから作る側が -14 に合わせて小さく作る必要はない、というのが公式・現場の証言。</text>
+<text x="28" y="302" font-size="17" fill="#b03a1e" font-weight="700" text-anchor="start">チェックは「数値」だけでなく、環境を変えて聴く</text>
+<rect x="28" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="94" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">モノで聴く</text>
+<text x="94" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">（Auratone 1本など）</text>
+<rect x="173" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="239" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">車で聴く</text>
+<rect x="318" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="384" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">ヘッドホン</text>
+<rect x="463" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="529" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">ATC / NS10など</text>
+<text x="529" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">複数モニター巡回</text>
+<rect x="608" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="674" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">ラップトップや</text>
+<text x="674" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">小音量</text>
+<rect x="753" y="318" width="132" height="64" rx="10" fill="#ffffff" stroke="#d8cfbc" stroke-width="1.5"/>
+<text x="819" y="342" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">クラブと小型</text>
+<text x="819" y="362" font-size="12.5" fill="#1c1a17" font-weight="400" text-anchor="middle">スピーカーの両立</text>
+<text x="28" y="416" font-size="12" fill="#6b655c" font-weight="400" text-anchor="start">根拠：kou_splice-ozone-limiting_公式.txt（-16/-14）／mat_unveil-lowend_まとめ.txt・ken_prodbyaamir-loudness_観察.txt（実測）／hon_sos-mixedbyali-tpab_本人.txt ほか（チェック環境）。</text>
+</svg><p class='figcap'>図解：LUFSの誤解図（-14は正規化の参照値で目標ではない、商業実測-6〜-10との対比）とチェック環境｜根拠：kou_splice-ozone-limiting_公式.txt／mat_unveil-lowend_まとめ.txt／ken_prodbyaamir-loudness_観察.txt／hon_sos-mixedbyali-tpab_本人.txt</p></div>
+<p>さらに Wyner は、リズム依存のジャンルは強く潰すべきではないという技術的理由を挙げる。</p>
+<blockquote>
+&quot;genres that rely heavily on rhythm shouldn’t be pushed as hard as others. Since the drums are likely the loudest mix elements, they’ll hit the limiter first, and will be more and more compressed the harder we push the limiter. We’re met with the choice, get another dB or two in overall level, or let the kick really hit.&quot;
+訳：リズムに強く依存するジャンルは、他のジャンルほど強く押すべきではない。ドラムはおそらく最も大きなミックス要素であるため、最初にリミッターに当たることになり、リミッターを強く押せば押すほど、ますますコンプレッションがかかることになる。私たちは、全体のレベルでもう1〜2 dB得るか、それともキックを本当に当たらせるか、という選択に直面する。
+（kou_izotope-wyner_公式.txt 1595行目付近）
+</blockquote>
+<p>反論側〔観察〕の ProdByAamir は、メジャーの実測として -9〜-6 LUFS を挙げる。</p>
+<blockquote>
+&quot;Spotify does not penalize loud masters, and major label mastering engineers do not master to -14 LUFS.&quot;
+訳：Spotifyは大きな（音圧の高い）マスターを罰することはなく、メジャーレーベルのマスタリングエンジニアは-14 LUFSに合わせてマスターしない。
+（ken_prodbyaamir-loudness_観察.txt 38行目付近）
+</blockquote>
+<blockquote>
+&quot;Commercial rap, trap, pop, EDM, and modern rock tracks are consistently mastered between -9 LUFS and -6 LUFS Integrated.&quot;
+訳：商業的なラップ、トラップ、ポップ、EDM、そしてモダンロックのトラックは、一貫してIntegrated（統合値）で-9 LUFSから-6 LUFSの間でマスターされている。
+（ken_prodbyaamir-loudness_観察.txt 39行目付近）
+</blockquote>
+<p>Unveil〔まとめ〕の観測値 -6〜-10 LUFS もこれと整合する。</p>
+<blockquote>
+&quot;Commercial hip-hop masters are often reported around -6 to -10 LUFS integrated, among the louder releases in popular music; treat that as an observed range, not a rule.&quot;
+訳：商業的なヒップホップのマスターは、Integrated（統合値）で-6〜-10 LUFS前後と報告されることが多く、ポピュラー音楽の中でも大きな（音圧の高い）リリースの部類に入る；これは規則ではなく、観測された範囲として扱うこと。
+（mat_unveil-lowend_まとめ.txt 23行目付近）
+</blockquote>
+<p>現場の分業としても、Tillie はラウドネスをマスタリング担当へ委ねることを明言し、その委任先 Colin Leonard 本人はマスタリングの基準を「vibe」だと語る。</p>
+<blockquote>
+&quot;I leave everything to do with the loudness wars for Colin to do. I actually hate the loudness wars.&quot;
+訳：ラウドネス戦争（音圧競争）に関する全てはColinに任せている。私は実はラウドネス戦争が大嫌いだ。
+（hon_sos-tillie-lilbaby_本人.txt 70行目付近）
+</blockquote>
+<blockquote>
+&quot;My mastering is more about the vibe of the music than technically being perfect.&quot;
+訳：私のマスタリングは、技術的に完璧であることよりも、音楽の雰囲気（vibe）についてのものだ。
+（hon_audiofanzine-leonard_本人.txt 712行目付近）
+</blockquote>
+<p>つまり「-14 LUFS」は納品目標ではなく再生時正規化の参照値であり、商業ヒップホップのマスターはそれより大幅に大きい、というのが今回の原文集合で裏づけられる範囲の結論になる。</p>
+<h4>修正2：「テンプレートが主流」は半分だけ正しい</h4>
+<p>Bainz の録音テンプレートは速度と低レイテンシのために不可欠とされる一方、同じ Bainz がボーカル処理は「テンプレートではない」と強調し、Mike Dean はテンプレート自体を使わない。主流は「録音＝テンプレート化、表現処理＝曲ごと」という二層構造で、テンプレ一辺倒でも完全な属人でもない。</p>
+<h4>修正3：プロデューサーという肩書きの実態</h4>
+<p>Firkins は、ビートを作る人は伝統的な意味の「プロデューサー（最終成果物の責任者）」とは限らないと指摘し、工程の主導権がエンジニア／アーティスト側にある現場の実態を示した（hon_sos-future-firkins_本人.txt の証言。抜き書き一覧 report.html 参照）。</p>
+<h4>未決着1：学術的な裏付けは薄い</h4>
+<p>今回、査読論文で制作工程やmix評価を直接扱う原文は取得できなかった。AES のラウドネス勧告 TD1004 は fetch の制約（PDF本文をテキスト化できない）で除外し、Schloss『Making Beats』等の学術書も本文未入手。論点6の結論は公式資料・専門誌・本人証言の突き合わせに基づくもので、学術的な検証は今後の課題として残る。</p>
+<h4>未決着2：「良いmix」の評価は最終的に taste と vibe に回収される</h4>
+<p>Jaycen の taste 論、Tillie の feel 論、Leonard の vibe 論は、いずれも数値化できない判断を本人が第一原理として言語化したものだ。ローエンド管理やラウドネスのような数値化できる部分と、この属人的判断の部分の境界をどう引くかは、原文集合の中では決着していない。</p>
+<h4>本調査の限界（未到達の一次資料）</h4>
+<ul>
+<li>AES TD1004.1.15-10 本文：PDF のテキスト抽出が取得スクリプトの範囲で不能のため除外（FAIL として記録）</li>
+<li>Sweetwater の Ableton サンプリング記事：HTTP 403 で未取得</li>
+<li>Andrew Scheps の Gearspace 本人Q&amp;A：接続断で未取得（モノ／リファレンス論の対極証言として予定していた）</li>
+<li>Alex Tumay の RBMA Lecture 映像書き起こし、Schloss／Exarchos の学術書本文：未入手</li>
+<li>Sound On Sound 記事は取得できた範囲の全文テキストに基づくが、購読限定の続編ページ等がある場合はその範囲外</li>
+</ul></details>
+<details class='card'><summary>原文一覧（26件）</summary><ul>
+<li><span class='tag'>本人</span>hon_audiofanzine-leonard_本人.txt</li>
+<li><span class='tag'>本人</span>hon_fader-mikewill_本人.txt</li>
+<li><span class='tag'>本人</span>hon_izotope-mancini_本人.txt</li>
+<li><span class='tag'>本人</span>hon_rbma-metroboomin_本人.txt</li>
+<li><span class='tag'>本人</span>hon_rbma-tumay_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-21savage-maddmix_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-40shebib_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-bainz-ski_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-future-firkins_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-jaycenjoshua_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-marroquin_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-mikedean_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-mixedbyali-tpab_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-polog-hurtt_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-stuartwhite_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-tillie-lilbaby_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-trippie-heldens_本人.txt</li>
+<li><span class='tag'>本人</span>hon_sos-youngguru_本人.txt</li>
+<li><span class='tag'>本人</span>hon_xxl-mixedbyali_本人.txt</li>
+<li><span class='tag'>観察</span>ken_prodbyaamir-loudness_観察.txt</li>
+<li><span class='tag'>公式</span>kou_antares-pitch-guide_公式.txt</li>
+<li><span class='tag'>公式</span>kou_antares-rap-autotune_公式.txt</li>
+<li><span class='tag'>公式</span>kou_flstudio-workflow_公式.txt</li>
+<li><span class='tag'>公式</span>kou_izotope-wyner_公式.txt</li>
+<li><span class='tag'>公式</span>kou_splice-ozone-limiting_公式.txt</li>
+<li><span class='tag'>まとめ</span>mat_unveil-lowend_まとめ.txt</li>
+</ul></details></section>
+<section class='panel' data-slug='kokeshi-shiroishi' style='display:none'>
+<h2 style='margin:.2rem 0'>調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）</h2>
+<div class='stats'><div class='stat'><b>3</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>30</b>抜き書き（照合済み）</div><div class='stat'><b>30</b>論点</div><div class='stat'><b>0</b>周回</div></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>本人 27</span> <span class='tag'>観察 2</span> <span class='tag'>公式 7</span> <span class='tag'>まとめ 2</span> <span class='tag'>論文 9</span> <span class='tag'>原文 12</span></p></div>
+<h3>図解</h3><div class='grid'>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="sans-serif">
+  <rect width="880" height="520" fill="#faf7f0"/>
+  <text x="440" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#333">「年輪」モチーフの三重構造（事実ベースの整理）</text>
+  <!-- concentric rings -->
+  <circle cx="300" cy="280" r="200" fill="none" stroke="#8a5a2b" stroke-width="26"/>
+  <circle cx="300" cy="280" r="150" fill="none" stroke="#c0392b" stroke-width="20"/>
+  <circle cx="300" cy="280" r="105" fill="none" stroke="#555" stroke-width="14"/>
+  <circle cx="300" cy="280" r="62" fill="#f3e2c7" stroke="#333" stroke-width="2"/>
+  <text x="300" y="272" text-anchor="middle" font-size="15" fill="#333">弥治郎こけし</text>
+  <text x="300" y="294" text-anchor="middle" font-size="12" fill="#555">（中心の存在）</text>
+  <!-- labels -->
+  <text x="530" y="120" font-size="16" font-weight="bold" fill="#8a5a2b">① 木そのものの年輪</text>
+  <text x="530" y="144" font-size="13" fill="#333">材料はミズキ／イタヤカエデ。原木を</text>
+  <text x="530" y="164" font-size="13" fill="#333">6か月〜1年自然乾燥させ、ろくろで挽く</text>
+  <text x="530" y="184" font-size="12" fill="#777">出典：東北経済産業局「宮城伝統こけし」</text>
+  <text x="530" y="240" font-size="16" font-weight="bold" fill="#c0392b">② 頭頂のロクロ模様の輪</text>
+  <text x="530" y="264" font-size="13" fill="#333">弥治郎系の最大の特徴。頭頂に豊かな色彩で</text>
+  <text x="530" y="284" font-size="13" fill="#333">二重三重の輪＝「ベレー帽の様なロクロ線」</text>
+  <text x="530" y="304" font-size="12" fill="#777">出典：白石市「ふるさと名物応援宣言」資料</text>
+  <text x="530" y="360" font-size="16" font-weight="bold" fill="#555">③ 歴史と継承の輪</text>
+  <text x="530" y="384" font-size="13" fill="#333">コンクールは1959年開始で第69回。</text>
+  <text x="530" y="404" font-size="13" fill="#333">工人技は師弟関係・マケ（家系集団）で受け継がれる</text>
+  <text x="530" y="424" font-size="12" fill="#777">出典：白石市記者会見資料／第68回開催要綱／東近江市調査報告</text>
+  <text x="440" y="500" text-anchor="middle" font-size="12" fill="#777">※ この図は上記出典の事実を Muse が構造化したもので、主催者の公式見解ではない</text>
+</svg>
+<p class='figcap'>nenrin-structure</p></div>
+</div>
+<h3>論点ボード</h3><div class='grid'>
+<div class='card'><h3>1-コンクールの目的（公式要綱）</h3>
+<blockquote>全国のこけしを広く紹介宣伝し、こけしの美の鑑賞とその認識を更に深めるとともに、工芸品としての優れた品質意匠および技術の向上を図り、観光工芸産業の振興発展に寄与することを目的とする。</blockquote>
+<p class='src'>出典: sources/official_concours68_youkou.txt 4行目付近</p>
+</div>
+<div class='card'><h3>1-主催（公式要綱）</h3>
+<blockquote>主 催 宮城県・白石市・白石商工会議所</blockquote>
+<p class='src'>出典: sources/official_concours68_youkou.txt 6行目付近</p>
+</div>
+<div class='card'><h3>1-部門構成（公式要綱）</h3>
+<blockquote>第１部 伝統こけし（系統的な伝統性があり師弟関係が明確であるものかつ、その工人が製作した本人型も含む）</blockquote>
+<p class='src'>出典: sources/official_concours68_youkou.txt 15行目付近</p>
+</div>
+<div class='card'><h3>1-最高賞（公式要綱）</h3>
+<blockquote>内閣総理大臣賞については全作品の最優秀作品とする</blockquote>
+<p class='src'>出典: sources/official_concours68_youkou.txt 86行目付近</p>
+</div>
+<div class='card'><h3>1-始まり（白石市公式）</h3>
+<blockquote>全日本こけしコンクールは、昭和３４年（１９５９年）４月１６日に白石市公会堂（後の白石市市民会館、現在のいきいきプラザ）で第１回目が開催されました。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_concours60-history.txt 5行目付近</p>
+</div>
+<div class='card'><h3>1-始まりの祝賀と定着（白石市公式）</h3>
+<blockquote>皇太子明仁親王と正田美智子さん（現在の天皇、皇后両陛下）のご成婚を祝して行われたこの催しは、その後本市を代表する一大イベントとなり、「こけしのふるさと白石」を全国にＰＲする舞台として定着しました（ただし、第５３回は東日本大震災のため中止となっています）。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_concours60-history.txt 6行目付近</p>
+</div>
+<div class='card'><h3>1-ポスター募集の目的（公式募集要項）</h3>
+<blockquote>日本最大級のこけしの祭典であり、宮城県白石市最大のイベントである「全日本こけしコンクール」のポスター等デザインを通して、本イベントと弥治郎こけしを含むこけしを全国的に広めることを目的として、デザインを募集します。</blockquote>
+<p class='src'>出典: sources/official_concours69_poster-youkou.txt 7行目付近</p>
+</div>
+<div class='card'><h3>1-ポスター仕様書の趣旨（公式仕様書）</h3>
+<blockquote>ポスター等のデザインは、日本最大級のこけしの祭典であると同時に、宮城県白石市最大のイベントであることを PR するとともに、弥治郎こけしを含むこけしをイメージできるものとします。</blockquote>
+<p class='src'>出典: sources/official_concours69_poster-shiyou.txt 7行目付近</p>
+</div>
+<div class='card'><h3>1-ポスターの使われ方（公式仕様書）</h3>
+<blockquote>ポスターデザインは、パンフレット（Ａ４）表紙・ダイレクトメール（はがき）にも使用します。</blockquote>
+<p class='src'>出典: sources/official_concours69_poster-shiyou.txt 20行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎こけしの特徴・頭頂（白石市公式）</h3>
+<blockquote>頭が大きく、頭頂には豊かな色彩で二重三重のロクロ模様を描くことに特徴があります。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_furusato-meibutsu.txt 62行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎こけしの特徴・ベレー帽（白石市公式）</h3>
+<blockquote>頭部にベレー帽の様なロクロ線が描かれているのが特徴です。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_furusato-meibutsu.txt 65行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎こけしの特徴・胴（白石市公式）</h3>
+<blockquote>胴模様にも幅広いロクロ模様を入れたり、花とロクロ模様を組み合わせたものなどがあります。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_furusato-meibutsu.txt 63行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎こけしの構造（白石市公式）</h3>
+<blockquote>構造はさし込み式とはめ込み式の二種類ありますが、ペッケと呼ばれる小寸物は作りつけであり、胴の中ほどがくびれているものが多くあります。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_furusato-meibutsu.txt 67行目付近</p>
+</div>
+<div class='card'><h3>2-白石での生産の始まり（白石市公式）</h3>
+<blockquote>子どもの遊び道具、土産物として江戸時代末期よりこけしが生産されてきました。このこけしは産する集落の名を冠し「弥治郎こけし」と呼ばれ、伝統こけしの系統のひとつに数えられています。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_furusato-meibutsu.txt 42行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎こけし村の成り立ち（白石市公式）</h3>
+<blockquote>こけしの収蔵展示や普及啓発、技能伝承の拠点として新たな展開をしています。</blockquote>
+<p class='src'>出典: sources/official_shiroishi_furusato-meibutsu.txt 56行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎こけし村の現在（公式サイト）</h3>
+<blockquote>中庭に工房と作業場があり、地元こけし工人や若手こけし工人が日々製作活動を行っていますので、自由に見学をすることができます。</blockquote>
+<p class='src'>出典: sources/official_yajiro-kokeshi-village_about.txt 23行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎の工人名（公式サイト）</h3>
+<blockquote>新山 実 工人</blockquote>
+<p class='src'>出典: sources/official_yajiro-kokeshi-village_about.txt 10行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎に木地師がいた記録（東近江市公式報告）</h3>
+<blockquote>延享 3 年（1746 年）、奥州仙台刈田郡八宮村之内弥治郎木地屋として仁右衛門の名が記載されており、弥治郎地区に木地師がいたことが確認できます。</blockquote>
+<p class='src'>出典: sources/official_higashiomi_kijishi-vol15.txt 113行目付近</p>
+</div>
+<div class='card'><h3>2-鎌先商い（東近江市公式報告）</h3>
+<blockquote>弥治郎系こけしの産地である鎌先温泉（宮城県白石市）では「鎌先商い」と言い、木地師の女房たちが温泉に出向いて、湯治客相手にこけしを販売する風習が昭和 30 年頃まで続きました。</blockquote>
+<p class='src'>出典: sources/official_higashiomi_kijishi-vol15.txt 116行目付近</p>
+</div>
+<div class='card'><h3>2-マケ（東近江市公式報告）</h3>
+<blockquote>現在、弥治郎系こけしには、新山マケ・佐藤マケ・小倉マケの 3 つのマケが存在しています。</blockquote>
+<p class='src'>出典: sources/official_higashiomi_kijishi-vol15.txt 121行目付近</p>
+</div>
+<div class='card'><h3>3-木地師とこけしの創始（経産局公式）</h3>
+<blockquote>木工用のロクロを用いて椀や盆などの器を作る職業の工人は木地師と称されます。</blockquote>
+<p class='src'>出典: sources/official_meti_miyagi-kokeshi.txt 9行目付近</p>
+</div>
+<div class='card'><h3>3-こけしの伝播（経産局公式）</h3>
+<blockquote>こけしは県内の鳴子、遠刈田、弥治郎（白石）に、そして県外の温泉場に伝わり、その土地風のこけしを生産しています。</blockquote>
+<p class='src'>出典: sources/official_meti_miyagi-kokeshi.txt 10行目付近</p>
+</div>
+<div class='card'><h3>3-系統数（経産局公式）</h3>
+<blockquote>それらは、現在１１系統に分類されており、宮城県内では鳴子系、遠刈田系、弥治郎系、作並系、肘折系（鳴子系の形態と遠刈田の描彩様式が融合）の５系統のこけしが作られています。</blockquote>
+<p class='src'>出典: sources/official_meti_miyagi-kokeshi.txt 11行目付近</p>
+</div>
+<div class='card'><h3>3-材料（経産局公式）</h3>
+<blockquote>木地は、ミズキ若しくはイタヤカエデ又はこれらと同等の材質を有する用材とすること。</blockquote>
+<p class='src'>出典: sources/official_meti_miyagi-kokeshi.txt 45行目付近</p>
+</div>
+<div class='card'><h3>3-製造工程・乾燥とろくろ（経産局公式）</h3>
+<blockquote>原木の乾燥(木の皮をむいて6ケ月～1年間自然乾燥させる)</blockquote>
+<p class='src'>出典: sources/official_meti_miyagi-kokeshi.txt 27行目付近</p>
+</div>
+<div class='card'><h3>3-弥治郎の描彩規定（経産局公式）</h3>
+<blockquote>弥治郎こけしにあっては、頭部に「ろくろ模様」、「髪模様」又は「髷模様」及び「面相描き」を、胴部に「ろくろ模様」、「菊」、「枝梅」、「桜」、「衿」、「牡丹」、「蝶」、「松葉」、「裾」、「あやめ」又は「結びひも」を描彩すること。</blockquote>
+<p class='src'>出典: sources/official_meti_miyagi-kokeshi.txt 41行目付近</p>
+</div>
+<div class='card'><h3>3-弥治郎の形の規定（経産局公式）</h3>
+<blockquote>胴部は、なで肩の直胴若しくは中くびれ胴又は上部に段のついた直胴若しくは中くびれ胴とすること。</blockquote>
+<p class='src'>出典: sources/official_meti_miyagi-kokeshi.txt 39行目付近</p>
+</div>
+<div class='card'><h3>3-起源・余材と湯治客（まとめ）</h3>
+<blockquote>「こけし」が誕生したのは、江戸時代後期の東北の温泉地。ろくろを使用して椀（わん）や盆などを削り出す木地職人が、余材を利用して子どものおもちゃを作ったのが始まりとされる。</blockquote>
+<p class='src'>出典: sources/matome_nipponcom_kokeshi.txt 75行目付近</p>
+</div>
+<div class='card'><h3>3-赤の意味（まとめ）</h3>
+<blockquote>赤色を多く用いるのは、古くから魔よけの色とされ、天然痘などの病気よけにも効果があると伝わるからだ。</blockquote>
+<p class='src'>出典: sources/matome_nipponcom_kokeshi.txt 87行目付近</p>
+</div>
+<div class='card'><h3>2-弥治郎の育ち・観光協会</h3>
+<blockquote>ろくろで描かれた頭部の二重、三重の輪は、まるでベレー帽をかぶったような愛らしさ。</blockquote>
+<p class='src'>出典: sources/official-ish_shiroishi-kanko_yajiro-village.txt 45行目付近</p>
+</div>
+</div>
+<details class='card digest'><summary>詳細レポート Lv1〜Lv3 を開く</summary><h3>Lv1（一言で）</h3>
+<p>全日本こけしコンクールは1959年に白石市で始まった「日本最大級のこけしの祭典」。開催地・白石は弥治郎こけしのふるさとで、その最大の特徴は頭のてっぺんに何重にも描かれた色とりどりの輪（ロクロ模様）。ポスターのサブタイトル「ほほえみの年輪をかさねて」の「年輪」は、この輪と、木そのものと、69回積み重ねた歴史の三つに重ねて読める（※重ね読みは解釈。公式の命名意図は未確認）。</p>
+<h3>Lv2（要点）</h3>
+<ul>
+<li>コンクール：第1回は1959年4月16日、白石市公会堂。当時の皇太子ご成婚を祝う催しとして始まり、「こけしのふるさと白石」を全国にPRする舞台として定着。第53回は東日本大震災で中止。主催は宮城県・白石市・白石商工会議所。目的は「全国のこけしを広く紹介宣伝し、こけしの美の鑑賞とその認識を更に深めるとともに、工芸品としての優れた品質意匠および技術の向上を図り、観光工芸産業の振興発展に寄与すること」（第68回開催要綱）。部門は伝統／新型／創作／木地玩具／応用木製品の5部、最高賞は内閣総理大臣賞で、3回受賞した工人は「名人」に推戴される。</li>
+<li>ポスター募集：本イベントと「弥治郎こけしを含むこけし」を全国に広めるための公募。仕様書は「弥治郎こけしや新型、創作こけしをイメージできるもの」「『宮城県白石市』で開催されることが一目見ただけで理解できるもの」を求める。採用デザインはポスター（B1）のほかパンフレット表紙・DMはがきにも使われる。</li>
+<li>弥治郎こけし：白石市弥治郎地区・鎌先温泉・小原温泉の系。頭が大きく、頭頂に「豊かな色彩で二重三重のロクロ模様」、胴にも幅広いロクロ模様。白石市公式は「頭部にベレー帽の様なロクロ線が描かれているのが特徴」と表現。構造はさし込み式／はめ込み式。家系・師弟の集団「マケ」（新山・佐藤・小倉の3つ）が様式を守ってきた。弥治郎地区には1746年の記録で木地師の存在が確認できる。鎌先温泉では木地師の妻たちが湯治客に直接売る「鎌先商い」が昭和30年頃まで続いた。</li>
+<li>弥治郎こけし村：1994年完成、2018年リノベーション。収蔵展示・普及啓発・技能伝承の拠点。工房では地元・若手工人の製作を見学でき、隣には轆轤の神様・小野宮惟喬親王を祀る「こけし神社」がある。</li>
+<li>こけし全体：作り手は木地師（ロクロで椀や盆を作る職人）。江戸時代末期（文化・文政、1804〜1830頃）、宮城県作並温泉の工人が最初とされ、鳴子・遠刈田・弥治郎など温泉地に伝播。材料はミズキ／イタヤカエデ、原木は6か月〜1年自然乾燥させてからロクロで挽く。東北で11系統（経産局）。宮城県内の5系統は「宮城伝統こけし」として1981年に国の伝統的工芸品指定。</li>
+</ul>
+<h3>Lv3（詳細＝デザイン判断に直結する事実）</h3>
+<h4>弥治郎系の視覚的特徴（公式の規定・記述ベース）</h4>
+<ul>
+<li>頭：頭頂のロクロ模様が核。伝統的工芸品の技術規定では頭部に「ろくろ模様」「髪模様」または「髷模様」と面相（顔）を手描きする。頭の形は瓜実型・福助型・下張型・丸型・結髪型。</li>
+<li>胴：なで肩の直胴／中くびれ胴（段つきも可）。胴の描彩は「ろくろ模様、菊、枝梅、桜、衿、牡丹、蝶、松葉、裾、あやめ、結びひも」から。</li>
+<li>色：頭頂は「豊かな色彩」。描彩は墨または染料。仕上げはろうみがき。</li>
+</ul>
+<h4>系統混同の注意（他系統の特徴を弥治郎に付けない）</h4>
+<ul>
+<li>遠刈田系：頭頂の赤い放射状の飾り（手絡）、額から頬の八の字状の赤い飾り、胴は手書きの花模様中心。</li>
+<li>鳴子系：頭と胴のはめ込みがきつく首を回すと音が鳴る。胴は中ほどがくびれ、菊模様。</li>
+<li>土湯系：頭部に蛇の目の輪。</li>
+<li>つまり「放射状の赤い飾り」や「蛇の目」は弥治郎の記号ではない。弥治郎の輪は頭頂に水平に重なる同心円状のロクロ線。</li>
+</ul>
+<h4>「年輪」の三重構造（図解）</h4>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="sans-serif">
+  <rect width="880" height="520" fill="#faf7f0"/>
+  <text x="440" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#333">「年輪」モチーフの三重構造（事実ベースの整理）</text>
+  <!-- concentric rings -->
+  <circle cx="300" cy="280" r="200" fill="none" stroke="#8a5a2b" stroke-width="26"/>
+  <circle cx="300" cy="280" r="150" fill="none" stroke="#c0392b" stroke-width="20"/>
+  <circle cx="300" cy="280" r="105" fill="none" stroke="#555" stroke-width="14"/>
+  <circle cx="300" cy="280" r="62" fill="#f3e2c7" stroke="#333" stroke-width="2"/>
+  <text x="300" y="272" text-anchor="middle" font-size="15" fill="#333">弥治郎こけし</text>
+  <text x="300" y="294" text-anchor="middle" font-size="12" fill="#555">（中心の存在）</text>
+  <!-- labels -->
+  <text x="530" y="120" font-size="16" font-weight="bold" fill="#8a5a2b">① 木そのものの年輪</text>
+  <text x="530" y="144" font-size="13" fill="#333">材料はミズキ／イタヤカエデ。原木を</text>
+  <text x="530" y="164" font-size="13" fill="#333">6か月〜1年自然乾燥させ、ろくろで挽く</text>
+  <text x="530" y="184" font-size="12" fill="#777">出典：東北経済産業局「宮城伝統こけし」</text>
+  <text x="530" y="240" font-size="16" font-weight="bold" fill="#c0392b">② 頭頂のロクロ模様の輪</text>
+  <text x="530" y="264" font-size="13" fill="#333">弥治郎系の最大の特徴。頭頂に豊かな色彩で</text>
+  <text x="530" y="284" font-size="13" fill="#333">二重三重の輪＝「ベレー帽の様なロクロ線」</text>
+  <text x="530" y="304" font-size="12" fill="#777">出典：白石市「ふるさと名物応援宣言」資料</text>
+  <text x="530" y="360" font-size="16" font-weight="bold" fill="#555">③ 歴史と継承の輪</text>
+  <text x="530" y="384" font-size="13" fill="#333">コンクールは1959年開始で第69回。</text>
+  <text x="530" y="404" font-size="13" fill="#333">工人技は師弟関係・マケ（家系集団）で受け継がれる</text>
+  <text x="530" y="424" font-size="12" fill="#777">出典：白石市記者会見資料／第68回開催要綱／東近江市調査報告</text>
+  <text x="440" y="500" text-anchor="middle" font-size="12" fill="#777">※ この図は上記出典の事実を Muse が構造化したもので、主催者の公式見解ではない</text>
+</svg>
+<p class='figcap'>nenrin-structure</p></div>
+<p>1. 木そのものの年輪：材料はミズキ／イタヤカエデ。乾燥に6か月〜1年をかける「時間のかかる素材」。</p>
+<p>2. 頭頂のロクロ模様の輪：弥治郎の輪はそもそも同心円。顔の上に重なる輪＝サブタイトルの「年輪」と最も直接つながる視覚要素。</p>
+<p>3. 歴史と継承の輪：1959年から第69回。技はマケ・師弟関係で受け継がれ、部門規定にも「師弟関係が明確であるもの」と明記される。</p>
+<h4>サブタイトルについて</h4>
+<ul>
+<li>公式根拠がある部分：サブタイトル文言そのもの（仕様書の必須文言）。「ほほえみ」はこけしの表情、「かさねて」は積み重ねの語感まで。</li>
+<li>解釈部分（Museの分析）：「年輪」＝木の年輪／頭頂の輪の重なり／69回の歴史と工人技の継承、の三重の重ね読み。主催者が命名意図を公表した資料は見つかっておらず、確定情報としては扱わない（未確認）。</li>
+</ul></details>
+<details class='card'><summary>原文一覧（12件）</summary><ul>
+<li><span class='tag'>原文</span>matome_nipponcom_kokeshi.txt</li>
+<li><span class='tag'>原文</span>official-ish_shiroishi-kanko_yajiro-village.txt</li>
+<li><span class='tag'>原文</span>official_concours68_youkou.txt</li>
+<li><span class='tag'>原文</span>official_concours69_poster-shiyou.txt</li>
+<li><span class='tag'>原文</span>official_concours69_poster-youkou.txt</li>
+<li><span class='tag'>原文</span>official_higashiomi_kijishi-vol15.txt</li>
+<li><span class='tag'>原文</span>official_meti_miyagi-kokeshi.txt</li>
+<li><span class='tag'>原文</span>official_shiroishi_concours60-history.txt</li>
+<li><span class='tag'>原文</span>official_shiroishi_concours60-plan.txt</li>
+<li><span class='tag'>原文</span>official_shiroishi_furusato-meibutsu.txt</li>
+<li><span class='tag'>原文</span>official_shiroishi_yajiro-village-page.txt</li>
+<li><span class='tag'>原文</span>official_yajiro-kokeshi-village_about.txt</li>
+</ul></details></section>
+</main></div><script>
+function show(slug){document.querySelectorAll('.topic').forEach(b=>b.classList.toggle('active',b.dataset.slug===slug));document.querySelectorAll('.panel').forEach(p=>p.style.display=p.dataset.slug===slug?'block':'none');window.scrollTo(0,0)}
+function filt(q){q=q.toLowerCase();document.querySelectorAll('.topic').forEach(b=>b.style.display=b.textContent.toLowerCase().includes(q)?'block':'none')}
+</script></body></html>
