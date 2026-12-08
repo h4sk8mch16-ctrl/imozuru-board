@@ -34,16 +34,711 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 <script src="./pwa.js" defer></script>
 </head><body><div class='layout'>
 <aside><h1>IMOZURU BOARD</h1><input placeholder='トピック・論点を検索' oninput='filt(this.value)'>
+<button class='topic' data-slug='dtm-eq' onclick="show('dtm-eq')">DTMにおけるEQの重要性と仕組みについて — 調査地図<small>原文 19件 / 抜き書き 45件 / 5周</small></button>
 <button class='topic' data-slug='hiphop-drum-patterns' onclick="show('hiphop-drum-patterns')">hiphopにおける、ドラムパターンと考え方 — 調査地図<small>原文 21件 / 抜き書き 39件 / 6周</small></button>
 <button class='topic' data-slug='hiphop-production-mix' onclick="show('hiphop-production-mix')">hiphopにおける作成工程の主流と良いmixについて — 調査地図<small>原文 26件 / 抜き書き 45件 / 5周</small></button>
 <button class='topic' data-slug='kokeshi-shiroishi' onclick="show('kokeshi-shiroishi')">調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）<small>原文 12件 / 抜き書き 30件 / 0周</small></button>
 <button class='topic' data-slug='prompt-language-ja-en' onclick="show('prompt-language-ja-en')">日本語と英語のプロンプトでの精度について — 調査地図<small>原文 26件 / 抜き書き 40件 / 4周</small></button>
 <p class='muted' style='color:#a89f91'>原文は要約せず保存。抜き書きは全件機械照合済み。</p></aside><main>
-<section class='panel' data-slug='hiphop-drum-patterns' style='display:block'>
+<section class='panel' data-slug='dtm-eq' style='display:block'>
+<h2 style='margin:.2rem 0'>DTMにおけるEQの重要性と仕組みについて — 調査地図</h2>
+<div class='stats'><div class='stat'><b>5</b>トピック</div><div class='stat'><b>19</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
+<div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き45件、全件照合OK）。論点5の「コンプとの前後」の原則論と、エンジニア本人証言は原文集合内で取れず、digest の Lv3 に未確認・未到達として明記した範囲が限界。 新規検索でも既出媒体への再着地が大半で、飽和にも近い。</p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 30</span> <span class='tag'>まとめ 5</span> <span class='tag'>論文 27</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
+<h3>図解</h3><div class='grid'>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="sans-serif">
+<rect width="920" height="430" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">フィルターの形：何をどう動かすか</text>
+<!-- Panel 1 Low Cut -->
+<g>
+<rect x="20" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="32" y="74" font-size="14" font-weight="bold">ローカット（ハイパス）</text>
+<line x1="36" y1="190" x2="209" y2="190" stroke="#999"/>
+<path d="M36,190 L110,190 Q150,190 165,120 L209,110" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="32" y="216" font-size="11" fill="#555">境界より下を切り落とす。傾き＝スロープ（dB/oct）</text>
+</g>
+<!-- Panel 2 Shelf -->
+<g>
+<rect x="245" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="257" y="74" font-size="14" font-weight="bold">シェルビング</text>
+<line x1="261" y1="150" x2="434" y2="150" stroke="#999"/>
+<path d="M261,185 L340,182 Q390,180 410,118 L434,115" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="257" y="216" font-size="11" fill="#555">ある周波数から先を段のように上げ／下げる</text>
+</g>
+<!-- Panel 3 Bell -->
+<g>
+<rect x="470" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="482" y="74" font-size="14" font-weight="bold">ベル（ピーキング）</text>
+<line x1="486" y1="170" x2="659" y2="170" stroke="#999"/>
+<path d="M486,170 Q545,170 560,105 Q572,60 585,105 Q600,170 659,170" fill="none" stroke="#2e6da4" stroke-width="3"/>
+<path d="M486,170 Q560,170 572,140 Q585,115 598,140 Q610,170 659,170" fill="none" stroke="#b03a1e" stroke-width="3" stroke-dasharray="5,3"/>
+<text x="482" y="216" font-size="11" fill="#555">中心周波数を頂点に山／谷。幅の鋭さ＝Q（青＝高Q・狭い／赤＝低Q・広い）</text>
+</g>
+<!-- Panel 4 Notch + High cut -->
+<g>
+<rect x="695" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="707" y="74" font-size="14" font-weight="bold">ノッチ／ハイカット</text>
+<line x1="711" y1="120" x2="884" y2="120" stroke="#999"/>
+<path d="M711,120 L790,120 L798,205 L806,120 L884,120" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="707" y="216" font-size="11" fill="#555">ノッチ＝ごく狭い範囲だけを深く切る（ハム除去等）</text>
+</g>
+<text x="20" y="275" font-size="14" fill="#1c1a17">読み方：横軸＝周波数（左が低い音、右が高い音）、縦軸＝音量（dB）。EQはこのカーブの形で「どの帯域をどれだけ上げる／下げるか」を決める装置。</text>
+<text x="20" y="305" font-size="13" fill="#1c1a17">Qの値が高いほどカーブは急峻になり、影響する範囲は小さくなる（Waves公式）。スロープは 0〜96 dB/oct まで設定できる製品がある（FabFilter公式）。</text>
+<rect x="20" y="330" width="880" height="80" fill="#f3efe7"/>
+<text x="34" y="360" font-size="12" fill="#6b655c">根拠：kou_fabfilter-bandcontrols_公式.txt（形状10種・スロープ・Qの定義）／kou_waves-boostorcut_公式.txt（Qの説明）</text>
+<text x="34" y="385" font-size="12" fill="#6b655c">※カーブは模式図。実際の形状は製品・設定で異なる。</text>
+</svg>
+<p class='figcap'>図解：フィルターの形（ローカット／シェルビング／ベルとQ／ノッチ）｜根拠：kou_fabfilter-bandcontrols_公式.txt／kou_waves-boostorcut_公式.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="sans-serif">
+<rect width="920" height="470" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">周波数帯域マップ：どの楽器がどこにいるか（目安）</text>
+<!-- axis: x from 70 (20Hz) to 880 (20kHz), log scale approx positions -->
+<g font-size="11" fill="#555">
+<text x="70" y="66">20Hz</text><text x="180" y="66">50</text><text x="300" y="66">100</text><text x="430" y="66">250</text><text x="540" y="66">500</text><text x="650" y="66">1k</text><text x="740" y="66">2.5k</text><text x="810" y="66">5k</text><text x="855" y="66">10k〜20k</text>
+</g>
+<!-- region bands -->
+<g>
+<rect x="70" y="76" width="230" height="26" fill="#dbe7f3"/><text x="78" y="94" font-size="12">低域 〜160Hz：キック／ベースのエネルギーの中心</text>
+<rect x="300" y="76" width="240" height="26" fill="#f3e2c7"/><text x="308" y="94" font-size="12">低中域 200〜500Hz：濁り（mud）が出やすい</text>
+<rect x="540" y="76" width="200" height="26" fill="#e5f0d8"/><text x="548" y="94" font-size="12">中域：音の本体・言葉の聞き取り</text>
+<rect x="740" y="76" width="140" height="26" fill="#f6d8d8"/><text x="748" y="94" font-size="12">高域：キツさ／空気感</text>
+</g>
+<!-- instrument rows -->
+<g font-size="13">
+<text x="20" y="140">キック</text>
+<rect x="80" y="124" width="180" height="20" fill="#2e6da4" opacity="0.75"/>
+<text x="270" y="140" font-size="11" fill="#555">基音は低域。ベースと最もぶつかる相手</text>
+<text x="20" y="176">ベース</text>
+<rect x="80" y="160" width="210" height="20" fill="#b03a1e" opacity="0.75"/>
+<text x="300" y="176" font-size="11" fill="#555">20〜160Hzに最もエネルギー。200〜400Hzのカットで濁りを取る例（iZotope公式）</text>
+<text x="20" y="212">声</text>
+<rect x="150" y="196" width="480" height="20" fill="#2e7d32" opacity="0.7"/>
+<text x="640" y="212" font-size="11" fill="#555">声は80〜100Hzより下にほとんど伸びない→そこから下はハイパスで切るのが定番（Waves公式）</text>
+<text x="20" y="248">ギター</text>
+<rect x="180" y="232" width="420" height="20" fill="#7a5aa0" opacity="0.7"/>
+<text x="610" y="248" font-size="11" fill="#555">声と中域で重なりやすい</text>
+<text x="20" y="284">シンバル</text>
+<rect x="620" y="268" width="240" height="20" fill="#c9a227" opacity="0.8"/>
+<text x="640" y="284" font-size="11" fill="#555"></text>
+</g>
+<text x="20" y="330" font-size="13" fill="#1c1a17">ポイント：楽器の帯域はきれいに分かれておらず、重なり合っている。その重なりがマスキング（聞こえなくなる現象）の原因になる。</text>
+<text x="20" y="356" font-size="13" fill="#1c1a17">EQは、この重なりを「片方を少し引く」ことで整理する道具でもある。</text>
+<rect x="20" y="378" width="880" height="72" fill="#f3efe7"/>
+<text x="34" y="404" font-size="12" fill="#6b655c">根拠：kou_izotope-eqbass_公式.txt（20〜160Hz／200〜400Hz）／kou_waves-vocalsteps_公式.txt（声と80〜100Hz）／ken_sos-usingeq_観察.txt（基音の範囲）</text>
+<text x="34" y="428" font-size="12" fill="#6b655c">※帯域は代表的な目安の模式図。実際の音源ごとに異なる。</text>
+</svg>
+<p class='figcap'>図解：周波数帯域マップ（楽器の帯域の目安と重なり）｜根拠：kou_izotope-eqbass_公式.txt／kou_waves-vocalsteps_公式.txt／ken_sos-usingeq_観察.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" font-family="sans-serif">
+<rect width="920" height="440" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">マスキング：重なると、大きい音しか聞こえなくなる</text>
+<!-- Before -->
+<g>
+<rect x="20" y="50" width="430" height="250" fill="#faf7f1" stroke="#b03a1e" stroke-width="2"/>
+<text x="36" y="76" font-size="15" font-weight="bold" fill="#b03a1e">Before：キックとベースが同じ帯域で重なる</text>
+<line x1="40" y1="260" x2="430" y2="260" stroke="#999"/>
+<path d="M50,260 Q110,120 180,150 Q240,175 300,260" fill="rgba(46,109,164,0.35)" stroke="#2e6da4" stroke-width="2"/>
+<path d="M90,260 Q160,100 230,140 Q300,180 360,260" fill="rgba(176,58,30,0.30)" stroke="#b03a1e" stroke-width="2"/>
+<text x="60" y="290" font-size="12">青＝キック　赤＝ベース　重なった部分で競合</text>
+<text x="36" y="200" font-size="12" fill="#b03a1e">→ 耳は別々の音として知覚できず、大きい方だけが聞こえる</text>
+</g>
+<!-- After -->
+<g>
+<rect x="470" y="50" width="430" height="250" fill="#faf7f1" stroke="#2e7d32" stroke-width="2"/>
+<text x="486" y="76" font-size="15" font-weight="bold" fill="#2e7d32">After：片方の重なる部分をカットして空ける</text>
+<line x1="490" y1="260" x2="880" y2="260" stroke="#999"/>
+<path d="M500,260 Q560,120 630,150 Q690,175 750,260" fill="rgba(46,109,164,0.35)" stroke="#2e6da4" stroke-width="2"/>
+<path d="M540,260 Q590,235 640,238 Q720,180 810,260" fill="rgba(176,58,30,0.30)" stroke="#b03a1e" stroke-width="2"/>
+<text x="510" y="290" font-size="12">ベースの競合帯域を下げ、キックの居場所を作る</text>
+<text x="486" y="200" font-size="12" fill="#2e7d32">→ 両方が別々に聞こえる（棲み分け）</text>
+</g>
+<text x="20" y="335" font-size="13" fill="#1c1a17">仕組み：マスキングは「主に重なり合う周波数を持つ信号が2つ以上あるとき」に起こり、耳はそれらを別々の音として知覚できない（Waves公式）。</text>
+<text x="20" y="360" font-size="13" fill="#1c1a17">だからEQの仕事の中心は、音を大きくすることではなく「重なっている部分を片方から取り除く」ことになる場面が多い。</text>
+<rect x="20" y="378" width="880" height="48" fill="#f3efe7"/>
+<text x="34" y="406" font-size="12" fill="#6b655c">根拠：kou_waves-eqmistakes_公式.txt（マスキングの定義）／kou_izotope-unmask_公式.txt（競合検出と動的減衰）／kou_izotope-eqbass_公式.txt（キックとベース）※カーブは模式図</text>
+</svg>
+<p class='figcap'>図解：マスキングと棲み分け（重なる帯域を片方からカットして空ける）｜根拠：kou_waves-eqmistakes_公式.txt／kou_izotope-unmask_公式.txt／kou_izotope-eqbass_公式.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="sans-serif">
+<rect width="920" height="420" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">位相の2方式：最小位相とリニアフェイズ</text>
+<g>
+<rect x="20" y="50" width="430" height="240" fill="#faf7f1" stroke="#2e6da4" stroke-width="2"/>
+<text x="36" y="78" font-size="15" font-weight="bold" fill="#2e6da4">最小位相（通常のEQ）</text>
+<text x="36" y="108" font-size="13">・大きさと一緒に位相も少し変わる</text>
+<text x="36" y="136" font-size="13">・レイテンシ（遅延）は最小 → ライブ向き</text>
+<text x="36" y="164" font-size="13">・プリリンギング（音の前に出るにじみ）なし</text>
+<text x="36" y="192" font-size="13">・アナログEQもこの性質</text>
+<text x="36" y="230" font-size="12" fill="#555">根拠：ron_bruschi-linearphase_論文.txt／kou_fabfilter-processingmode_公式.txt</text>
+</g>
+<g>
+<rect x="470" y="50" width="430" height="240" fill="#faf7f1" stroke="#b03a1e" stroke-width="2"/>
+<text x="486" y="78" font-size="15" font-weight="bold" fill="#b03a1e">リニアフェイズ（線形位相）</text>
+<text x="486" y="108" font-size="13">・位相を変えず、大きさだけを変える</text>
+<text x="486" y="136" font-size="13">・代償：信号全体が遅れる（レイテンシ）</text>
+<text x="486" y="164" font-size="13">・代償：プリリングでキック等のエッジが鈍ることがある</text>
+<text x="486" y="192" font-size="13">・使いどころ：位相の打ち消しが問題になる場面の解決用</text>
+<text x="486" y="230" font-size="12" fill="#555">根拠：kou_fabfilter-processingmode_公式.txt</text>
+</g>
+<text x="20" y="322" font-size="13" fill="#1c1a17">大事な点：リニアフェイズは「上位互換」ではない。FabFilter公式も「より優れているわけでも、より透明なわけでもなく、異なるもの」と明記している。</text>
+<text x="20" y="348" font-size="13" fill="#1c1a17">通常のミックス／マスタリングでは、遅延ゼロ側のモードが最良の選択になる場面がほとんどだというのが公式の案内。</text>
+<rect x="20" y="366" width="880" height="40" fill="#f3efe7"/>
+<text x="34" y="391" font-size="12" fill="#6b655c">根拠：kou_fabfilter-processingmode_公式.txt（使い分けの公式記述）／ron_bruschi-linearphase_論文.txt（最小位相の定義とレイテンシ）</text>
+</svg>
+<p class='figcap'>図解：最小位相とリニアフェイズの違いと使い分け｜根拠：kou_fabfilter-processingmode_公式.txt／ron_bruschi-linearphase_論文.txt</p></div>
+</div>
+<h3>論点ボード</h3><div class='grid'>
+<div class='card'><h3>1. EQの仕組みの基礎：フィルターの種類・Q・スロープと、EQが帯域ごとの音量を変える装置であること</h3>
+<blockquote>Since then, the term has been used for any procedure that involves altering or adjusting the magnitude frequency response.</blockquote>
+<p class='ja'>訳：それ以来、この用語は、周波数に対する大きさの応答（マグニチュード周波数応答）を変更・調整するあらゆる手続きを指すようになった。</p>
+<p class='src'>出典: sources/ron_valimaki-reiss-eq_論文.txt 41行目付近</p>
+<blockquote>The parametric equalizer is the most powerful and flexible of the equalizer types. Midrange bands in a parametric equalizer have three adjustments: gain, center frequency, and quality factor Q (or bandwidth).</blockquote>
+<p class='ja'>訳：パラメトリック・イコライザーは、イコライザーの種類の中で最も強力で柔軟である。パラメトリック・イコライザーの中域バンドには、ゲイン、中心周波数、品質係数Q（または帯域幅）という3つの調整項目がある。</p>
+<p class='src'>出典: sources/ron_valimaki-reiss-eq_論文.txt 138行目付近</p>
+<blockquote>Bell, the traditional parametric EQ shape and probably the most versatile of them all</blockquote>
+<p class='ja'>訳：Bell（ベル）：伝統的なパラメトリックEQの形状で、おそらくその中で最も汎用性が高い。</p>
+<p class='src'>出典: sources/kou_fabfilter-bandcontrols_公式.txt 139行目付近</p>
+<blockquote>Low Cut, to cut all sound below the filter frequency</blockquote>
+<p class='ja'>訳：Low Cut（ローカット）：フィルター周波数より下の音をすべてカットする。</p>
+<p class='src'>出典: sources/kou_fabfilter-bandcontrols_公式.txt 141行目付近</p>
+<blockquote>Notch, to cut a small section of the spectrum</blockquote>
+<p class='ja'>訳：Notch（ノッチ）：スペクトラムの小さな部分をカットする。</p>
+<p class='src'>出典: sources/kou_fabfilter-bandcontrols_公式.txt 145行目付近</p>
+<blockquote>The slope button below the shape parameter sets the steepness of the filter for any curve shape, from 0 dB/oct to 96 dB/oct (and even up to Brickwall for Low Cut and High Cut filters)</blockquote>
+<p class='ja'>訳：形状パラメータの下にあるスロープボタンは、あらゆるカーブ形状についてフィルターの急峻さを設定するもので、0 dB/octから96 dB/octまで（Low CutとHigh CutフィルターではBrickwallにまで）設定できる。</p>
+<p class='src'>出典: sources/kou_fabfilter-bandcontrols_公式.txt 152行目付近</p>
+<blockquote>The Q knob sets the bandwidth of the selected bands, widening or narrowing them.</blockquote>
+<p class='ja'>訳：Qノブは、選択したバンドの帯域幅を設定し、広げたり狭めたりする。</p>
+<p class='src'>出典: sources/kou_fabfilter-bandcontrols_公式.txt 165行目付近</p>
+<blockquote>The Q parameter stands for quality, and controls the shape of the EQ curve. High Q values use steeper curves, which affect a smaller range and allow you to pinpoint specific frequencies.</blockquote>
+<p class='ja'>訳：Qパラメータはクオリティ（品質）を表し、EQカーブの形状を制御する。Qの値が高いほどカーブは急峻になり、影響する範囲は小さくなって、特定の周波数をピンポイントで狙えるようになる。</p>
+<p class='src'>出典: sources/kou_waves-boostorcut_公式.txt 26行目付近</p>
+</div>
+<div class='card'><h3>2. EQの仕組みの深部：位相への影響（最小位相とリニアフェイズ）とデジタル処理</h3>
+<blockquote>When filtering audio, traditional analog and digital filters not only change the magnitude, but introduce phase changes as well.</blockquote>
+<p class='ja'>訳：オーディオをフィルタリングすると、伝統的なアナログおよびデジタルのフィルターは、大きさ（マグニチュード）を変えるだけでなく、位相の変化ももたらす。</p>
+<p class='src'>出典: sources/kou_fabfilter-processingmode_公式.txt 157行目付近</p>
+<blockquote>Linear-phase filters only change the magnitude of the audio, while leaving the phase untouched. However, linear-phase filters also have some disadvantages. First of all they introduce latency: the entire signal is delayed when passing through the plug-in.</blockquote>
+<p class='ja'>訳：リニアフェイズ（線形位相）フィルターは、オーディオの大きさだけを変え、位相には触れない。しかしリニアフェイズ・フィルターには欠点もある。まず、レイテンシ（遅延）が生じる：信号全体が、プラグインを通過する際に遅れるのである。</p>
+<p class='src'>出典: sources/kou_fabfilter-processingmode_公式.txt 171行目付近</p>
+<blockquote>Higher processing resolution (for better response in the low frequencies), results in longer latency, but unfortunately this can also introduce &#x27;pre-ring&#x27; that can make transients (e.g. a kick drum) lose their edge.</blockquote>
+<p class='ja'>訳：処理解像度を上げる（低域の応答を良くするため）と、レイテンシは長くなるが、残念ながらこれは『プリリング』ももたらし得て、トランジェント（例えばキックドラム）のエッジを失わせることがある。</p>
+<p class='src'>出典: sources/kou_fabfilter-processingmode_公式.txt 174行目付近</p>
+<blockquote>Moreover, problems arise when you mix a filtered and phase-altered signal with another similar signal that has not been filtered, or that has been filtered in a different way.</blockquote>
+<p class='ja'>訳：さらに、フィルターで位相が変わった信号と、フィルターされていない、あるいは異なる方法でフィルターされた別の似た信号とをミックスすると、問題が生じる。</p>
+<p class='src'>出典: sources/kou_fabfilter-processingmode_公式.txt 165行目付近</p>
+<blockquote>Minimum-phase EQs have by definition the smallest possible latency making them highly suitable for, e.g., live music applications. In addition, they do not produce pre-ringing artifacts, since the impulse response of the EQ is zero before the main spike.</blockquote>
+<p class='ja'>訳：最小位相EQは定義上、可能な限り小さいレイテンシを持ち、例えばライブ音楽用途に非常に適している。加えて、EQのインパルス応答がメインのスパイクより前ではゼロであるため、プリリンギングのアーティファクトを生じない。</p>
+<p class='src'>出典: sources/ron_bruschi-linearphase_論文.txt 62行目付近</p>
+<blockquote>It is important to understand that linear-phase processing is not better or more transparent than normal processing, it is different! Linear-phase EQing is a problem-solving tool, in general only used to avoid phase cancellation problems.</blockquote>
+<p class='ja'>訳：理解しておくべき重要なことは、リニアフェイズ処理は通常の処理より優れているわけでも、より透明なわけでもなく、異なるものだということだ！リニアフェイズEQは問題解決のための道具であり、一般的には位相のキャンセレーション（打ち消し）問題を避けるためにのみ使われる。</p>
+<p class='src'>出典: sources/kou_fabfilter-processingmode_公式.txt 203行目付近</p>
+</div>
+<div class='card'><h3>3. なぜ重要か①聴覚側の理由：聴覚マスキングと等ラウドネス曲線</h3>
+<blockquote>In audio signal processing, auditory masking occurs when the perception of one sound is affected by the presence of another sound.</blockquote>
+<p class='ja'>訳：オーディオ信号処理において、聴覚マスキングとは、ある音の知覚が別の音の存在によって影響を受ける現象である。</p>
+<p class='src'>出典: sources/mat_wikipedia-masking_まとめ.txt 118行目付近</p>
+<blockquote>Simultaneous masking occurs when a sound is made inaudible by a noise or unwanted sound of the same duration as the original sound.</blockquote>
+<p class='ja'>訳：同時マスキングは、ある音が、元の音と同じ長さのノイズや不要な音によって聞き取れなくされるときに生じる。</p>
+<p class='src'>出典: sources/mat_wikipedia-masking_まとめ.txt 128行目付近</p>
+<blockquote>Masking occurs when the presence of one sound (the masker) raises the threshold of audibility of another (the masked sound): a sound that would be heard perfectly well in silence stops being heard.</blockquote>
+<p class='ja'>訳：マスキングは、ある音（マスカー）の存在が別の音（マスクされる音）の可聴閾値を引き上げるときに生じる：静寂の中では完璧に聞こえたはずの音が、聞こえなくなるのである。</p>
+<p class='src'>出典: sources/mat_catto-psychoacoustics_まとめ.txt 31行目付近</p>
+<blockquote>That is why a loud low-pitched sound covers the highs but a high-pitched sound hardly covers the lows.</blockquote>
+<p class='ja'>訳：だからこそ、大きな低音は高音を覆い隠すが、大きな高音は低音をほとんど覆わないのである。</p>
+<p class='src'>出典: sources/mat_catto-psychoacoustics_まとめ.txt 33行目付近</p>
+<blockquote>The membrane behaves like a bank of overlapping bandpass filters, and everything that falls within the width of one of them is processed together. That width is called a critical band.</blockquote>
+<p class='ja'>訳：（基底）膜は、重なり合うバンドパスフィルターの集まりのように振る舞い、そのうち1つの幅の中に入るものはすべて一緒に処理される。その幅が臨界帯域と呼ばれる。</p>
+<p class='src'>出典: sources/mat_catto-psychoacoustics_まとめ.txt 11行目付近</p>
+<blockquote>the sound pressure levels that are heard as equally loud, plotted as a function of frequency, are called equal-loudness-level contours (ELLCs).</blockquote>
+<p class='ja'>訳：同じ大きさに聞こえる音圧レベルを周波数の関数として描いたものが、等ラウドネスレベル曲線（ELLC）と呼ばれる。</p>
+<p class='src'>出典: sources/ron_suzuki-iso226_論文.txt 49行目付近</p>
+<blockquote>The loudness level of a sound is defined as the sound pressure level of a 1-kHz pure tone that sounds equally loud.</blockquote>
+<p class='ja'>訳：音のラウドネスレベルは、同じ大きさに聞こえる1 kHz純音の音圧レベルとして定義される（単位はphon）。</p>
+<p class='src'>出典: sources/ron_suzuki-iso226_論文.txt 53行目付近</p>
+<blockquote>early efforts to measure ELLCs for pure tones with various phon values presented in a free sound field were carried out in the 1930s, by Fletcher and Munson at AT&amp;T Bell Laboratories.</blockquote>
+<p class='ja'>訳：自由音場で提示した様々なphon値の純音についてELLCを測定する初期の試みは、1930年代にAT&amp;Tベル研究所のFletcherとMunsonによって行われた。</p>
+<p class='src'>出典: sources/ron_suzuki-iso226_論文.txt 65行目付近</p>
+</div>
+<div class='card'><h3>4. なぜ重要か②ミックス側の理由：帯域の棲み分けと不要帯域の除去（EQの重要性と仕組み）</h3>
+<blockquote>The second function of EQ in the mix is to make sure that everything that needs to be heard can be heard. Much of this type of EQ is concerned with cutting away unimportant areas of the frequency spectrum from individual recorded parts, so that important frequencies in other parts can be heard.</blockquote>
+<p class='ja'>訳：ミックスにおけるEQの2つ目の機能は、聞こえるべきものがすべて聞こえるようにすることだ。この種のEQの多くは、個々の録音パートから重要でない周波数スペクトラムの領域を切り取ることで、他のパートの重要な周波数が聞こえるようにすることに関わる。</p>
+<p class='src'>出典: sources/ken_sos-usingeq_観察.txt 54行目付近</p>
+<blockquote>there is a lot to be said for using a high-pass filter to cut any unused low-frequency range, in order to prevent unwanted noise from obscuring other recorded parts in your mix.</blockquote>
+<p class='ja'>訳：使われていない低周波数帯域を切るためにハイパスフィルターを使うことには大いに意味がある。不要なノイズがミックス内の他の録音パートを覆い隠すのを防げるからだ。</p>
+<p class='src'>出典: sources/ken_sos-usingeq_観察.txt 31行目付近</p>
+<blockquote>That’s due to an acoustic phenomenon called masking, which occurs whenever you have two or more signals with predominantly overlapping frequencies. In such instances, the human ear cannot perceive them as separate sounds, and all you end up hearing is the loudest one</blockquote>
+<p class='ja'>訳：それはマスキングと呼ばれる音響現象によるものだ。マスキングは、主に重なり合う周波数を持つ信号が2つ以上あるときに必ず起こる。そのような場合、人間の耳はそれらを別々の音として知覚できず、最終的に聞こえるのは最も大きな音だけになってしまう。</p>
+<p class='src'>出典: sources/kou_waves-eqmistakes_公式.txt 30行目付近</p>
+<blockquote>Unmask is a dynamic sidechain tool that provides a fast and high-quality method for creating space between two tracks.</blockquote>
+<p class='ja'>訳：Unmaskは、2つのトラックの間に空間（スペース）を作るための、高速で高品質な方法を提供するダイナミック・サイドチェインツールである。</p>
+<p class='src'>出典: sources/kou_izotope-unmask_公式.txt 327行目付近</p>
+<blockquote>When a conflict is detected, Unmask applies dynamic spectral attenuation to the input signal to reduce the amount of psychoacoustic masking that the input signal imparts in the sidechain signal.</blockquote>
+<p class='ja'>訳：競合が検出されると、Unmaskは入力信号に動的なスペクトル減衰を適用し、入力信号がサイドチェイン信号に与える心理音響的マスキングの量を減らす。</p>
+<p class='src'>出典: sources/kou_izotope-unmask_公式.txt 327行目付近</p>
+<blockquote>A kick and a bass often occupy a similar space, and you have to make choices to accommodate both of them.</blockquote>
+<p class='ja'>訳：キックとベースはしばしば似たスペースを占めるので、両方を収めるための選択をしなければならない。</p>
+<p class='src'>出典: sources/kou_izotope-eqbass_公式.txt 1605行目付近</p>
+<blockquote>EQing bass helps define its role in the mix, reduces muddiness, enhances punch, and prevents frequency clashes with other instruments like kick drums.</blockquote>
+<p class='ja'>訳：ベースにEQをかけることは、ミックスにおけるその役割を明確にし、濁り（muddiness）を減らし、パンチを強め、キックドラムのような他の楽器との周波数の衝突を防ぐ助けになる。</p>
+<p class='src'>出典: sources/kou_izotope-eqbass_公式.txt 1578行目付近</p>
+<blockquote>cutting out excessive low-end can help tighten up the mix and reduce muddiness.</blockquote>
+<p class='ja'>訳：過剰な低域を切り取ることは、ミックスを引き締め、濁りを減らす助けになる。</p>
+<p class='src'>出典: sources/kou_izotope-eqcheatsheet_公式.txt 1568行目付近</p>
+</div>
+<div class='card'><h3>5. 実務の手順と考え方：カット中心かブーストか、処理の順序と原則</h3>
+<blockquote>Remember one of the golden rules of EQ: cut narrow, boost wide. That means it’s usually best to use a higher Q value when using subtractive EQ, and a lower Q value when using additive EQ.</blockquote>
+<p class='ja'>訳：EQの黄金律の1つを覚えておこう：カットは狭く、ブーストは広く。つまり、引き算のEQ（subtractive EQ）では高いQ値を、足し算のEQ（additive EQ）では低いQ値を使うのが通常は最良だということだ。</p>
+<p class='src'>出典: sources/kou_waves-vocalsteps_公式.txt 37行目付近</p>
+<blockquote>A second general rule is that it&#x27;s usually better to apply EQ cut than EQ boost if you want to avoid the processing being too obtrusive.</blockquote>
+<p class='ja'>訳：2つ目の一般原則は、処理が目立ちすぎるのを避けたいなら、EQのブーストよりEQのカットを適用する方が通常は良い、ということだ。</p>
+<p class='src'>出典: sources/ken_sos-usingeq_観察.txt 41行目付近</p>
+<blockquote>Ultimately, however, there’s no difference between favoring additive or subtractive EQ.</blockquote>
+<p class='ja'>訳：しかし最終的には、足し算のEQを好むことと引き算のEQを好むことの間に違いはない。</p>
+<p class='src'>出典: sources/kou_waves-boostorcut_公式.txt 38行目付近</p>
+<blockquote>In most cases, the decision to use subtractive vs. additive EQ comes down to one thing: is there too much, or too little of the frequency?</blockquote>
+<p class='ja'>訳：ほとんどの場合、引き算のEQと足し算のEQのどちらを使うかの判断は1つのことに帰着する：その周波数が多すぎるのか、少なすぎるのか、だ。</p>
+<p class='src'>出典: sources/kou_waves-boostorcut_公式.txt 41行目付近</p>
+<blockquote>Operating under the general principle of ‘less is more,’ using EQ to cut will almost always yield better results than using it to boost.</blockquote>
+<p class='ja'>訳：『少ない方が良い（less is more）』という一般原則のもとでは、EQでカットすることは、ブーストすることよりもほぼ常により良い結果をもたらす。</p>
+<p class='src'>出典: sources/kou_waves-eqmistakes_公式.txt 40行目付近</p>
+<blockquote>The human voice doesn’t extend much below 80-100 Hz, so it’s common to use a high-pass filter to roll off frequencies below that range.</blockquote>
+<p class='ja'>訳：人間の声は80〜100 Hzより下にはほとんど伸びないので、その帯域より下の周波数をロールオフするためにハイパスフィルターを使うのが一般的だ。</p>
+<p class='src'>出典: sources/kou_waves-vocalsteps_公式.txt 29行目付近</p>
+<blockquote>Turn the Q up on one of the EQ bands so it’s quite narrow.</blockquote>
+<p class='ja'>訳：EQバンドの1つのQを上げて、かなり狭くする（スウィープで問題の周波数を探す手順の一部）。</p>
+<p class='src'>出典: sources/kou_waves-vocalsteps_公式.txt 31行目付近</p>
+</div>
+<div class='card'><h3>6. EQの限界と発展形：できないこと、やりすぎの弊害、ダイナミックEQ</h3>
+<blockquote>avoid filtering multiple tracks at the same frequency—a practice which can cause phasing issues and an unnatural sound.</blockquote>
+<p class='ja'>訳：複数のトラックを同じ周波数でフィルターすることは避けること——そのようなやり方は位相の問題と不自然な音を引き起こし得る。</p>
+<p class='src'>出典: sources/kou_waves-eqmistakes_公式.txt 34行目付近</p>
+<blockquote>You may think it’s a good idea to filter all the low-end out of every track besides kick and bass, but it’s not, because doing so can cause your mix to sound thin and brittle.</blockquote>
+<p class='ja'>訳：キックとベース以外のすべてのトラックから低域をすべて取り除くのが良い考えだと思うかもしれないが、そうではない。そうするとミックスが薄く、もろい音になってしまうからだ。</p>
+<p class='src'>出典: sources/kou_waves-eqmistakes_公式.txt 34行目付近</p>
+<blockquote>when the same frequencies are repeatedly boosted, the end result will be a mix with an obvious over-emphasis at those tonal centers.</blockquote>
+<p class='ja'>訳：同じ周波数が繰り返しブーストされると、最終的な結果は、その音の中心（トーナルセンター）が明らかに過剰に強調されたミックスになる。</p>
+<p class='src'>出典: sources/kou_waves-eqmistakes_公式.txt 37行目付近</p>
+<blockquote>EQ cut has just as much impact on the internal headroom of your equaliser circuitry (or algorithm) as EQ boost</blockquote>
+<p class='ja'>訳：EQのカットは、イコライザーの回路（またはアルゴリズム）の内部ヘッドルームに対して、EQのブーストとまったく同じだけの影響を持つ。</p>
+<p class='src'>出典: sources/ken_sos-usingeq_観察.txt 42行目付近</p>
+<blockquote>they can often rescue sounds that EQ cannot deal with.</blockquote>
+<p class='ja'>訳：（心理音響エンハンサーは）EQでは対処できない音を救えることが多い。</p>
+<p class='src'>出典: sources/ken_sos-usingeq_観察.txt 47行目付近</p>
+<blockquote>Simply put, dynamic EQ changes the gain of an EQ band dynamically, depending on the level of the input signal.</blockquote>
+<p class='ja'>訳：簡単に言えば、ダイナミックEQは、入力信号のレベルに応じてEQバンドのゲインを動的に変化させるものだ。</p>
+<p class='src'>出典: sources/kou_fabfilter-dynamic_公式.txt 130行目付近</p>
+<blockquote>Dynamic equalizers combine precision equalization with characteristics from compressors/expanders and sidechain triggers, as opposed to traditional static equalization, which is applied to a sound from start to finish.</blockquote>
+<p class='ja'>訳：ダイナミック・イコライザーは、精密なイコライゼーションに、コンプレッサー／エクスパンダーやサイドチェイン・トリガーの特性を組み合わせたものだ。音の最初から最後まで適用される伝統的な静的イコライゼーションとは対照的である。</p>
+<p class='src'>出典: sources/kou_waves-eqmistakes_公式.txt 56行目付近</p>
+<blockquote>Unmask divides the frequency spectrum into 32 bands, allowing for a more transparent sound when processing audio, unlike a compressor which could be limited to 1–3 bands.</blockquote>
+<p class='ja'>訳：Unmaskは周波数スペクトラムを32のバンドに分割し、1〜3バンドに限られがちなコンプレッサーとは異なり、オーディオ処理時により透明な音を可能にする。</p>
+<p class='src'>出典: sources/kou_izotope-unmask_公式.txt 327行目付近</p>
+</div>
+</div>
+<details class='card digest'><summary>詳細レポート Lv1〜Lv3 を開く</summary><p>原文19件（うち論文4件・公式9件）に基づく解説。抜き書き45件は全件機械照合済み。引用はすべて原文ママで、英語引用の直下に日本語訳を付けた。抜き書きの一覧は report.html を参照。</p>
+<hr>
+<h3>Lv1 — 前提知識なし向け：EQは「音の帯域ごとの音量つまみ」</h3>
+<p><strong>まず言葉だけ（前提知識ゼロで読むために）</strong>：音は「低い音〜高い音」の成分の集まりでできている。その成分の並びを<strong>周波数</strong>（単位はHz、ヘルツ）で表す。低い音ほど数字が小さく、高い音ほど大きい。<strong>EQ（イコライザー）</strong>は、周波数の帯域（範囲）ごとに音量を上げたり下げたりする装置。ラジカセの「低音／高音」つまみの細かい版だと思えばいい。<strong>DTM</strong>はパソコンで音楽を作ること。</p>
+<p>EQという言葉自体が、もともと「均す（equalize）」から来ている。総説論文はその起源をこう説明する。</p>
+<blockquote>
+&quot;Since then, the term has been used for any procedure that involves altering or adjusting the magnitude frequency response.&quot;
+訳：それ以来、この用語は、周波数に対する大きさの応答（マグニチュード周波数応答）を変更・調整するあらゆる手続きを指すようになった。
+（ron_valimaki-reiss-eq_論文.txt 41行目付近）
+</blockquote>
+<p>つまりEQの正体は「周波数ごとの音量バランスを変えること」そのものだ。DTMで最もよく使うパラメトリックEQは、論文によれば最も柔軟なタイプで、操作は3つだけだ。</p>
+<blockquote>
+&quot;The parametric equalizer is the most powerful and flexible of the equalizer types. Midrange bands in a parametric equalizer have three adjustments: gain, center frequency, and quality factor Q (or bandwidth).&quot;
+訳：パラメトリック・イコライザーは、イコライザーの種類の中で最も強力で柔軟である。パラメトリック・イコライザーの中域バンドには、ゲイン、中心周波数、品質係数Q（または帯域幅）という3つの調整項目がある。
+（ron_valimaki-reiss-eq_論文.txt 138行目付近）
+</blockquote>
+<ul>
+<li><strong>中心周波数</strong>＝どの帯域を狙うか</li>
+<li><strong>ゲイン</strong>＝どれだけ上げる／下げるか（dB、デシベル）</li>
+<li><strong>Q</strong>＝狙う幅の鋭さ。メーカー公式はこう定義する。</li>
+<blockquote>
+&quot;The Q knob sets the bandwidth of the selected bands, widening or narrowing them.&quot;
+訳：Qノブは、選択したバンドの帯域幅を設定し、広げたり狭めたりする。
+（kou_fabfilter-bandcontrols_公式.txt 165行目付近）
+</blockquote>
+</ul>
+<p>フィルター（EQのカーブ）の形は主に4種ある。</p>
+<blockquote>
+&quot;Bell, the traditional parametric EQ shape and probably the most versatile of them all&quot;
+訳：Bell（ベル）：伝統的なパラメトリックEQの形状で、おそらくその中で最も汎用性が高い。
+（kou_fabfilter-bandcontrols_公式.txt 139行目付近）
+</blockquote>
+<blockquote>
+&quot;Low Cut, to cut all sound below the filter frequency&quot;
+訳：Low Cut（ローカット）：フィルター周波数より下の音をすべてカットする。
+（kou_fabfilter-bandcontrols_公式.txt 141行目付近）
+</blockquote>
+<blockquote>
+&quot;Notch, to cut a small section of the spectrum&quot;
+訳：Notch（ノッチ）：スペクトラムの小さな部分をカットする。
+（kou_fabfilter-bandcontrols_公式.txt 145行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="sans-serif">
+<rect width="920" height="430" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">フィルターの形：何をどう動かすか</text>
+<!-- Panel 1 Low Cut -->
+<g>
+<rect x="20" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="32" y="74" font-size="14" font-weight="bold">ローカット（ハイパス）</text>
+<line x1="36" y1="190" x2="209" y2="190" stroke="#999"/>
+<path d="M36,190 L110,190 Q150,190 165,120 L209,110" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="32" y="216" font-size="11" fill="#555">境界より下を切り落とす。傾き＝スロープ（dB/oct）</text>
+</g>
+<!-- Panel 2 Shelf -->
+<g>
+<rect x="245" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="257" y="74" font-size="14" font-weight="bold">シェルビング</text>
+<line x1="261" y1="150" x2="434" y2="150" stroke="#999"/>
+<path d="M261,185 L340,182 Q390,180 410,118 L434,115" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="257" y="216" font-size="11" fill="#555">ある周波数から先を段のように上げ／下げる</text>
+</g>
+<!-- Panel 3 Bell -->
+<g>
+<rect x="470" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="482" y="74" font-size="14" font-weight="bold">ベル（ピーキング）</text>
+<line x1="486" y1="170" x2="659" y2="170" stroke="#999"/>
+<path d="M486,170 Q545,170 560,105 Q572,60 585,105 Q600,170 659,170" fill="none" stroke="#2e6da4" stroke-width="3"/>
+<path d="M486,170 Q560,170 572,140 Q585,115 598,140 Q610,170 659,170" fill="none" stroke="#b03a1e" stroke-width="3" stroke-dasharray="5,3"/>
+<text x="482" y="216" font-size="11" fill="#555">中心周波数を頂点に山／谷。幅の鋭さ＝Q（青＝高Q・狭い／赤＝低Q・広い）</text>
+</g>
+<!-- Panel 4 Notch + High cut -->
+<g>
+<rect x="695" y="50" width="205" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="707" y="74" font-size="14" font-weight="bold">ノッチ／ハイカット</text>
+<line x1="711" y1="120" x2="884" y2="120" stroke="#999"/>
+<path d="M711,120 L790,120 L798,205 L806,120 L884,120" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="707" y="216" font-size="11" fill="#555">ノッチ＝ごく狭い範囲だけを深く切る（ハム除去等）</text>
+</g>
+<text x="20" y="275" font-size="14" fill="#1c1a17">読み方：横軸＝周波数（左が低い音、右が高い音）、縦軸＝音量（dB）。EQはこのカーブの形で「どの帯域をどれだけ上げる／下げるか」を決める装置。</text>
+<text x="20" y="305" font-size="13" fill="#1c1a17">Qの値が高いほどカーブは急峻になり、影響する範囲は小さくなる（Waves公式）。スロープは 0〜96 dB/oct まで設定できる製品がある（FabFilter公式）。</text>
+<rect x="20" y="330" width="880" height="80" fill="#f3efe7"/>
+<text x="34" y="360" font-size="12" fill="#6b655c">根拠：kou_fabfilter-bandcontrols_公式.txt（形状10種・スロープ・Qの定義）／kou_waves-boostorcut_公式.txt（Qの説明）</text>
+<text x="34" y="385" font-size="12" fill="#6b655c">※カーブは模式図。実際の形状は製品・設定で異なる。</text>
+</svg>
+<p class='figcap'>図解：フィルターの形（ローカット／シェルビング／ベルとQ／ノッチ）｜根拠：kou_fabfilter-bandcontrols_公式.txt／kou_waves-boostorcut_公式.txt</p></div>
+<p>では、なぜそんなに大事なのか。理由は耳の仕組みにある。大きな音の近くにある小さい音は、耳には聞こえなくなる。これを<strong>マスキング</strong>という。</p>
+<blockquote>
+&quot;Masking occurs when the presence of one sound (the masker) raises the threshold of audibility of another (the masked sound): a sound that would be heard perfectly well in silence stops being heard.&quot;
+訳：マスキングは、ある音（マスカー）の存在が別の音（マスクされる音）の可聴閾値を引き上げるときに生じる：静寂の中では完璧に聞こえたはずの音が、聞こえなくなるのである。
+（mat_catto-psychoacoustics_まとめ.txt 31行目付近）
+</blockquote>
+<p>楽器の音の帯域は重なり合っているので、何もしないと重なった部分で小さい音が消える。EQは、その重なりを整理する道具だ。</p>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="sans-serif">
+<rect width="920" height="470" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">周波数帯域マップ：どの楽器がどこにいるか（目安）</text>
+<!-- axis: x from 70 (20Hz) to 880 (20kHz), log scale approx positions -->
+<g font-size="11" fill="#555">
+<text x="70" y="66">20Hz</text><text x="180" y="66">50</text><text x="300" y="66">100</text><text x="430" y="66">250</text><text x="540" y="66">500</text><text x="650" y="66">1k</text><text x="740" y="66">2.5k</text><text x="810" y="66">5k</text><text x="855" y="66">10k〜20k</text>
+</g>
+<!-- region bands -->
+<g>
+<rect x="70" y="76" width="230" height="26" fill="#dbe7f3"/><text x="78" y="94" font-size="12">低域 〜160Hz：キック／ベースのエネルギーの中心</text>
+<rect x="300" y="76" width="240" height="26" fill="#f3e2c7"/><text x="308" y="94" font-size="12">低中域 200〜500Hz：濁り（mud）が出やすい</text>
+<rect x="540" y="76" width="200" height="26" fill="#e5f0d8"/><text x="548" y="94" font-size="12">中域：音の本体・言葉の聞き取り</text>
+<rect x="740" y="76" width="140" height="26" fill="#f6d8d8"/><text x="748" y="94" font-size="12">高域：キツさ／空気感</text>
+</g>
+<!-- instrument rows -->
+<g font-size="13">
+<text x="20" y="140">キック</text>
+<rect x="80" y="124" width="180" height="20" fill="#2e6da4" opacity="0.75"/>
+<text x="270" y="140" font-size="11" fill="#555">基音は低域。ベースと最もぶつかる相手</text>
+<text x="20" y="176">ベース</text>
+<rect x="80" y="160" width="210" height="20" fill="#b03a1e" opacity="0.75"/>
+<text x="300" y="176" font-size="11" fill="#555">20〜160Hzに最もエネルギー。200〜400Hzのカットで濁りを取る例（iZotope公式）</text>
+<text x="20" y="212">声</text>
+<rect x="150" y="196" width="480" height="20" fill="#2e7d32" opacity="0.7"/>
+<text x="640" y="212" font-size="11" fill="#555">声は80〜100Hzより下にほとんど伸びない→そこから下はハイパスで切るのが定番（Waves公式）</text>
+<text x="20" y="248">ギター</text>
+<rect x="180" y="232" width="420" height="20" fill="#7a5aa0" opacity="0.7"/>
+<text x="610" y="248" font-size="11" fill="#555">声と中域で重なりやすい</text>
+<text x="20" y="284">シンバル</text>
+<rect x="620" y="268" width="240" height="20" fill="#c9a227" opacity="0.8"/>
+<text x="640" y="284" font-size="11" fill="#555"></text>
+</g>
+<text x="20" y="330" font-size="13" fill="#1c1a17">ポイント：楽器の帯域はきれいに分かれておらず、重なり合っている。その重なりがマスキング（聞こえなくなる現象）の原因になる。</text>
+<text x="20" y="356" font-size="13" fill="#1c1a17">EQは、この重なりを「片方を少し引く」ことで整理する道具でもある。</text>
+<rect x="20" y="378" width="880" height="72" fill="#f3efe7"/>
+<text x="34" y="404" font-size="12" fill="#6b655c">根拠：kou_izotope-eqbass_公式.txt（20〜160Hz／200〜400Hz）／kou_waves-vocalsteps_公式.txt（声と80〜100Hz）／ken_sos-usingeq_観察.txt（基音の範囲）</text>
+<text x="34" y="428" font-size="12" fill="#6b655c">※帯域は代表的な目安の模式図。実際の音源ごとに異なる。</text>
+</svg>
+<p class='figcap'>図解：周波数帯域マップ（楽器の帯域の目安と重なり）｜根拠：kou_izotope-eqbass_公式.txt／kou_waves-vocalsteps_公式.txt／ken_sos-usingeq_観察.txt</p></div>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" font-family="sans-serif">
+<rect width="920" height="440" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">マスキング：重なると、大きい音しか聞こえなくなる</text>
+<!-- Before -->
+<g>
+<rect x="20" y="50" width="430" height="250" fill="#faf7f1" stroke="#b03a1e" stroke-width="2"/>
+<text x="36" y="76" font-size="15" font-weight="bold" fill="#b03a1e">Before：キックとベースが同じ帯域で重なる</text>
+<line x1="40" y1="260" x2="430" y2="260" stroke="#999"/>
+<path d="M50,260 Q110,120 180,150 Q240,175 300,260" fill="rgba(46,109,164,0.35)" stroke="#2e6da4" stroke-width="2"/>
+<path d="M90,260 Q160,100 230,140 Q300,180 360,260" fill="rgba(176,58,30,0.30)" stroke="#b03a1e" stroke-width="2"/>
+<text x="60" y="290" font-size="12">青＝キック　赤＝ベース　重なった部分で競合</text>
+<text x="36" y="200" font-size="12" fill="#b03a1e">→ 耳は別々の音として知覚できず、大きい方だけが聞こえる</text>
+</g>
+<!-- After -->
+<g>
+<rect x="470" y="50" width="430" height="250" fill="#faf7f1" stroke="#2e7d32" stroke-width="2"/>
+<text x="486" y="76" font-size="15" font-weight="bold" fill="#2e7d32">After：片方の重なる部分をカットして空ける</text>
+<line x1="490" y1="260" x2="880" y2="260" stroke="#999"/>
+<path d="M500,260 Q560,120 630,150 Q690,175 750,260" fill="rgba(46,109,164,0.35)" stroke="#2e6da4" stroke-width="2"/>
+<path d="M540,260 Q590,235 640,238 Q720,180 810,260" fill="rgba(176,58,30,0.30)" stroke="#b03a1e" stroke-width="2"/>
+<text x="510" y="290" font-size="12">ベースの競合帯域を下げ、キックの居場所を作る</text>
+<text x="486" y="200" font-size="12" fill="#2e7d32">→ 両方が別々に聞こえる（棲み分け）</text>
+</g>
+<text x="20" y="335" font-size="13" fill="#1c1a17">仕組み：マスキングは「主に重なり合う周波数を持つ信号が2つ以上あるとき」に起こり、耳はそれらを別々の音として知覚できない（Waves公式）。</text>
+<text x="20" y="360" font-size="13" fill="#1c1a17">だからEQの仕事の中心は、音を大きくすることではなく「重なっている部分を片方から取り除く」ことになる場面が多い。</text>
+<rect x="20" y="378" width="880" height="48" fill="#f3efe7"/>
+<text x="34" y="406" font-size="12" fill="#6b655c">根拠：kou_waves-eqmistakes_公式.txt（マスキングの定義）／kou_izotope-unmask_公式.txt（競合検出と動的減衰）／kou_izotope-eqbass_公式.txt（キックとベース）※カーブは模式図</text>
+</svg>
+<p class='figcap'>図解：マスキングと棲み分け（重なる帯域を片方からカットして空ける）｜根拠：kou_waves-eqmistakes_公式.txt／kou_izotope-unmask_公式.txt／kou_izotope-eqbass_公式.txt</p></div>
+<p>もう1つ、耳は周波数によって感度が違う。同じ音量でも、低音と高音は小さく聞こえ、中音域は大きく聞こえる。その「同じ大きさに聞こえる点」を結んだのが等ラウドネス曲線だ。</p>
+<blockquote>
+&quot;the sound pressure levels that are heard as equally loud, plotted as a function of frequency, are called equal-loudness-level contours (ELLCs).&quot;
+訳：同じ大きさに聞こえる音圧レベルを周波数の関数として描いたものが、等ラウドネスレベル曲線（ELLC）と呼ばれる。
+（ron_suzuki-iso226_論文.txt 49行目付近）
+</blockquote>
+<p>だから「数値上フラット（平ら）」と「耳にフラットに聞こえる」は別物で、EQは耳側の特性に合わせて音量バランスを取り直す作業でもある。</p>
+<hr>
+<h3>Lv2 — 近い分野を知る人向け：位相・手順・原則まで</h3>
+<h4>ミックス側の理由：EQの2つの機能</h4>
+<p>Sound On Sound の解説は、ミックスにおけるEQの機能を2つに整理している。1つ目は音色を好みに調整すること、2つ目は「聞こえるべきものを聞こえるようにする」ことだ。</p>
+<blockquote>
+&quot;The second function of EQ in the mix is to make sure that everything that needs to be heard can be heard. Much of this type of EQ is concerned with cutting away unimportant areas of the frequency spectrum from individual recorded parts, so that important frequencies in other parts can be heard.&quot;
+訳：ミックスにおけるEQの2つ目の機能は、聞こえるべきものがすべて聞こえるようにすることだ。この種のEQの多くは、個々の録音パートから重要でない周波数スペクトラムの領域を切り取ることで、他のパートの重要な周波数が聞こえるようにすることに関わる。
+（ken_sos-usingeq_観察.txt 54行目付近）
+</blockquote>
+<p>具体例がハイパス（ローカット）だ。使っていない低域にはノイズや他のパートを覆う成分が溜まる。</p>
+<blockquote>
+&quot;there is a lot to be said for using a high-pass filter to cut any unused low-frequency range, in order to prevent unwanted noise from obscuring other recorded parts in your mix.&quot;
+訳：使われていない低周波数帯域を切るためにハイパスフィルターを使うことには大いに意味がある。不要なノイズがミックス内の他の録音パートを覆い隠すのを防げるからだ。
+（ken_sos-usingeq_観察.txt 31行目付近）
+</blockquote>
+<p>キックとベースは最もぶつかる組み合わせとして、公式ガイドでも定番の題材になっている。</p>
+<blockquote>
+&quot;A kick and a bass often occupy a similar space, and you have to make choices to accommodate both of them.&quot;
+訳：キックとベースはしばしば似たスペースを占めるので、両方を収めるための選択をしなければならない。
+（kou_izotope-eqbass_公式.txt 1605行目付近）
+</blockquote>
+<blockquote>
+&quot;EQing bass helps define its role in the mix, reduces muddiness, enhances punch, and prevents frequency clashes with other instruments like kick drums.&quot;
+訳：ベースにEQをかけることは、ミックスにおけるその役割を明確にし、濁り（muddiness）を減らし、パンチを強め、キックドラムのような他の楽器との周波数の衝突を防ぐ助けになる。
+（kou_izotope-eqbass_公式.txt 1578行目付近）
+</blockquote>
+<h4>手順と原則：カット中心、ただし絶対ではない</h4>
+<p>実務の原則として最もよく言語化されているのが「カットは狭く、ブーストは広く」と「引き算優先」だ。</p>
+<blockquote>
+&quot;Remember one of the golden rules of EQ: cut narrow, boost wide. That means it’s usually best to use a higher Q value when using subtractive EQ, and a lower Q value when using additive EQ.&quot;
+訳：EQの黄金律の1つを覚えておこう：カットは狭く、ブーストは広く。つまり、引き算のEQ（subtractive EQ）では高いQ値を、足し算のEQ（additive EQ）では低いQ値を使うのが通常は最良だということだ。
+（kou_waves-vocalsteps_公式.txt 37行目付近）
+</blockquote>
+<blockquote>
+&quot;A second general rule is that it&#x27;s usually better to apply EQ cut than EQ boost if you want to avoid the processing being too obtrusive.&quot;
+訳：2つ目の一般原則は、処理が目立ちすぎるのを避けたいなら、EQのブーストよりEQのカットを適用する方が通常は良い、ということだ。
+（ken_sos-usingeq_観察.txt 41行目付近）
+</blockquote>
+<p>処理の順序の実例として、Waves公式のボーカル手順では、編集（Step 1）→チューニング（Step 2）→ゲイン調整（Step 3）の後に、Step 4として引き算のEQが来る。その最初の手がローカットだ。</p>
+<blockquote>
+&quot;The human voice doesn’t extend much below 80-100 Hz, so it’s common to use a high-pass filter to roll off frequencies below that range.&quot;
+訳：人間の声は80〜100 Hzより下にはほとんど伸びないので、その帯域より下の周波数をロールオフするためにハイパスフィルターを使うのが一般的だ。
+（kou_waves-vocalsteps_公式.txt 29行目付近）
+</blockquote>
+<p>問題の周波数を探す手順（スウィープ）も公式に言語化されている。</p>
+<blockquote>
+&quot;Turn the Q up on one of the EQ bands so it’s quite narrow.&quot;
+訳：EQバンドの1つのQを上げて、かなり狭くする（スウィープで問題の周波数を探す手順の一部）。
+（kou_waves-vocalsteps_公式.txt 31行目付近）
+</blockquote>
+<h4>位相：最小位相とリニアフェイズ</h4>
+<p>通常のEQ（最小位相）は、大きさを変えると位相も一緒に変わる。</p>
+<blockquote>
+&quot;When filtering audio, traditional analog and digital filters not only change the magnitude, but introduce phase changes as well.&quot;
+訳：オーディオをフィルタリングすると、伝統的なアナログおよびデジタルのフィルターは、大きさ（マグニチュード）を変えるだけでなく、位相の変化ももたらす。
+（kou_fabfilter-processingmode_公式.txt 157行目付近）
+</blockquote>
+<p>リニアフェイズは位相を変えない代わりに、遅延とプリリング（音の立ち上がりの前に出るにじみ）を引き受ける。</p>
+<blockquote>
+&quot;Linear-phase filters only change the magnitude of the audio, while leaving the phase untouched. However, linear-phase filters also have some disadvantages. First of all they introduce latency: the entire signal is delayed when passing through the plug-in.&quot;
+訳：リニアフェイズ（線形位相）フィルターは、オーディオの大きさだけを変え、位相には触れない。しかしリニアフェイズ・フィルターには欠点もある。まず、レイテンシ（遅延）が生じる：信号全体が、プラグインを通過する際に遅れるのである。
+（kou_fabfilter-processingmode_公式.txt 171行目付近）
+</blockquote>
+<blockquote>
+&quot;Higher processing resolution (for better response in the low frequencies), results in longer latency, but unfortunately this can also introduce &#x27;pre-ring&#x27; that can make transients (e.g. a kick drum) lose their edge.&quot;
+訳：処理解像度を上げる（低域の応答を良くするため）と、レイテンシは長くなるが、残念ながらこれは『プリリング』ももたらし得て、トランジェント（例えばキックドラム）のエッジを失わせることがある。
+（kou_fabfilter-processingmode_公式.txt 174行目付近）
+</blockquote>
+<p>最小位相側の利点は論文側からも裏付けられる。</p>
+<blockquote>
+&quot;Minimum-phase EQs have by definition the smallest possible latency making them highly suitable for, e.g., live music applications. In addition, they do not produce pre-ringing artifacts, since the impulse response of the EQ is zero before the main spike.&quot;
+訳：最小位相EQは定義上、可能な限り小さいレイテンシを持ち、例えばライブ音楽用途に非常に適している。加えて、EQのインパルス応答がメインのスパイクより前ではゼロであるため、プリリンギングのアーティファクトを生じない。
+（ron_bruschi-linearphase_論文.txt 62行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="sans-serif">
+<rect width="920" height="420" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">位相の2方式：最小位相とリニアフェイズ</text>
+<g>
+<rect x="20" y="50" width="430" height="240" fill="#faf7f1" stroke="#2e6da4" stroke-width="2"/>
+<text x="36" y="78" font-size="15" font-weight="bold" fill="#2e6da4">最小位相（通常のEQ）</text>
+<text x="36" y="108" font-size="13">・大きさと一緒に位相も少し変わる</text>
+<text x="36" y="136" font-size="13">・レイテンシ（遅延）は最小 → ライブ向き</text>
+<text x="36" y="164" font-size="13">・プリリンギング（音の前に出るにじみ）なし</text>
+<text x="36" y="192" font-size="13">・アナログEQもこの性質</text>
+<text x="36" y="230" font-size="12" fill="#555">根拠：ron_bruschi-linearphase_論文.txt／kou_fabfilter-processingmode_公式.txt</text>
+</g>
+<g>
+<rect x="470" y="50" width="430" height="240" fill="#faf7f1" stroke="#b03a1e" stroke-width="2"/>
+<text x="486" y="78" font-size="15" font-weight="bold" fill="#b03a1e">リニアフェイズ（線形位相）</text>
+<text x="486" y="108" font-size="13">・位相を変えず、大きさだけを変える</text>
+<text x="486" y="136" font-size="13">・代償：信号全体が遅れる（レイテンシ）</text>
+<text x="486" y="164" font-size="13">・代償：プリリングでキック等のエッジが鈍ることがある</text>
+<text x="486" y="192" font-size="13">・使いどころ：位相の打ち消しが問題になる場面の解決用</text>
+<text x="486" y="230" font-size="12" fill="#555">根拠：kou_fabfilter-processingmode_公式.txt</text>
+</g>
+<text x="20" y="322" font-size="13" fill="#1c1a17">大事な点：リニアフェイズは「上位互換」ではない。FabFilter公式も「より優れているわけでも、より透明なわけでもなく、異なるもの」と明記している。</text>
+<text x="20" y="348" font-size="13" fill="#1c1a17">通常のミックス／マスタリングでは、遅延ゼロ側のモードが最良の選択になる場面がほとんどだというのが公式の案内。</text>
+<rect x="20" y="366" width="880" height="40" fill="#f3efe7"/>
+<text x="34" y="391" font-size="12" fill="#6b655c">根拠：kou_fabfilter-processingmode_公式.txt（使い分けの公式記述）／ron_bruschi-linearphase_論文.txt（最小位相の定義とレイテンシ）</text>
+</svg>
+<p class='figcap'>図解：最小位相とリニアフェイズの違いと使い分け｜根拠：kou_fabfilter-processingmode_公式.txt／ron_bruschi-linearphase_論文.txt</p></div>
+<h4>発展形：ダイナミックEQ</h4>
+<p>静的なEQは「ずっと同じだけ切る／上げる」だが、ダイナミックEQは音の大きさに応じて効き方が変わる。</p>
+<blockquote>
+&quot;Simply put, dynamic EQ changes the gain of an EQ band dynamically, depending on the level of the input signal.&quot;
+訳：簡単に言えば、ダイナミックEQは、入力信号のレベルに応じてEQバンドのゲインを動的に変化させるものだ。
+（kou_fabfilter-dynamic_公式.txt 130行目付近）
+</blockquote>
+<p>マスキング対策への自動化として、iZotope の Unmask は競合が起きた瞬間だけ下げる。</p>
+<blockquote>
+&quot;When a conflict is detected, Unmask applies dynamic spectral attenuation to the input signal to reduce the amount of psychoacoustic masking that the input signal imparts in the sidechain signal.&quot;
+訳：競合が検出されると、Unmaskは入力信号に動的なスペクトル減衰を適用し、入力信号がサイドチェイン信号に与える心理音響的マスキングの量を減らす。
+（kou_izotope-unmask_公式.txt 327行目付近）
+</blockquote>
+<hr>
+<h3>Lv3 — 専門家向け：通説の修正と未決着点</h3>
+<h4>修正1：「カット中心が常に正しい」は公式資料の中でも割れている</h4>
+<p>Waves の公式ブログ同士でも見解が一致していない。一方の記事は「less is more」の原則でカット優位を説く。</p>
+<blockquote>
+&quot;Operating under the general principle of ‘less is more,’ using EQ to cut will almost always yield better results than using it to boost.&quot;
+訳：『少ない方が良い（less is more）』という一般原則のもとでは、EQでカットすることは、ブーストすることよりもほぼ常により良い結果をもたらす。
+（kou_waves-eqmistakes_公式.txt 40行目付近）
+</blockquote>
+<p>ところが別の公式記事は、相対バランスの問題として見れば両者に本質的な差はないと言い切る。</p>
+<blockquote>
+&quot;Ultimately, however, there’s no difference between favoring additive or subtractive EQ.&quot;
+訳：しかし最終的には、足し算のEQを好むことと引き算のEQを好むことの間に違いはない。
+（kou_waves-boostorcut_公式.txt 38行目付近）
+</blockquote>
+<p>判断基準として同記事が残すのは「多すぎるのか、少なすぎるのか」という問いだけだ。</p>
+<blockquote>
+&quot;In most cases, the decision to use subtractive vs. additive EQ comes down to one thing: is there too much, or too little of the frequency?&quot;
+訳：ほとんどの場合、引き算のEQと足し算のEQのどちらを使うかの判断は1つのことに帰着する：その周波数が多すぎるのか、少なすぎるのか、だ。
+（kou_waves-boostorcut_公式.txt 41行目付近）
+</blockquote>
+<p>つまり「引き算が正義」は、自然に聞こえやすい・ヘッドルームを保ちやすい等の実務上の理由付けはあるものの、音響的な絶対原則としては原文の裏付けが取れない。通説として分けて扱うべきだ。</p>
+<h4>修正2：リニアフェイズは「高音質」ではない</h4>
+<blockquote>
+&quot;It is important to understand that linear-phase processing is not better or more transparent than normal processing, it is different! Linear-phase EQing is a problem-solving tool, in general only used to avoid phase cancellation problems.&quot;
+訳：理解しておくべき重要なことは、リニアフェイズ処理は通常の処理より優れているわけでも、より透明なわけでもなく、異なるものだということだ！リニアフェイズEQは問題解決のための道具であり、一般的には位相のキャンセレーション（打ち消し）問題を避けるためにのみ使われる。
+（kou_fabfilter-processingmode_公式.txt 203行目付近）
+</blockquote>
+<p>位相が問題になる具体的な場面は、位相の変わった信号と変わっていない信号を混ぜるときだ。</p>
+<blockquote>
+&quot;Moreover, problems arise when you mix a filtered and phase-altered signal with another similar signal that has not been filtered, or that has been filtered in a different way.&quot;
+訳：さらに、フィルターで位相が変わった信号と、フィルターされていない、あるいは異なる方法でフィルターされた別の似た信号とをミックスすると、問題が生じる。
+（kou_fabfilter-processingmode_公式.txt 165行目付近）
+</blockquote>
+<h4>修正3：「全トラックにローカット」は公式に否定されている</h4>
+<blockquote>
+&quot;You may think it’s a good idea to filter all the low-end out of every track besides kick and bass, but it’s not, because doing so can cause your mix to sound thin and brittle.&quot;
+訳：キックとベース以外のすべてのトラックから低域をすべて取り除くのが良い考えだと思うかもしれないが、そうではない。そうするとミックスが薄く、もろい音になってしまうからだ。
+（kou_waves-eqmistakes_公式.txt 34行目付近）
+</blockquote>
+<blockquote>
+&quot;avoid filtering multiple tracks at the same frequency—a practice which can cause phasing issues and an unnatural sound.&quot;
+訳：複数のトラックを同じ周波数でフィルターすることは避けること——そのようなやり方は位相の問題と不自然な音を引き起こし得る。
+（kou_waves-eqmistakes_公式.txt 34行目付近）
+</blockquote>
+<p>やりすぎ一般の弊害として、同じ周波数の繰り返しブーストは強調の偏りと聴き疲れを招く、と公式は警告する。</p>
+<blockquote>
+&quot;when the same frequencies are repeatedly boosted, the end result will be a mix with an obvious over-emphasis at those tonal centers.&quot;
+訳：同じ周波数が繰り返しブーストされると、最終的な結果は、その音の中心（トーナルセンター）が明らかに過剰に強調されたミックスになる。
+（kou_waves-eqmistakes_公式.txt 37行目付近）
+</blockquote>
+<p>なお「カットはヘッドルームに影響しない」という思い込みも、SOS の原文では否定されている。</p>
+<blockquote>
+&quot;EQ cut has just as much impact on the internal headroom of your equaliser circuitry (or algorithm) as EQ boost&quot;
+訳：EQのカットは、イコライザーの回路（またはアルゴリズム）の内部ヘッドルームに対して、EQのブーストとまったく同じだけの影響を持つ。
+（ken_sos-usingeq_観察.txt 42行目付近）
+</blockquote>
+<h4>EQの限界：存在しない成分は作れない</h4>
+<p>EQは既にある周波数成分の音量を変えるだけなので、そもそも録音に含まれていない成分は足せない。SOS は、高域の倍音を新たに作るエンハンサーの方が適する場面を引いて、その限界を示している。</p>
+<blockquote>
+&quot;they can often rescue sounds that EQ cannot deal with.&quot;
+訳：（心理音響エンハンサーは）EQでは対処できない音を救えることが多い。
+（ken_sos-usingeq_観察.txt 47行目付近）
+</blockquote>
+<p>同様に、音量そのものの問題（ダイナミクス）、時間の問題（タイミング、残響）、歪みの問題は、周波数応答を変えるだけのEQでは原理的に直らない——これは本調査の原文集合が直接言語化している範囲を超えるため、「原文で裏が取れた限界」としては倍音生成の件と位相・ヘッドルームの件に留め、それ以外は未確認として分ける。</p>
+<h4>聴覚側の土台：臨界帯域と等ラウドネス</h4>
+<p>マスキングが「近くの周波数」で起きる幅は、耳が周波数をまとめて処理する臨界帯域で決まる。</p>
+<blockquote>
+&quot;The membrane behaves like a bank of overlapping bandpass filters, and everything that falls within the width of one of them is processed together. That width is called a critical band.&quot;
+訳：（基底）膜は、重なり合うバンドパスフィルターの集まりのように振る舞い、そのうち1つの幅の中に入るものはすべて一緒に処理される。その幅が臨界帯域と呼ばれる。
+（mat_catto-psychoacoustics_まとめ.txt 11行目付近）
+</blockquote>
+<p>マスキングの広がりは上下対称ではない。低音側からの覆いは高音側へ緩やかに広がる（上方拡散）。</p>
+<blockquote>
+&quot;That is why a loud low-pitched sound covers the highs but a high-pitched sound hardly covers the lows.&quot;
+訳：だからこそ、大きな低音は高音を覆い隠すが、大きな高音は低音をほとんど覆わないのである。
+（mat_catto-psychoacoustics_まとめ.txt 33行目付近）
+</blockquote>
+<p>等ラウドネス曲線の現行規格（ISO 226:2023）の根拠論文は、定義と歴史をこう押さえている。</p>
+<blockquote>
+&quot;The loudness level of a sound is defined as the sound pressure level of a 1-kHz pure tone that sounds equally loud.&quot;
+訳：音のラウドネスレベルは、同じ大きさに聞こえる1 kHz純音の音圧レベルとして定義される（単位はphon）。
+（ron_suzuki-iso226_論文.txt 53行目付近）
+</blockquote>
+<blockquote>
+&quot;early efforts to measure ELLCs for pure tones with various phon values presented in a free sound field were carried out in the 1930s, by Fletcher and Munson at AT&amp;T Bell Laboratories.&quot;
+訳：自由音場で提示した様々なphon値の純音についてELLCを測定する初期の試みは、1930年代にAT&amp;Tベル研究所のFletcherとMunsonによって行われた。
+（ron_suzuki-iso226_論文.txt 65行目付近）
+</blockquote>
+<h4>未決着・本調査の限界（未到達の一次資料）</h4>
+<ul>
+<li>「EQはコンプレッサーの前か後か」という処理順序の一般原則は、本調査の原文集合では直接の言語化が取れなかった（ボーカル手順の実例としての引き算EQの位置は確認できたが、前後関係の原則論は未確認）</li>
+<li>エンジニア本人の肉声（SOS Secrets Of The Mix Engineers／Inside Track 等）は購読制限の可能性により未取得。本調査の「実務の原則」はメーカー公式ガイドと専門媒体の解説に基づく</li>
+<li>臨界帯域の原典 Zwicker（1961）と ERB の原典 Glasberg &amp; Moore（1990）は、無料全文のURLが特定できず未到達。ERBの式自体は Auditory Modeling Toolbox の公式文書で確認した範囲に留まる</li>
+<li>ISO 226:2023 の規格本文は有料（CHF 135）のため未取得。数値の裏付けは根拠論文（Suzuki et al. 2023）経由</li>
+<li>位相変化の知覚的有意性を直接測った AES 論文（2023）はペイウォールで要旨のみ。「位相の違いがどれだけ聞こえるか」は本調査では未決着</li>
+<li>Universal Audio の Pultec 公式マニュアルは 403 で取得できず、アナログ・パッシブEQ側の公式言語化は今回の原文集合に含まれない</li>
+</ul></details>
+<details class='card'><summary>原文一覧（19件）</summary><ul>
+<li><span class='tag'>観察</span>ken_sos-usingeq_観察.txt</li>
+<li><span class='tag'>公式</span>kou_amt-f2erb_公式.txt</li>
+<li><span class='tag'>公式</span>kou_fabfilter-bandcontrols_公式.txt</li>
+<li><span class='tag'>公式</span>kou_fabfilter-dynamic_公式.txt</li>
+<li><span class='tag'>公式</span>kou_fabfilter-processingmode_公式.txt</li>
+<li><span class='tag'>公式</span>kou_izotope-eqbass_公式.txt</li>
+<li><span class='tag'>公式</span>kou_izotope-eqcheatsheet_公式.txt</li>
+<li><span class='tag'>公式</span>kou_izotope-unmask_公式.txt</li>
+<li><span class='tag'>公式</span>kou_w3c-eqcookbook_公式.txt</li>
+<li><span class='tag'>公式</span>kou_waves-boostorcut_公式.txt</li>
+<li><span class='tag'>公式</span>kou_waves-eqmistakes_公式.txt</li>
+<li><span class='tag'>公式</span>kou_waves-vocalsteps_公式.txt</li>
+<li><span class='tag'>まとめ</span>mat_catto-equalization_まとめ.txt</li>
+<li><span class='tag'>まとめ</span>mat_catto-psychoacoustics_まとめ.txt</li>
+<li><span class='tag'>まとめ</span>mat_wikipedia-masking_まとめ.txt</li>
+<li><span class='tag'>論文</span>ron_bruschi-linearphase_論文.txt</li>
+<li><span class='tag'>論文</span>ron_fletcher-munson_論文.txt</li>
+<li><span class='tag'>論文</span>ron_suzuki-iso226_論文.txt</li>
+<li><span class='tag'>論文</span>ron_valimaki-reiss-eq_論文.txt</li>
+</ul></details></section>
+<section class='panel' data-slug='hiphop-drum-patterns' style='display:none'>
 <h2 style='margin:.2rem 0'>hiphopにおける、ドラムパターンと考え方 — 調査地図</h2>
-<div class='stats'><div class='stat'><b>4</b>トピック</div><div class='stat'><b>21</b>原文ファイル</div><div class='stat'><b>39</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>6</b>周回</div></div>
+<div class='stats'><div class='stat'><b>5</b>トピック</div><div class='stat'><b>21</b>原文ファイル</div><div class='stat'><b>39</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>6</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き39件、全件照合OK）。G-funk固有の本人証言は薄く、Kajikawa書評＋Danielsen論文の東西海岸言及で補った範囲が限界 — digest の Lv3 に未決着として明記する。 新規検索（第2周のG-funk／Kajikawa検索）でも既出媒体への再着地が大半で、飽和にも近い。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>本人 27</span> <span class='tag'>観察 2</span> <span class='tag'>公式 19</span> <span class='tag'>まとめ 2</span> <span class='tag'>論文 23</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 30</span> <span class='tag'>まとめ 5</span> <span class='tag'>論文 27</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
 <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
@@ -921,9 +1616,9 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 </ul></details></section>
 <section class='panel' data-slug='hiphop-production-mix' style='display:none'>
 <h2 style='margin:.2rem 0'>hiphopにおける作成工程の主流と良いmixについて — 調査地図</h2>
-<div class='stats'><div class='stat'><b>4</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
+<div class='stats'><div class='stat'><b>5</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き45件、全件照合OK）。地図づくりの2系統が同じ媒体・人物へ高率で再着地しており、新規検索でも既出への再着地が大半と見込まれるため飽和にも近い。 論点6（学術）は AES 本文と学術書が届かず、公式・専門資料＋本人証言の範囲が限界 — digest の Lv3 に未決着として明記した。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>本人 27</span> <span class='tag'>観察 2</span> <span class='tag'>公式 19</span> <span class='tag'>まとめ 2</span> <span class='tag'>論文 23</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 30</span> <span class='tag'>まとめ 5</span> <span class='tag'>論文 27</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
 <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
@@ -1708,8 +2403,8 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='kokeshi-shiroishi' style='display:none'>
 <h2 style='margin:.2rem 0'>調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）</h2>
-<div class='stats'><div class='stat'><b>4</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>30</b>抜き書き（照合済み）</div><div class='stat'><b>30</b>論点</div><div class='stat'><b>0</b>周回</div></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>本人 27</span> <span class='tag'>観察 2</span> <span class='tag'>公式 19</span> <span class='tag'>まとめ 2</span> <span class='tag'>論文 23</span> <span class='tag'>原文 12</span></p></div>
+<div class='stats'><div class='stat'><b>5</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>30</b>抜き書き（照合済み）</div><div class='stat'><b>30</b>論点</div><div class='stat'><b>0</b>周回</div></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 30</span> <span class='tag'>まとめ 5</span> <span class='tag'>論文 27</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="sans-serif">
   <rect width="880" height="520" fill="#faf7f0"/>
@@ -1935,9 +2630,9 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='prompt-language-ja-en' style='display:none'>
 <h2 style='margin:.2rem 0'>日本語と英語のプロンプトでの精度について — 調査地図</h2>
-<div class='stats'><div class='stat'><b>4</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>40</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
+<div class='stats'><div class='stat'><b>5</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>40</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き40件、全件照合OK）。論点2・3・4・5は公式＋論文の複数原文で裏付けあり 論点1・6のうち「動画の日英差」「保持条件の言語別測定」は、2系統の検索と芋づる補完の両方で一次資料が見つからず、「見つからなかった」こと自体を結論として記録して停止する（一般論で埋めない） 新規検索でも既出の媒体・論文への再着地が大半で、飽和にも近い</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>本人 27</span> <span class='tag'>観察 2</span> <span class='tag'>公式 19</span> <span class='tag'>まとめ 2</span> <span class='tag'>論文 23</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 30</span> <span class='tag'>まとめ 5</span> <span class='tag'>論文 27</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" font-family="sans-serif">
 <rect width="920" height="600" fill="#faf7f1"/>
