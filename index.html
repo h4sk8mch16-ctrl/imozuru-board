@@ -4,7 +4,16 @@
 .layout{display:flex;min-height:100vh}
 aside{width:260px;flex:0 0 260px;background:#1c1a17;color:#f3efe7;padding:1.2rem 1rem;position:sticky;top:0;height:100vh;overflow:auto}
 aside h1{font-size:1.05rem;margin:.2rem 0 1rem;color:#e8c96a;letter-spacing:.08em}
-aside input{width:100%;padding:.55rem .7rem;border-radius:8px;border:1px solid #444;background:#2a2723;color:#fff;margin-bottom:1rem}
+.sb-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem}
+.sb-head button{background:#2a2723;color:#f3efe7;border:1px solid #444;border-radius:8px;padding:.35rem .6rem;cursor:pointer;font-size:.8rem;white-space:nowrap}
+.sb-head button:hover{border-color:#e8c96a;color:#e8c96a}
+.layout.sb-hidden aside{display:none}
+#sb-open{display:none;position:fixed;top:.8rem;left:.8rem;z-index:50;background:#1c1a17;color:#f3efe7;border:1px solid #444;border-radius:10px;padding:.55rem .8rem;cursor:pointer;font-size:.85rem;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+#sb-open:hover{border-color:#e8c96a;color:#e8c96a}
+.searchwrap{position:relative;margin-bottom:1rem}
+.searchwrap input{width:100%;padding:.55rem 2rem .55rem .7rem;border-radius:8px;border:1px solid #444;background:#2a2723;color:#fff;margin-bottom:0}
+#q-clear{display:none;position:absolute;right:.35rem;top:50%;transform:translateY(-50%);background:transparent;border:none;color:#a89f91;font-size:1rem;cursor:pointer;padding:.2rem .4rem;line-height:1}
+#q-clear:hover{color:#fff}
 .topic{display:block;width:100%;text-align:left;background:transparent;border:1px solid #3a362f;color:#f3efe7;border-radius:10px;padding:.7rem .8rem;margin-bottom:.5rem;cursor:pointer}
 .topic.active{background:#b03a1e;border-color:#b03a1e}
 .topic small{display:block;opacity:.75;margin-top:.25rem}
@@ -33,14 +42,14 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 <meta name="apple-mobile-web-app-title" content="芋づるボード">
 <script src="./pwa.js" defer></script>
 </head><body><div class='layout'>
-<aside><h1>IMOZURU BOARD</h1><input placeholder='トピック・論点を検索' oninput='filt(this.value)'>
+<aside><div class='sb-head'><h1>IMOZURU BOARD</h1><button onclick='toggleSidebar(true)' aria-label='一覧を閉じる'>◀ 閉じる</button></div><div class='searchwrap'><input id='q' placeholder='トピック・論点を検索' oninput='filt(this.value)'><button id='q-clear' onclick='clearSearch()' aria-label='検索をクリア'>✕</button></div>
 <button class='topic' data-slug='dtm-eq' onclick="show('dtm-eq')">DTMにおけるEQの重要性と仕組みについて — 調査地図<small>原文 19件 / 抜き書き 45件 / 5周</small></button>
 <button class='topic' data-slug='hiphop-drum-patterns' onclick="show('hiphop-drum-patterns')">hiphopにおける、ドラムパターンと考え方 — 調査地図<small>原文 21件 / 抜き書き 39件 / 6周</small></button>
 <button class='topic' data-slug='hiphop-production-mix' onclick="show('hiphop-production-mix')">hiphopにおける作成工程の主流と良いmixについて — 調査地図<small>原文 26件 / 抜き書き 45件 / 5周</small></button>
 <button class='topic' data-slug='kokeshi-shiroishi' onclick="show('kokeshi-shiroishi')">調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）<small>原文 12件 / 抜き書き 30件 / 0周</small></button>
 <button class='topic' data-slug='prompt-language-ja-en' onclick="show('prompt-language-ja-en')">日本語と英語のプロンプトでの精度について — 調査地図<small>原文 26件 / 抜き書き 40件 / 4周</small></button>
 <button class='topic' data-slug='prompt-length-accuracy' onclick="show('prompt-length-accuracy')">動画や画像生成の際のプロンプト文字数と生成精度の関係性 — 調査地図<small>原文 23件 / 抜き書き 46件 / 4周</small></button>
-<p class='muted' style='color:#a89f91'>原文は要約せず保存。抜き書きは全件機械照合済み。</p></aside><main>
+<p class='muted' style='color:#a89f91'>原文は要約せず保存。抜き書きは全件機械照合済み。</p></aside><button id='sb-open' onclick='toggleSidebar(false)'>☰ 一覧を開く</button><main>
 <section class='panel' data-slug='dtm-eq' style='display:block'>
 <h2 style='margin:.2rem 0'>DTMにおけるEQの重要性と仕組みについて — 調査地図</h2>
 <div class='stats'><div class='stat'><b>6</b>トピック</div><div class='stat'><b>19</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
@@ -3845,5 +3854,8 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 </main></div><script>
 function show(slug){document.querySelectorAll('.topic').forEach(b=>b.classList.toggle('active',b.dataset.slug===slug));document.querySelectorAll('.panel').forEach(p=>p.style.display=p.dataset.slug===slug?'block':'none');window.scrollTo(0,0)}
-function filt(q){q=q.toLowerCase();document.querySelectorAll('.topic').forEach(b=>b.style.display=b.textContent.toLowerCase().includes(q)?'block':'none')}
+function filt(q){q=q.toLowerCase();document.querySelectorAll('.topic').forEach(b=>b.style.display=b.textContent.toLowerCase().includes(q)?'block':'none');var c=document.getElementById('q-clear');if(c)c.style.display=q?'block':'none'}
+function clearSearch(){var i=document.getElementById('q');i.value='';filt('');i.focus()}
+function toggleSidebar(hide){document.querySelector('.layout').classList.toggle('sb-hidden',hide);document.getElementById('sb-open').style.display=hide?'block':'none';try{localStorage.setItem('imozuru-sb',hide?'0':'1')}catch(e){}}
+try{if(localStorage.getItem('imozuru-sb')==='0')toggleSidebar(true)}catch(e){}
 </script></body></html>
