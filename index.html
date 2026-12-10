@@ -44,6 +44,7 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 </head><body><div class='layout'>
 <aside><div class='sb-head'><h1>IMOZURU BOARD</h1><button onclick='toggleSidebar(true)' aria-label='一覧を閉じる'>◀ 閉じる</button></div><div class='searchwrap'><input id='q' placeholder='トピック・論点を検索' oninput='filt(this.value)'><button id='q-clear' onclick='clearSearch()' aria-label='検索をクリア'>✕</button></div>
 <button class='topic' data-slug='dtm-eq' onclick="show('dtm-eq')">DTMにおけるEQの重要性と仕組みについて — 調査地図<small>原文 19件 / 抜き書き 45件 / 5周</small></button>
+<button class='topic' data-slug='hiphop-bassline' onclick="show('hiphop-bassline')">Hiphopにおけるベースラインの役割と楽曲への取り入れ方 — 調査地図<small>原文 22件 / 抜き書き 46件 / 3周</small></button>
 <button class='topic' data-slug='hiphop-drum-patterns' onclick="show('hiphop-drum-patterns')">hiphopにおける、ドラムパターンと考え方 — 調査地図<small>原文 21件 / 抜き書き 39件 / 6周</small></button>
 <button class='topic' data-slug='hiphop-production-mix' onclick="show('hiphop-production-mix')">hiphopにおける作成工程の主流と良いmixについて — 調査地図<small>原文 26件 / 抜き書き 45件 / 5周</small></button>
 <button class='topic' data-slug='kokeshi-shiroishi' onclick="show('kokeshi-shiroishi')">調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）<small>原文 12件 / 抜き書き 30件 / 0周</small></button>
@@ -52,9 +53,9 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 <p class='muted' style='color:#a89f91'>原文は要約せず保存。抜き書きは全件機械照合済み。</p></aside><button id='sb-open' onclick='toggleSidebar(false)'>☰ 一覧を開く</button><main>
 <section class='panel' data-slug='dtm-eq' style='display:block'>
 <h2 style='margin:.2rem 0'>DTMにおけるEQの重要性と仕組みについて — 調査地図</h2>
-<div class='stats'><div class='stat'><b>6</b>トピック</div><div class='stat'><b>19</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
+<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>19</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き45件、全件照合OK）。論点5の「コンプとの前後」の原則論と、エンジニア本人証言は原文集合内で取れず、digest の Lv3 に未確認・未到達として明記した範囲が限界。 新規検索でも既出媒体への再着地が大半で、飽和にも近い。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 38</span> <span class='tag'>まとめ 7</span> <span class='tag'>論文 40</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="sans-serif">
 <rect width="920" height="430" fill="#ffffff"/>
@@ -744,11 +745,824 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 <li><span class='tag'>論文</span>ron_suzuki-iso226_論文.txt</li>
 <li><span class='tag'>論文</span>ron_valimaki-reiss-eq_論文.txt</li>
 </ul></details></section>
+<section class='panel' data-slug='hiphop-bassline' style='display:none'>
+<h2 style='margin:.2rem 0'>Hiphopにおけるベースラインの役割と楽曲への取り入れ方 — 調査地図</h2>
+<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>22</b>原文ファイル</div><div class='stat'><b>46</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>3</b>周回</div></div>
+<div class='card'><h3>終了理由</h3><p>全6論点すべてに原文の場所（抜き書き）が付いたため停止。論点5の「キックとユニゾン原則」は、原文集合内で裏付けが見つからなかったこと自体を結論として記録した（一般論で埋めていない） 未到達は log.md 第1周の FAIL 記録の通り（Dresdow証言、Werner論文、Bootsy講演録本文、書籍3冊、Dilla本人証言）。新規検索でも既出媒体への再着地が大半で、飽和にも近い</p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<h3>図解</h3><div class='grid'>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="sans-serif">
+<rect width="920" height="500" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">系譜タイムライン：生ベース→サンプリング→シンセ再演→808ベース</text>
+<line x1="40" y1="90" x2="880" y2="90" stroke="#c9a227" stroke-width="3"/>
+<g font-size="12" font-weight="bold" fill="#7a2d16">
+<text x="40" y="76">1970s</text><text x="215" y="76">1980–83</text><text x="390" y="76">1980s後半</text><text x="565" y="76">1990s初頭</text><text x="740" y="76">2000s〜</text>
+</g>
+<g>
+<rect x="30" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="42" y="134" font-size="13" font-weight="bold">ファンク／ディスコ</text>
+<text x="42" y="158" font-size="11.5">生エレキベースが主役。</text>
+<text x="42" y="178" font-size="11.5">James Brown／Parliament</text>
+<text x="42" y="198" font-size="11.5">の「The One」。</text>
+<text x="42" y="224" font-size="11.5">バスドラムが土台役を</text>
+<text x="42" y="244" font-size="11.5">担い始める</text>
+<text x="42" y="264" font-size="11.5">（Zeiner-Henriksen）。</text>
+</g>
+<g>
+<rect x="205" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="217" y="134" font-size="13" font-weight="bold">TR-808 登場</text>
+<text x="217" y="158" font-size="11.5">1980年発売（Roland公式）。</text>
+<text x="217" y="184" font-size="11.5">1982年『Planet Rock』が</text>
+<text x="217" y="204" font-size="11.5">起点と語られがちだが、</text>
+<text x="217" y="224" font-size="11.5">公式は「本当の物語は</text>
+<text x="217" y="244" font-size="11.5">もっと早く、大阪から」</text>
+<text x="217" y="264" font-size="11.5">と修正する。</text>
+</g>
+<g>
+<rect x="380" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="392" y="134" font-size="13" font-weight="bold">Miami Bass</text>
+<text x="392" y="158" font-size="11.5">「チャートでなくベースを</text>
+<text x="392" y="178" font-size="11.5">追った」文化（Roland公式）。</text>
+<text x="392" y="204" font-size="11.5">DJ Magic MikeはDecayを</text>
+<text x="392" y="224" font-size="11.5">全開にしてキックを</text>
+<text x="392" y="244" font-size="11.5">サンプリングし直し、</text>
+<text x="392" y="264" font-size="11.5">巨大なブームを作った。</text>
+</g>
+<g>
+<rect x="555" y="110" width="160" height="150" fill="#fdf6e3" stroke="#b03a1e"/>
+<text x="567" y="134" font-size="13" font-weight="bold">東海岸：フィルターで抜く</text>
+<text x="567" y="158" font-size="11.5">SP-1200／S950のローパスで</text>
+<text x="567" y="178" font-size="11.5">サンプルの低域だけを抜き</text>
+<text x="567" y="198" font-size="11.5">ベースライン化（Shocklee、</text>
+<text x="567" y="218" font-size="11.5">Ski Beatz）。ベースが弾けない</text>
+<text x="567" y="238" font-size="11.5">ことへの工夫でもあった。</text>
+</g>
+<g>
+<rect x="555" y="276" width="160" height="150" fill="#fdf6e3" stroke="#b03a1e"/>
+<text x="567" y="300" font-size="13" font-weight="bold">西海岸：G-funk 再演</text>
+<text x="567" y="324" font-size="11.5">サンプルでなく生ベース＋</text>
+<text x="567" y="344" font-size="11.5">Moogでファンクを再構築</text>
+<text x="567" y="364" font-size="11.5">（Wolfe）。Rick James曲も</text>
+<text x="567" y="384" font-size="11.5">「弾き直した」（DJ Quik）。</text>
+<text x="567" y="404" font-size="11.5">Zappの演奏は『California</text>
+</g>
+<g>
+<rect x="730" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="742" y="134" font-size="13" font-weight="bold">トラップの808ベース</text>
+<text x="742" y="158" font-size="11.5">キックとベースが融合し、</text>
+<text x="742" y="178" font-size="11.5">808がベースラインを担う</text>
+<text x="742" y="198" font-size="11.5">（Deruty論文）。</text>
+<text x="742" y="224" font-size="11.5">Storchは逆に「曲のキーを</text>
+<text x="742" y="244" font-size="11.5">808に合わせる」。使える</text>
+<text x="742" y="264" font-size="11.5">ピッチ域の制約が理由。</text>
+</g>
+<text x="567" y="420" font-size="11.5">Love』でサンプリングでなく生演奏だった。</text>
+<text x="20" y="472" font-size="11" fill="#555">根拠：ron_zeinerhenriksen-bassdrum_論文.txt／kou_roland-tr808story_公式.txt／kou_roland-808ep01_公式.txt／kou_roland-808ep02_公式.txt／mat_musicradar-samplingtricks_まとめ.txt／mat_kenyon-lowpass_まとめ.txt／hon_wolfe-dubcnn_本人.txt／hon_quik-npr_本人.txt／hon_zapp-rapstation_本人.txt／ron_deruty-808constraints_論文.txt</text>
+</svg>
+<p class='figcap'>図解：系譜タイムライン（ファンクの生ベース→808→マイアミベース→東海岸フィルターベース／西海岸G-funk再演→トラップ808）｜根拠：ron_zeinerhenriksen-bassdrum_論文.txt／kou_roland-808ep01_公式.txt／kou_roland-808ep02_公式.txt／mat_musicradar-samplingtricks_まとめ.txt／mat_kenyon-lowpass_まとめ.txt／hon_wolfe-dubcnn_本人.txt／hon_quik-npr_本人.txt／hon_zapp-rapstation_本人.txt／ron_deruty-808constraints_論文.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" font-family="sans-serif">
+<rect width="920" height="540" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">ベースの役割マップ：3つの仕事と、キックとの棲み分け</text>
+<!-- Role boxes -->
+<g>
+<rect x="20" y="52" width="280" height="150" fill="#faf7f1" stroke="#c9a227"/>
+<text x="36" y="80" font-size="15" font-weight="bold" fill="#7a2d16">① 土台</text>
+<text x="36" y="106" font-size="12">曲の一番下を支える「背骨」。</text>
+<text x="36" y="126" font-size="12">808は低域の土台を提供する</text>
+<text x="36" y="146" font-size="12">（Deruty論文が引くLavoie）。</text>
+<text x="36" y="172" font-size="12">ダンス音楽ではバスドラムが</text>
+<text x="36" y="190" font-size="12">「土台を構成する役割」を担った（Zeiner-Henriksen）。</text>
+</g>
+<g>
+<rect x="320" y="52" width="280" height="150" fill="#faf7f1" stroke="#c9a227"/>
+<text x="336" y="80" font-size="15" font-weight="bold" fill="#7a2d16">② 和声の提示</text>
+<text x="336" y="106" font-size="12">ベースラインがコード進行の</text>
+<text x="336" y="126" font-size="12">輪郭を描く。808がキックと</text>
+<text x="336" y="146" font-size="12">ベースに融合したことで、打楽器の</text>
+<text x="336" y="166" font-size="12">フィル（おかず）まで音程を持つ</text>
+<text x="336" y="186" font-size="12">ようになった（Kabaka証言／Deruty論文）。</text>
+</g>
+<g>
+<rect x="620" y="52" width="280" height="150" fill="#faf7f1" stroke="#c9a227"/>
+<text x="636" y="80" font-size="15" font-weight="bold" fill="#7a2d16">③ グルーヴの担い手</text>
+<text x="636" y="106" font-size="12">音色・減衰そのものが「いつ鳴るか」</text>
+<text x="636" y="126" font-size="12">の情報を運び、グルーヴと一体になる</text>
+<text x="636" y="146" font-size="12">（Danielsen）。</text>
+<text x="636" y="172" font-size="12">ファンクの原則は「すべては1拍目</text>
+<text x="636" y="190" font-size="12">（The One）の上」（Bootsy Collins）。</text>
+</g>
+<!-- Kick vs 808 timeline -->
+<g>
+<rect x="20" y="222" width="880" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="36" y="250" font-size="15" font-weight="bold" fill="#7a2d16">キックと808の棲み分け（時間軸）：どちらを先に聞かせるかを決める</text>
+<line x1="60" y1="330" x2="860" y2="330" stroke="#999"/>
+<path d="M120,330 L132,262 L144,330" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="86" y="356" font-size="12" fill="#b03a1e">キックのアタック（先）</text>
+<path d="M170,330 Q300,238 470,300 Q640,352 850,330" fill="none" stroke="#2e6da4" stroke-width="3"/>
+<text x="430" y="290" font-size="12" fill="#2e6da4">808の「ブーム」（後から続く）</text>
+<text x="36" y="386" font-size="12">重なる部分はサイドチェイン等で808側を少し沈める（Yang Tan／Matt Sim、ともに本人証言）。</text>
+</g>
+<!-- Frequency seat -->
+<g>
+<rect x="20" y="422" width="880" height="66" fill="#ffffff" stroke="#ddd3c2"/>
+<text x="36" y="448" font-size="13" font-weight="bold">周波数の棲み分け：</text>
+<text x="36" y="472" font-size="12">低域の周波数空間は狭い。キックとベースの「座る場所」を先に決める（Yang Tan）。808の個性は低域だけでなく高域にもある（Young Guru）。</text>
+</g>
+<text x="20" y="522" font-size="11" fill="#555">根拠：ron_deruty-808constraints_論文.txt／ron_zeinerhenriksen-bassdrum_論文.txt／ron_danielsen-nastygirl_論文.txt／hon_tan-sim-songchecks_本人.txt／hon_youngguru-sos_本人.txt／ken_okayplayer-bootsy_観察.txt</text>
+</svg>
+<p class='figcap'>図解：ベースの役割マップ（土台／和声／グルーヴと、キックとの時間・周波数の棲み分け）｜根拠：ron_deruty-808constraints_論文.txt／ron_zeinerhenriksen-bassdrum_論文.txt／ron_danielsen-nastygirl_論文.txt／hon_tan-sim-songchecks_本人.txt／hon_youngguru-sos_本人.txt／ken_okayplayer-bootsy_観察.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="600" viewBox="0 0 920 600" font-family="sans-serif">
+<rect width="920" height="600" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">取り入れ方フロー：音源選択→チューニング→棲み分け→モノラル確認→出し入れの判断</text>
+<g>
+<rect x="60" y="56" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="84" font-size="14" font-weight="bold" fill="#7a2d16">STEP 1 音源を選ぶ</text>
+<text x="76" y="106" font-size="12">サンプル／シンセ（Moog等）／生ベース／808。</text>
+<text x="76" y="124" font-size="12">素材ごとに「できる役割」が違う。</text>
+<text x="500" y="88" font-size="12">Wolfe：曲ごとにMoogと生ベースを使い分け。</text>
+<text x="500" y="108" font-size="12">S900/S950のサイン波は初期の定番音源。</text>
+</g>
+<path d="M270,132 L270,152" stroke="#b03a1e" stroke-width="3"/><path d="M262,146 L270,158 L278,146" fill="#b03a1e"/>
+<g>
+<rect x="60" y="160" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="188" font-size="14" font-weight="bold" fill="#7a2d16">STEP 2 キーを合わせる</text>
+<text x="76" y="210" font-size="12">808を曲のキーに合わせるのが原則。</text>
+<text x="76" y="228" font-size="12">ただし808の音色が壊れる域では逆もありうる。</text>
+<text x="500" y="192" font-size="12">Storch：808以外の全トラックを移調して</text>
+<text x="500" y="212" font-size="12">曲を808に合わせる（Deruty論文が検証）。</text>
+<text x="500" y="232" font-size="12">Hyper-Music勢は調性をD／E♭に寄せる。</text>
+</g>
+<path d="M270,236 L270,256" stroke="#b03a1e" stroke-width="3"/><path d="M262,250 L270,262 L278,250" fill="#b03a1e"/>
+<g>
+<rect x="60" y="264" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="292" font-size="14" font-weight="bold" fill="#7a2d16">STEP 3 キックと棲み分ける</text>
+<text x="76" y="314" font-size="12">先に聞かせる方を決め、重なりは沈める。</text>
+<text x="76" y="332" font-size="12">同時に低域を支配するのは1要素だけ。</text>
+<text x="500" y="296" font-size="12">Yang Tan：トランジェントを削る／サイドチェイン。</text>
+<text x="500" y="316" font-size="12">Matt Sim：控えめなサイドチェインが標準手順。</text>
+<text x="500" y="336" font-size="12">Metro Boomin（観察）：カット設定で重なり自体を消す。</text>
+</g>
+<path d="M270,340 L270,360" stroke="#b03a1e" stroke-width="3"/><path d="M262,354 L270,366 L278,354" fill="#b03a1e"/>
+<g>
+<rect x="60" y="368" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="396" font-size="14" font-weight="bold" fill="#7a2d16">STEP 4 低域をモノラルで確認する</text>
+<text x="76" y="418" font-size="12">一定周波数以下をモノラル化し、再生環境での</text>
+<text x="76" y="436" font-size="12">色付き・位相の問題を避ける。</text>
+<text x="500" y="400" font-size="12">Ableton公式：UtilityのBass Mono、</text>
+<text x="500" y="420" font-size="12">カットオフは50〜500Hzで調整可能。</text>
+</g>
+<path d="M270,444 L270,464" stroke="#b03a1e" stroke-width="3"/><path d="M262,458 L270,470 L278,458" fill="#b03a1e"/>
+<g>
+<rect x="60" y="472" width="420" height="76" fill="#fdf6e3" stroke="#b03a1e"/>
+<text x="76" y="500" font-size="14" font-weight="bold" fill="#7a2d16">STEP 5 入れる／抜くを判断する</text>
+<text x="76" y="522" font-size="12">2つの808は同時に鳴らさず補い合う。</text>
+<text x="76" y="540" font-size="12">ベースラインは減らし、響きだけ残す選択もある。</text>
+<text x="500" y="504" font-size="12">Young Guru：2つの808は補完関係（本人）。</text>
+<text x="500" y="524" font-size="12">「ベースラインは多くしすぎず、rumbleは残す」。</text>
+<text x="500" y="544" font-size="12">ピッチは動かしすぎない（音量安定＞和声の複雑さ）。</text>
+</g>
+<text x="20" y="582" font-size="11" fill="#555">根拠：hon_wolfe-dubcnn_本人.txt／mat_musicradar-samplingtricks_まとめ.txt／ron_deruty-808constraints_論文.txt／hon_tan-sim-songchecks_本人.txt／ken_musco-metro808_観察.txt／kou_ableton-effectreference_公式.txt／hon_youngguru-sos_本人.txt</text>
+</svg>
+<p class='figcap'>図解：取り入れ方フロー（音源選択→チューニング→棲み分け→モノラル確認→出し入れの判断）｜根拠：hon_wolfe-dubcnn_本人.txt／mat_musicradar-samplingtricks_まとめ.txt／ron_deruty-808constraints_論文.txt／hon_tan-sim-songchecks_本人.txt／ken_musco-metro808_観察.txt／kou_ableton-effectreference_公式.txt／hon_youngguru-sos_本人.txt</p></div>
+</div>
+<h3>論点ボード</h3><div class='grid'>
+<div class='card'><h3>1. 役割の実像：ベースが担う仕事（土台／グルーヴ／和声／キックとの関係）</h3>
+<blockquote>the 808 often carries the bassline, providing both the lowend foundation and outlining the harmonic progression of the song</blockquote>
+<p class='ja'>訳：808はしばしばベースラインを担い、低域の土台を提供すると同時に、曲の和声進行（コードの流れ）の輪郭を描く。</p>
+<p class='src'>出典: sources/ron_deruty-808constraints_論文.txt 84行目付近</p>
+<blockquote>the kick drum would play the bass at the same time</blockquote>
+<p class='ja'>訳：キックドラムが同時にベースも演奏する（Remi Kabaka Jr.の証言としてDeruty論文が引用）。</p>
+<p class='src'>出典: sources/ron_deruty-808constraints_論文.txt 79行目付近</p>
+<blockquote>The bass drum, on the other hand, is elevated and emphasized and has seized the role in constituting the foundation.</blockquote>
+<p class='ja'>訳：一方バスドラムは格上げされ強調されるようになり、土台を構成する役割を奪い取った。</p>
+<p class='src'>出典: sources/ron_zeinerhenriksen-bassdrum_論文.txt 65行目付近</p>
+<blockquote>Once I get the bassline and the bottom beat, everything else comes easily,</blockquote>
+<p class='ja'>訳：ベースラインと底のビート（bottom beat）さえ掴めば、あとは全部簡単に進む（Pete Rock本人）。</p>
+<p class='src'>出典: sources/hon_peterock-hypetrak_本人.txt 49行目付近</p>
+<blockquote>Everything is on the one</blockquote>
+<p class='ja'>訳：すべては「1（拍目）」の上にある（Bootsy CollinsがFunkadelicの流儀として若手に説いた言葉。RBMA制作記事の記述）。</p>
+<p class='src'>出典: sources/ken_okayplayer-bootsy_観察.txt 32行目付近</p>
+<blockquote>Sound is thus an integrated part of the song&#x27;s groove.</blockquote>
+<p class='ja'>訳：このように、音（音色）は曲のグルーヴと一体の要素である（Danielsenのグルーヴ研究）。</p>
+<p class='src'>出典: sources/ron_danielsen-nastygirl_論文.txt 67行目付近</p>
+</div>
+<div class='card'><h3>2. 系譜：サンプリングベース→シンセベース→808ベースへの変遷と地域・時代の型</h3>
+<blockquote>the TR-808 hasn’t just survived—it’s redefined what drums sound like, from the heart of electro, techno, and house music to the backbone of hip-hop, trap, and everything that’s come after.</blockquote>
+<p class='ja'>訳：TR-808は生き残っただけではない。エレクトロ、テクノ、ハウスの中心から、ヒップホップやトラップの背骨（backbone）に至るまで、ドラムの音そのものを再定義した（Roland公式）。</p>
+<p class='src'>出典: sources/kou_roland-tr808story_公式.txt 76行目付近</p>
+<blockquote>When people recount the history of the 808, it usually begins with “Planet Rock,” then spreads across the United States, eventually changing popular music forever. But it isn’t. The real story begins much earlier.</blockquote>
+<p class='ja'>訳：808の歴史はたいてい『Planet Rock』から語られ、アメリカ全土に広がってポピュラー音楽を永遠に変えた、とされる。しかし実際は違う。本当の物語はもっと早く始まる（Roland公式）。</p>
+<p class='src'>出典: sources/kou_roland-808ep01_公式.txt 28行目付近</p>
+<blockquote>Producers weren’t chasing chart success—they were chasing bass.</blockquote>
+<p class='ja'>訳：（マイアミの）プロデューサーたちはチャートの成功を追っていたのではない。ベースを追っていたのだ（Roland公式）。</p>
+<p class='src'>出典: sources/kou_roland-808ep02_公式.txt 49行目付近</p>
+<blockquote>inspiring a wave of producers to push bass louder, deeper, and harder than ever before</blockquote>
+<p class='ja'>訳：ベースをこれまでになく大きく、深く、強く押し出すプロデューサーたちの波を生んだ（Roland公式、マイアミベースの記述）。</p>
+<p class='src'>出典: sources/kou_roland-808ep02_公式.txt 53行目付近</p>
+<blockquote>We played his record over. Back then it was easier to just — instead of sampling the record — just — we had all the synthesizers that they used, all the Juno, Jupiter stuff. And basses. Bass players, guitar players.</blockquote>
+<p class='ja'>訳：俺たちは彼のレコードを弾き直した。当時はサンプリングするよりその方が簡単だった。彼らが使っていたシンセが全部あったから。JunoとかJupiterとか。それにベース。ベーシストもギタリストもいた（DJ Quik本人、Rick James曲の再演について）。</p>
+<p class='src'>出典: sources/hon_quik-npr_本人.txt 313行目付近</p>
+<blockquote>&quot;California Love&quot; was not sampled. That was chemistry. That was live action. There was no sampling at all.</blockquote>
+<p class='ja'>訳：『California Love』はサンプリングではない。あれはケミストリーだ。生演奏だった。サンプリングは一切なかった（Zapp、Terry Troutman本人）。</p>
+<p class='src'>出典: sources/hon_zapp-rapstation_本人.txt 16行目付近</p>
+<blockquote>Bass culture describes the shared affinity for excessive low frequency aesthetics.</blockquote>
+<p class='ja'>訳：ベース・カルチャーとは、過剰な低周波の美学への共有された親和性を指す（Burton修士論文の定義）。</p>
+<p class='src'>出典: sources/ron_burton-bassculture_論文.txt 118行目付近</p>
+</div>
+<div class='card'><h3>3. 音源の種類と選び方：サンプル／シンセ／生ベース／808キックベース</h3>
+<blockquote>for “Dre Day” and “Deeez Nuts” it was the Moog, while on “Let Me Ride” and “Nuthin’ But A G Thang” I had the Yamaha BB2000</blockquote>
+<p class='ja'>訳：『Dre Day』と『Deeez Nuts』ではMoogを使い、『Let Me Ride』と『Nuthin&#x27; But A G Thang』ではYamaha BB2000（エレキベース）を使った（Colin Wolfe本人）。</p>
+<p class='src'>出典: sources/hon_wolfe-dubcnn_本人.txt 107行目付近</p>
+<blockquote>They had Ron Carter on the bass and he was playing all those little Jazz lines, but they were funky as hell.</blockquote>
+<p class='ja'>訳：（A Tribe Called Questには）Ron Carterがベースを弾いていて、小さなジャズのラインを弾いていたが、それが猛烈にファンキーだった（Colin Wolfe本人。『Deep Cover』の発想源として）。</p>
+<p class='src'>出典: sources/hon_wolfe-dubcnn_本人.txt 101行目付近</p>
+<blockquote>that’s when I came up with the tritone</blockquote>
+<p class='ja'>訳：そのとき（ジャズ的なファンクを自分たちの形に入れる方法として）トライトーン（三全音）を思いついた（Colin Wolfe本人）。</p>
+<p class='src'>出典: sources/hon_wolfe-dubcnn_本人.txt 101行目付近</p>
+<blockquote>early-&#x27;90s New York hip-hop was loaded with grimy, filtered basslines, thanks in part to a quirk of the E-MU SP-1200</blockquote>
+<p class='ja'>訳：90年代初頭のニューヨークのヒップホップは、汚くフィルターのかかったベースラインで満ちていた。その一因はE-MU SP-1200の癖（quirk）にあった（MusicRadar）。</p>
+<p class='src'>出典: sources/mat_musicradar-samplingtricks_まとめ.txt 174行目付近</p>
+<blockquote>if you put the phono or quarter-inch jack halfway in, it filters the high frequency. Now I just got the bass part of the sample.</blockquote>
+<p class='ja'>訳：フォノ端子やクォーターインチ・ジャックを半分だけ挿すと、高域がフィルターされる。するとサンプルのベース部分だけが残った（Hank Shocklee本人の証言をMusicRadarが引用）。</p>
+<p class='src'>出典: sources/mat_musicradar-samplingtricks_まとめ.txt 177行目付近</p>
+<blockquote>Akai&#x27;s early S900 and S950 samplers were famously prodigious synth bass monsters. Switching on either machine yielded a default sample of a simple sine wave bass, which became synonymous with early hip-hop</blockquote>
+<p class='ja'>訳：Akaiの初期のS900とS950サンプラーは、シンセベースの怪物として有名だった。どちらの電源を入れても、シンプルなサイン波ベースのデフォルト・サンプルが入っていて、それが初期ヒップホップと同義になった（MusicRadar）。</p>
+<p class='src'>出典: sources/mat_musicradar-samplingtricks_まとめ.txt 189行目付近</p>
+<blockquote>Skibeatz explains that part of what made him, along with several colleagues like Lord Finesse, use a low pass filter was the fact that he did not know how to play bass at the time.</blockquote>
+<p class='ja'>訳：Ski Beatzは、Lord Finesseら同僚とともにローパス・フィルターを使うようになった理由の一つは、当時ベースが弾けなかったことだったと説明している（Kenyon Reviewの学術エッセイ）。</p>
+<p class='src'>出典: sources/mat_kenyon-lowpass_まとめ.txt 144行目付近</p>
+<blockquote>I initially played a bass line on the song, and Dre, Tommy Coster Jr. and I built the track from there.</blockquote>
+<p class='ja'>訳：最初に私がその曲でベースラインを弾き、そこからDreとTommy Coster Jr.と私の3人でトラックを組み立てた（Mike Elizondo本人、『The Real Slim Shady』について）。</p>
+<p class='src'>出典: sources/hon_elizondo-songwriteruniverse_本人.txt 91行目付近</p>
+<blockquote>There are two 808s, and they don&#x27;t play at the same time, they complement each other.</blockquote>
+<p class='ja'>訳：808は2つあるが、同時には鳴らない。互いに補い合っている（Young Guru本人、Sound On Sound）。</p>
+<p class='src'>出典: sources/hon_youngguru-sos_本人.txt 121行目付近</p>
+<blockquote>A lot of people miss the higher register of the 808, which actually gives it its character.</blockquote>
+<p class='ja'>訳：多くの人は808の高域（higher register）を見落としているが、実はそこが808のキャラクターを作っている（Young Guru本人）。</p>
+<p class='src'>出典: sources/hon_youngguru-sos_本人.txt 121行目付近</p>
+</div>
+<div class='card'><h3>4. 取り入れ方の実務：チューニング／棲み分け／レイヤリング／モノラル処理／アレンジ判断</h3>
+<blockquote>The key for both of them to shine is to decide which one should be heard first.</blockquote>
+<p class='ja'>訳：（キックとベース）両方を輝かせる鍵は、どちらを先に聞かせるかを決めることだ（Yang Tan本人）。</p>
+<p class='src'>出典: sources/hon_tan-sim-songchecks_本人.txt 30行目付近</p>
+<blockquote>I want the kick&#x27;s attack, then follow that with the ‘boom’ of the 808.</blockquote>
+<p class='ja'>訳：私はキックのアタックを先に聞かせ、その後に808の『ブーム』を続けさせたい（Yang Tan本人）。</p>
+<p class='src'>出典: sources/hon_tan-sim-songchecks_本人.txt 32行目付近</p>
+<blockquote>I&#x27;ll carve out the transient of the 808 that overlays with the kick, so whenever the kick plays, the 808 or bass dips just a little bit. It&#x27;s the same idea of using a sidechain.</blockquote>
+<p class='ja'>訳：キックと重なる808のトランジェント（立ち上がり）を削り、キックが鳴るたびに808やベースが少しだけ沈むようにする。サイドチェインと同じ発想だ（Yang Tan本人）。</p>
+<p class='src'>出典: sources/hon_tan-sim-songchecks_本人.txt 34行目付近</p>
+<blockquote>Then I&#x27;ll set up a subtle sidechain between the kick and 808 that cleans up the low end and saves a lot of headroom for the mix. That&#x27;s my standard procedure</blockquote>
+<p class='ja'>訳：次にキックと808の間に控えめなサイドチェインを設定する。低域が片付き、ミックスのヘッドルーム（余裕）が大きく稼げる。それが私の標準手順だ（Matt Sim本人）。</p>
+<p class='src'>出典: sources/hon_tan-sim-songchecks_本人.txt 43行目付近</p>
+<blockquote>Instead of stacking sounds and fixing them later, the approach ensures that only one low-frequency element dominates at any given moment.</blockquote>
+<p class='ja'>訳：音を重ねて後から直すのではなく、どの瞬間にも低域の要素は1つだけが支配するよう保証するアプローチだ（Metro BoominのFL Studioデモの観察記事）。</p>
+<p class='src'>出典: sources/ken_musco-metro808_観察.txt 29行目付近</p>
+<blockquote>Start with tuning the 808. This must come first because every other low-end decision depends on it being in key.</blockquote>
+<p class='ja'>訳：まず808のチューニングから始める。これが最初でなければならない。低域の他のすべての判断は、808がキーに合っていることに依存するからだ（同観察記事）。</p>
+<p class='src'>出典: sources/ken_musco-metro808_観察.txt 50行目付近</p>
+<blockquote>The Bass Mono switch converts the low frequencies of the input signal to mono. This is useful for avoiding coloration of low frequencies when they are replayed in mono. You can use the Bass Mono Frequency slider to adjust the cutoff frequency between 50-500 Hz.</blockquote>
+<p class='ja'>訳：Bass Monoスイッチは入力信号の低域をモノラルに変換する。低域がモノラルで再生されたときの音の色付き（coloration）を避けるのに役立つ。Bass Mono Frequencyスライダーでカットオフ周波数を50〜500Hzの間で調整できる（Ableton公式マニュアル、Utility）。</p>
+<p class='src'>出典: sources/kou_ableton-effectreference_公式.txt 1242行目付近</p>
+<blockquote>I may have bass, mid, and high, spread over three channels, so I can carve out what aspects of the sample I want to cut through in the track.</blockquote>
+<p class='ja'>訳：サンプルを低域・中域・高域に分けて3チャンネルに広げ、トラックの中で抜けてほしい要素を切り出せるようにすることもある（Young Guru本人）。</p>
+<p class='src'>出典: sources/hon_youngguru-sos_本人.txt 116行目付近</p>
+<blockquote>I did not want too much of the sample bass line, but I still wanted some of the rumble.</blockquote>
+<p class='ja'>訳：サンプルのベースラインは多くしすぎたくなかったが、ゴロゴロという響き（rumble）は少し残したかった（Young Guru本人）。</p>
+<p class='src'>出典: sources/hon_youngguru-sos_本人.txt 123行目付近</p>
+<blockquote>In productions involving a TR-808 bass drum, HyperMusic’s producers often set the tonality to D or Eb to take full advantage of the bass drum’s character.</blockquote>
+<p class='ja'>訳：TR-808バスドラムを使う制作では、Hyper-Musicのプロデューサーたちはバスドラムのキャラクターを最大限に活かすため、曲の調性をDかE♭に設定することが多い（Deruty論文）。</p>
+<p class='src'>出典: sources/ron_deruty-808constraints_論文.txt 438行目付近</p>
+</div>
+<div class='card'><h3>5. 通説の検証：「キックとユニゾン」「太ければ太いほど良い」等の言説の裏付け</h3>
+<blockquote>The primary constraint stems from the limited usable pitch range of the TR-808 bass drum if its characteristic sound is to be preserved.</blockquote>
+<p class='ja'>訳：（Storchの手法の）第一の制約は、TR-808バスドラムの特徴的な音を保とうとすれば、使用可能なピッチ域が限られることに由来する（Deruty論文・要旨）。</p>
+<p class='src'>出典: sources/ron_deruty-808constraints_論文.txt 7行目付近</p>
+<blockquote>Pitch is subservient to spectral formants.</blockquote>
+<p class='ja'>訳：ピッチ（音高）はスペクトルのフォルマントに従属する（Deruty論文。現代の制作ではピッチ値より音色の位置が優先されるという原則）。</p>
+<p class='src'>出典: sources/ron_deruty-808constraints_論文.txt 432行目付近</p>
+<blockquote>for 808s [. . . ] I try to stay in the comfort zone of the speaker, so I don’t [...] have the volumes jumping out for different notes</blockquote>
+<p class='ja'>訳：808については、スピーカーの快適ゾーン（comfort zone）の内に留まるようにしている。音ごとに音量が飛び出さないようにするためだ（Scott Storch本人の発言をDeruty論文が引用）。</p>
+<p class='src'>出典: sources/ron_deruty-808constraints_論文.txt 334行目付近</p>
+<blockquote>They think it&#x27;s the definitive sound. It wasn&#x27;t just that.</blockquote>
+<p class='ja'>訳：（今の作り手は808サンプルが）決定的な音だと思っている。だが、それだけじゃなかった（DJ Quik本人、808一辺倒への異議）。</p>
+<p class='src'>出典: sources/hon_quik-fader_本人.txt 46行目付近</p>
+<blockquote>But you can make it sexual with a bassline, you can make it sexual with an SH-101</blockquote>
+<p class='ja'>訳：だがベースラインでも官能的にできる。SH-101（Rolandのシンセ）でも官能的にできる（DJ Quik本人。スピーカーを震わせる低域だけが身体性ではない、という文脈）。</p>
+<p class='src'>出典: sources/hon_quik-fader_本人.txt 46行目付近</p>
+<blockquote>many producers over-layer bass elements. Adding more low-end sounds does not increase power. It reduces clarity.</blockquote>
+<p class='ja'>訳：多くのプロデューサーは低域の要素を重ねすぎる。低域の音を足しても力は増えない。明瞭さが減るだけだ（Metro Boominデモの観察記事）。</p>
+<p class='src'>出典: sources/ken_musco-metro808_観察.txt 34行目付近</p>
+<blockquote>although hip-hop plays a minor role in the last chapter</blockquote>
+<p class='ja'>訳：（Jasenの学術書『Low End Theory』では）ヒップホップは最終章で小さな役割を果たすにすぎない（Seibtの書評）。</p>
+<p class='src'>出典: sources/ron_seibt-jasenreview_論文.txt 45行目付近</p>
+<blockquote>And “A Tribe Called Quest” is not even listed in the index of the book.</blockquote>
+<p class='ja'>訳：そして『A Tribe Called Quest』はその本の索引にすら載っていない（Seibtの書評。同名アルバムとの混同への注意）。</p>
+<p class='src'>出典: sources/ron_seibt-jasenreview_論文.txt 50行目付近</p>
+</div>
+<div class='card'><h3>6. 判断基準：良いベースラインとは何か／中核の問い「Hiphopにおけるベースラインの役割と楽曲への取り入れ方」への総合</h3>
+<blockquote>It&#x27;s really about how you want to groove, how you want to bounce, what you want to dance to.</blockquote>
+<p class='ja'>訳：結局は、どうグルーヴしたいか、どうバウンスしたいか、何に合わせて踊りたいか、だ（DJ Quik本人、ビート作りの出発点）。</p>
+<p class='src'>出典: sources/hon_quik-fader_本人.txt 43行目付近</p>
+<blockquote>I try to get the biggest, loudest samples; the funkiest, heaviest drums; the brightest snares or claps</blockquote>
+<p class='ja'>訳：一番大きく太いサンプル、一番ファンキーで重いドラム、一番明るいスネアやクラップを集めるようにしている（DJ Quik本人、音選びの基準）。</p>
+<p class='src'>出典: sources/hon_quik-fader_本人.txt 43行目付近</p>
+<blockquote>how loudness stability may take precedence over harmonic complexity</blockquote>
+<p class='ja'>訳：音量の安定性が、和声の複雑さに優先しうること（Deruty論文。808のピッチを動かしすぎない理由の総括）。</p>
+<p class='src'>出典: sources/ron_deruty-808constraints_論文.txt 339行目付近</p>
+<blockquote>On the frequency spectrum, it&#x27;s always crucial to decide what frequency space the kick and bass sit. The low-end frequency space is tight, so we have to be careful with what goes into it.</blockquote>
+<p class='ja'>訳：周波数スペクトル上では、キックとベースがどの周波数空間に座るかを決めることが常に重要だ。低域の周波数空間は狭いので、そこに何を入れるか慎重でなければならない（Yang Tan本人）。</p>
+<p class='src'>出典: sources/hon_tan-sim-songchecks_本人.txt 36行目付近</p>
+<blockquote>I theorize sonic elements of bass prominence through the concept of heaviness—a multidimensional timbral definition that extends beyond mere prescriptions of lowness and loudness.</blockquote>
+<p class='ja'>訳：私はベースの卓越という音響的要素を『heaviness（重さ）』の概念で理論化する。それは単なる低さと大きさの規定を超えた、多面的な音色の定義である（Burton修士論文）。</p>
+<p class='src'>出典: sources/ron_burton-bassculture_論文.txt 123行目付近</p>
+</div>
+</div>
+<details class='card digest'><summary>詳細レポート Lv1〜Lv3 を開く</summary><p>原文22件（うち本人証言8件・論文5件・公式4件）に基づく解説。抜き書き46件は全件機械照合済み。引用はすべて原文ママで、英語引用の直下に日本語訳を付けた。抜き書きの一覧は report.html を参照。</p>
+<hr>
+<h3>Lv1 — 前提知識なし向け：ベースラインは「曲の一番下のメロディ」</h3>
+<p><strong>まず言葉だけ（前提知識ゼロで読むために）</strong>：<strong>ベースライン</strong>とは、曲の中で一番低い音域を担当する楽器（ベース）が弾く音の流れのこと。歌やピアノが上の方で鳴っているとき、その下で「ブーン、ブーン」と曲を支えているのがベースラインだ。<strong>ヒップホップ</strong>では、この低音の置き方が曲の印象の大部分を決める。低音を出す音源には、弦を弾く普通のベース（<strong>生ベース</strong>）、電子楽器の<strong>シンセサイザー</strong>、昔のレコードから切り取った音（<strong>サンプル</strong>）、そして<strong>TR-808</strong>という1980年のドラムマシン（リズムを刻む機械）のバスドラム音を長く伸ばして音程を持たせた「<strong>808ベース</strong>」がある。</p>
+<p>ベースの仕事は大きく3つある。1つ目は<strong>土台</strong>。曲の重心を一番下で支える役割で、研究者は808についてこう書いている。</p>
+<blockquote>
+&quot;the 808 often carries the bassline, providing both the lowend foundation and outlining the harmonic progression of the song&quot;
+訳：808はしばしばベースラインを担い、低域の土台を提供すると同時に、曲の和声進行（コードの流れ）の輪郭を描く。
+（ron_deruty-808constraints_論文.txt 84行目付近）
+</blockquote>
+<p>2つ目は、その引用の後半にある<strong>和声の提示</strong>だ。和声進行というのは「曲がどのコード（和音）からどのコードへ進むか」という曲の地図のことで、ベースラインはその地図を一番分かりやすく示す。3つ目は<strong>グルーヴ</strong>（ノリ）の担い手であること。グルーヴ研究の論文は、音色そのものがリズムの一部だと言う。</p>
+<blockquote>
+&quot;Sound is thus an integrated part of the song&#x27;s groove.&quot;
+訳：このように、音（音色）は曲のグルーヴと一体の要素である。
+（ron_danielsen-nastygirl_論文.txt 67行目付近）
+</blockquote>
+<p>つまりベースは「低い音を鳴らす係」ではなく、「土台・曲の地図・ノリ」を同時に運ぶ係だということになる。伝説的プロデューサーのPete Rockは、作曲の順番についてこう言っている。</p>
+<blockquote>
+&quot;Once I get the bassline and the bottom beat, everything else comes easily,&quot;
+訳：ベースラインと底のビートさえ掴めば、あとは全部簡単に進む。
+（hon_peterock-hypetrak_本人.txt 49行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" font-family="sans-serif">
+<rect width="920" height="540" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">ベースの役割マップ：3つの仕事と、キックとの棲み分け</text>
+<!-- Role boxes -->
+<g>
+<rect x="20" y="52" width="280" height="150" fill="#faf7f1" stroke="#c9a227"/>
+<text x="36" y="80" font-size="15" font-weight="bold" fill="#7a2d16">① 土台</text>
+<text x="36" y="106" font-size="12">曲の一番下を支える「背骨」。</text>
+<text x="36" y="126" font-size="12">808は低域の土台を提供する</text>
+<text x="36" y="146" font-size="12">（Deruty論文が引くLavoie）。</text>
+<text x="36" y="172" font-size="12">ダンス音楽ではバスドラムが</text>
+<text x="36" y="190" font-size="12">「土台を構成する役割」を担った（Zeiner-Henriksen）。</text>
+</g>
+<g>
+<rect x="320" y="52" width="280" height="150" fill="#faf7f1" stroke="#c9a227"/>
+<text x="336" y="80" font-size="15" font-weight="bold" fill="#7a2d16">② 和声の提示</text>
+<text x="336" y="106" font-size="12">ベースラインがコード進行の</text>
+<text x="336" y="126" font-size="12">輪郭を描く。808がキックと</text>
+<text x="336" y="146" font-size="12">ベースに融合したことで、打楽器の</text>
+<text x="336" y="166" font-size="12">フィル（おかず）まで音程を持つ</text>
+<text x="336" y="186" font-size="12">ようになった（Kabaka証言／Deruty論文）。</text>
+</g>
+<g>
+<rect x="620" y="52" width="280" height="150" fill="#faf7f1" stroke="#c9a227"/>
+<text x="636" y="80" font-size="15" font-weight="bold" fill="#7a2d16">③ グルーヴの担い手</text>
+<text x="636" y="106" font-size="12">音色・減衰そのものが「いつ鳴るか」</text>
+<text x="636" y="126" font-size="12">の情報を運び、グルーヴと一体になる</text>
+<text x="636" y="146" font-size="12">（Danielsen）。</text>
+<text x="636" y="172" font-size="12">ファンクの原則は「すべては1拍目</text>
+<text x="636" y="190" font-size="12">（The One）の上」（Bootsy Collins）。</text>
+</g>
+<!-- Kick vs 808 timeline -->
+<g>
+<rect x="20" y="222" width="880" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="36" y="250" font-size="15" font-weight="bold" fill="#7a2d16">キックと808の棲み分け（時間軸）：どちらを先に聞かせるかを決める</text>
+<line x1="60" y1="330" x2="860" y2="330" stroke="#999"/>
+<path d="M120,330 L132,262 L144,330" fill="none" stroke="#b03a1e" stroke-width="3"/>
+<text x="86" y="356" font-size="12" fill="#b03a1e">キックのアタック（先）</text>
+<path d="M170,330 Q300,238 470,300 Q640,352 850,330" fill="none" stroke="#2e6da4" stroke-width="3"/>
+<text x="430" y="290" font-size="12" fill="#2e6da4">808の「ブーム」（後から続く）</text>
+<text x="36" y="386" font-size="12">重なる部分はサイドチェイン等で808側を少し沈める（Yang Tan／Matt Sim、ともに本人証言）。</text>
+</g>
+<!-- Frequency seat -->
+<g>
+<rect x="20" y="422" width="880" height="66" fill="#ffffff" stroke="#ddd3c2"/>
+<text x="36" y="448" font-size="13" font-weight="bold">周波数の棲み分け：</text>
+<text x="36" y="472" font-size="12">低域の周波数空間は狭い。キックとベースの「座る場所」を先に決める（Yang Tan）。808の個性は低域だけでなく高域にもある（Young Guru）。</text>
+</g>
+<text x="20" y="522" font-size="11" fill="#555">根拠：ron_deruty-808constraints_論文.txt／ron_zeinerhenriksen-bassdrum_論文.txt／ron_danielsen-nastygirl_論文.txt／hon_tan-sim-songchecks_本人.txt／hon_youngguru-sos_本人.txt／ken_okayplayer-bootsy_観察.txt</text>
+</svg>
+<p class='figcap'>図解：ベースの役割マップ（土台／和声／グルーヴと、キックとの時間・周波数の棲み分け）｜根拠：ron_deruty-808constraints_論文.txt／ron_zeinerhenriksen-bassdrum_論文.txt／ron_danielsen-nastygirl_論文.txt／hon_tan-sim-songchecks_本人.txt／hon_youngguru-sos_本人.txt／ken_okayplayer-bootsy_観察.txt</p></div>
+<p>歴史をざっくり追うと、1970年代のファンク／ディスコでは生ベースが主役で、James Brownのバンド出身のBootsy Collinsらが「すべては1拍目（The One）の上にある」という原則を体現していた。</p>
+<blockquote>
+&quot;Everything is on the one&quot;
+訳：すべては「1（拍目）」の上にある。
+（ken_okayplayer-bootsy_観察.txt 32行目付近）
+</blockquote>
+<p>1980年にTR-808が出ると、そのバスドラムの低い音が少しずつベースの座席を奪っていく。メーカー公式はこう総括する。</p>
+<blockquote>
+&quot;the TR-808 hasn’t just survived—it’s redefined what drums sound like, from the heart of electro, techno, and house music to the backbone of hip-hop, trap, and everything that’s come after.&quot;
+訳：TR-808は生き残っただけではない。エレクトロ、テクノ、ハウスの中心から、ヒップホップやトラップの背骨に至るまで、ドラムの音そのものを再定義した。
+（kou_roland-tr808story_公式.txt 76行目付近）
+</blockquote>
+<p>1990年代には地域で型が分かれる。東海岸（ニューヨーク）では、レコードのサンプルに<strong>ローパス・フィルター</strong>（高い音を切り、低い音だけを通す処理）をかけて低域だけを抜き、ベースラインにする方法が広がった。西海岸（ロサンゼルス）では逆に、ファンクの曲をサンプルでなく生ベースとシンセで<strong>弾き直す</strong>方法が取られた。DJ QuikはRick Jamesの曲についてこう語っている。</p>
+<blockquote>
+&quot;We played his record over. Back then it was easier to just — instead of sampling the record — just — we had all the synthesizers that they used, all the Juno, Jupiter stuff. And basses. Bass players, guitar players.&quot;
+訳：俺たちは彼のレコードを弾き直した。当時はサンプリングするよりその方が簡単だった。彼らが使っていたシンセが全部あったから。JunoとかJupiterとか。それにベース。ベーシストもギタリストもいた。
+（hon_quik-npr_本人.txt 313行目付近）
+</blockquote>
+<p>そして2000年代以降のトラップでは、キック（バスドラム）とベースが1つの音に融合した808ベースが標準になる。取り入れ方の基本は「①音源を選ぶ → ②曲のキー（調）に音程を合わせる → ③キックとぶつからないよう棲み分ける → ④低音を中央に寄せて確認する → ⑤出す／引くの判断をする」の5段だ（詳細はLv2）。</p>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="sans-serif">
+<rect width="920" height="500" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">系譜タイムライン：生ベース→サンプリング→シンセ再演→808ベース</text>
+<line x1="40" y1="90" x2="880" y2="90" stroke="#c9a227" stroke-width="3"/>
+<g font-size="12" font-weight="bold" fill="#7a2d16">
+<text x="40" y="76">1970s</text><text x="215" y="76">1980–83</text><text x="390" y="76">1980s後半</text><text x="565" y="76">1990s初頭</text><text x="740" y="76">2000s〜</text>
+</g>
+<g>
+<rect x="30" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="42" y="134" font-size="13" font-weight="bold">ファンク／ディスコ</text>
+<text x="42" y="158" font-size="11.5">生エレキベースが主役。</text>
+<text x="42" y="178" font-size="11.5">James Brown／Parliament</text>
+<text x="42" y="198" font-size="11.5">の「The One」。</text>
+<text x="42" y="224" font-size="11.5">バスドラムが土台役を</text>
+<text x="42" y="244" font-size="11.5">担い始める</text>
+<text x="42" y="264" font-size="11.5">（Zeiner-Henriksen）。</text>
+</g>
+<g>
+<rect x="205" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="217" y="134" font-size="13" font-weight="bold">TR-808 登場</text>
+<text x="217" y="158" font-size="11.5">1980年発売（Roland公式）。</text>
+<text x="217" y="184" font-size="11.5">1982年『Planet Rock』が</text>
+<text x="217" y="204" font-size="11.5">起点と語られがちだが、</text>
+<text x="217" y="224" font-size="11.5">公式は「本当の物語は</text>
+<text x="217" y="244" font-size="11.5">もっと早く、大阪から」</text>
+<text x="217" y="264" font-size="11.5">と修正する。</text>
+</g>
+<g>
+<rect x="380" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="392" y="134" font-size="13" font-weight="bold">Miami Bass</text>
+<text x="392" y="158" font-size="11.5">「チャートでなくベースを</text>
+<text x="392" y="178" font-size="11.5">追った」文化（Roland公式）。</text>
+<text x="392" y="204" font-size="11.5">DJ Magic MikeはDecayを</text>
+<text x="392" y="224" font-size="11.5">全開にしてキックを</text>
+<text x="392" y="244" font-size="11.5">サンプリングし直し、</text>
+<text x="392" y="264" font-size="11.5">巨大なブームを作った。</text>
+</g>
+<g>
+<rect x="555" y="110" width="160" height="150" fill="#fdf6e3" stroke="#b03a1e"/>
+<text x="567" y="134" font-size="13" font-weight="bold">東海岸：フィルターで抜く</text>
+<text x="567" y="158" font-size="11.5">SP-1200／S950のローパスで</text>
+<text x="567" y="178" font-size="11.5">サンプルの低域だけを抜き</text>
+<text x="567" y="198" font-size="11.5">ベースライン化（Shocklee、</text>
+<text x="567" y="218" font-size="11.5">Ski Beatz）。ベースが弾けない</text>
+<text x="567" y="238" font-size="11.5">ことへの工夫でもあった。</text>
+</g>
+<g>
+<rect x="555" y="276" width="160" height="150" fill="#fdf6e3" stroke="#b03a1e"/>
+<text x="567" y="300" font-size="13" font-weight="bold">西海岸：G-funk 再演</text>
+<text x="567" y="324" font-size="11.5">サンプルでなく生ベース＋</text>
+<text x="567" y="344" font-size="11.5">Moogでファンクを再構築</text>
+<text x="567" y="364" font-size="11.5">（Wolfe）。Rick James曲も</text>
+<text x="567" y="384" font-size="11.5">「弾き直した」（DJ Quik）。</text>
+<text x="567" y="404" font-size="11.5">Zappの演奏は『California</text>
+</g>
+<g>
+<rect x="730" y="110" width="160" height="180" fill="#faf7f1" stroke="#c9a227"/>
+<text x="742" y="134" font-size="13" font-weight="bold">トラップの808ベース</text>
+<text x="742" y="158" font-size="11.5">キックとベースが融合し、</text>
+<text x="742" y="178" font-size="11.5">808がベースラインを担う</text>
+<text x="742" y="198" font-size="11.5">（Deruty論文）。</text>
+<text x="742" y="224" font-size="11.5">Storchは逆に「曲のキーを</text>
+<text x="742" y="244" font-size="11.5">808に合わせる」。使える</text>
+<text x="742" y="264" font-size="11.5">ピッチ域の制約が理由。</text>
+</g>
+<text x="567" y="420" font-size="11.5">Love』でサンプリングでなく生演奏だった。</text>
+<text x="20" y="472" font-size="11" fill="#555">根拠：ron_zeinerhenriksen-bassdrum_論文.txt／kou_roland-tr808story_公式.txt／kou_roland-808ep01_公式.txt／kou_roland-808ep02_公式.txt／mat_musicradar-samplingtricks_まとめ.txt／mat_kenyon-lowpass_まとめ.txt／hon_wolfe-dubcnn_本人.txt／hon_quik-npr_本人.txt／hon_zapp-rapstation_本人.txt／ron_deruty-808constraints_論文.txt</text>
+</svg>
+<p class='figcap'>図解：系譜タイムライン（ファンクの生ベース→808→マイアミベース→東海岸フィルターベース／西海岸G-funk再演→トラップ808）｜根拠：ron_zeinerhenriksen-bassdrum_論文.txt／kou_roland-808ep01_公式.txt／kou_roland-808ep02_公式.txt／mat_musicradar-samplingtricks_まとめ.txt／mat_kenyon-lowpass_まとめ.txt／hon_wolfe-dubcnn_本人.txt／hon_quik-npr_本人.txt／hon_zapp-rapstation_本人.txt／ron_deruty-808constraints_論文.txt</p></div>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="600" viewBox="0 0 920 600" font-family="sans-serif">
+<rect width="920" height="600" fill="#ffffff"/>
+<text x="20" y="32" font-size="19" font-weight="bold" fill="#1c1a17">取り入れ方フロー：音源選択→チューニング→棲み分け→モノラル確認→出し入れの判断</text>
+<g>
+<rect x="60" y="56" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="84" font-size="14" font-weight="bold" fill="#7a2d16">STEP 1 音源を選ぶ</text>
+<text x="76" y="106" font-size="12">サンプル／シンセ（Moog等）／生ベース／808。</text>
+<text x="76" y="124" font-size="12">素材ごとに「できる役割」が違う。</text>
+<text x="500" y="88" font-size="12">Wolfe：曲ごとにMoogと生ベースを使い分け。</text>
+<text x="500" y="108" font-size="12">S900/S950のサイン波は初期の定番音源。</text>
+</g>
+<path d="M270,132 L270,152" stroke="#b03a1e" stroke-width="3"/><path d="M262,146 L270,158 L278,146" fill="#b03a1e"/>
+<g>
+<rect x="60" y="160" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="188" font-size="14" font-weight="bold" fill="#7a2d16">STEP 2 キーを合わせる</text>
+<text x="76" y="210" font-size="12">808を曲のキーに合わせるのが原則。</text>
+<text x="76" y="228" font-size="12">ただし808の音色が壊れる域では逆もありうる。</text>
+<text x="500" y="192" font-size="12">Storch：808以外の全トラックを移調して</text>
+<text x="500" y="212" font-size="12">曲を808に合わせる（Deruty論文が検証）。</text>
+<text x="500" y="232" font-size="12">Hyper-Music勢は調性をD／E♭に寄せる。</text>
+</g>
+<path d="M270,236 L270,256" stroke="#b03a1e" stroke-width="3"/><path d="M262,250 L270,262 L278,250" fill="#b03a1e"/>
+<g>
+<rect x="60" y="264" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="292" font-size="14" font-weight="bold" fill="#7a2d16">STEP 3 キックと棲み分ける</text>
+<text x="76" y="314" font-size="12">先に聞かせる方を決め、重なりは沈める。</text>
+<text x="76" y="332" font-size="12">同時に低域を支配するのは1要素だけ。</text>
+<text x="500" y="296" font-size="12">Yang Tan：トランジェントを削る／サイドチェイン。</text>
+<text x="500" y="316" font-size="12">Matt Sim：控えめなサイドチェインが標準手順。</text>
+<text x="500" y="336" font-size="12">Metro Boomin（観察）：カット設定で重なり自体を消す。</text>
+</g>
+<path d="M270,340 L270,360" stroke="#b03a1e" stroke-width="3"/><path d="M262,354 L270,366 L278,354" fill="#b03a1e"/>
+<g>
+<rect x="60" y="368" width="420" height="76" fill="#faf7f1" stroke="#c9a227"/>
+<text x="76" y="396" font-size="14" font-weight="bold" fill="#7a2d16">STEP 4 低域をモノラルで確認する</text>
+<text x="76" y="418" font-size="12">一定周波数以下をモノラル化し、再生環境での</text>
+<text x="76" y="436" font-size="12">色付き・位相の問題を避ける。</text>
+<text x="500" y="400" font-size="12">Ableton公式：UtilityのBass Mono、</text>
+<text x="500" y="420" font-size="12">カットオフは50〜500Hzで調整可能。</text>
+</g>
+<path d="M270,444 L270,464" stroke="#b03a1e" stroke-width="3"/><path d="M262,458 L270,470 L278,458" fill="#b03a1e"/>
+<g>
+<rect x="60" y="472" width="420" height="76" fill="#fdf6e3" stroke="#b03a1e"/>
+<text x="76" y="500" font-size="14" font-weight="bold" fill="#7a2d16">STEP 5 入れる／抜くを判断する</text>
+<text x="76" y="522" font-size="12">2つの808は同時に鳴らさず補い合う。</text>
+<text x="76" y="540" font-size="12">ベースラインは減らし、響きだけ残す選択もある。</text>
+<text x="500" y="504" font-size="12">Young Guru：2つの808は補完関係（本人）。</text>
+<text x="500" y="524" font-size="12">「ベースラインは多くしすぎず、rumbleは残す」。</text>
+<text x="500" y="544" font-size="12">ピッチは動かしすぎない（音量安定＞和声の複雑さ）。</text>
+</g>
+<text x="20" y="582" font-size="11" fill="#555">根拠：hon_wolfe-dubcnn_本人.txt／mat_musicradar-samplingtricks_まとめ.txt／ron_deruty-808constraints_論文.txt／hon_tan-sim-songchecks_本人.txt／ken_musco-metro808_観察.txt／kou_ableton-effectreference_公式.txt／hon_youngguru-sos_本人.txt</text>
+</svg>
+<p class='figcap'>図解：取り入れ方フロー（音源選択→チューニング→棲み分け→モノラル確認→出し入れの判断）｜根拠：hon_wolfe-dubcnn_本人.txt／mat_musicradar-samplingtricks_まとめ.txt／ron_deruty-808constraints_論文.txt／hon_tan-sim-songchecks_本人.txt／ken_musco-metro808_観察.txt／kou_ableton-effectreference_公式.txt／hon_youngguru-sos_本人.txt</p></div>
+<h3>Lv2 — 実務向け：音源選択、チューニング、棲み分け、出し入れの判断</h3>
+<h4>音源の選び方：素材ごとに「得意な役割」が違う</h4>
+<p>Dr. Dre『The Chronic』のベース実作者Colin Wolfeは、曲ごとに音源を使い分けていた。</p>
+<blockquote>
+&quot;for “Dre Day” and “Deeez Nuts” it was the Moog, while on “Let Me Ride” and “Nuthin’ But A G Thang” I had the Yamaha BB2000&quot;
+訳：『Dre Day』と『Deeez Nuts』ではMoogを使い、『Let Me Ride』と『Nuthin&#x27; But A G Thang』ではYamaha BB2000（エレキベース）を使った。
+（hon_wolfe-dubcnn_本人.txt 107行目付近）
+</blockquote>
+<p>同じWolfeが『Deep Cover』では、ジャズ・ベーシストRon Carterの演奏（A Tribe Called Questへの起用）を意識してフレットレスベースにトライトーン（三全音＝不安定な響きの音程）を入れたと語る。音源選択は「音色」だけでなく「どんなラインを弾けるか」まで含む判断だった。</p>
+<blockquote>
+&quot;They had Ron Carter on the bass and he was playing all those little Jazz lines, but they were funky as hell.&quot;
+訳：（A Tribe Called Questには）Ron Carterがベースを弾いていて、小さなジャズのラインを弾いていたが、それが猛烈にファンキーだった。
+（hon_wolfe-dubcnn_本人.txt 101行目付近）
+</blockquote>
+<blockquote>
+&quot;that’s when I came up with the tritone&quot;
+訳：そのときトライトーンを思いついた。
+（hon_wolfe-dubcnn_本人.txt 101行目付近）
+</blockquote>
+<p>東海岸のフィルターベースは、機材の癖と制約から生まれた。Public EnemyのHank Shockleeは、端子を半分挿すと高域が消えてベースだけが残る事故を技法に変えた（MusicRadarが本人のVillage Voice発言を引用）。</p>
+<blockquote>
+&quot;if you put the phono or quarter-inch jack halfway in, it filters the high frequency. Now I just got the bass part of the sample.&quot;
+訳：フォノ端子やクォーターインチ・ジャックを半分だけ挿すと、高域がフィルターされる。するとサンプルのベース部分だけが残った。
+（mat_musicradar-samplingtricks_まとめ.txt 177行目付近）
+</blockquote>
+<blockquote>
+&quot;early-&#x27;90s New York hip-hop was loaded with grimy, filtered basslines, thanks in part to a quirk of the E-MU SP-1200&quot;
+訳：90年代初頭のニューヨークのヒップホップは、汚くフィルターのかかったベースラインで満ちていた。その一因はE-MU SP-1200の癖にあった。
+（mat_musicradar-samplingtricks_まとめ.txt 174行目付近）
+</blockquote>
+<p>Ski Beatzの場合は動機がもっと率直で、「ベースが弾けなかったから」フィルターで代用した、と学術エッセイが伝えている。つまりフィルターベースは美学である前に、<strong>弾けない／持っていないへの工学的回答</strong>だった。</p>
+<blockquote>
+&quot;Skibeatz explains that part of what made him, along with several colleagues like Lord Finesse, use a low pass filter was the fact that he did not know how to play bass at the time.&quot;
+訳：Ski Beatzは、Lord Finesseら同僚とともにローパス・フィルターを使うようになった理由の一つは、当時ベースが弾けなかったことだったと説明している。
+（mat_kenyon-lowpass_まとめ.txt 144行目付近）
+</blockquote>
+<p>もう1つの定番音源が、Akai S900／S950の起動時サイン波（最も単純な波形の音）だった。</p>
+<blockquote>
+&quot;Akai&#x27;s early S900 and S950 samplers were famously prodigious synth bass monsters. Switching on either machine yielded a default sample of a simple sine wave bass, which became synonymous with early hip-hop&quot;
+訳：Akaiの初期のS900とS950サンプラーは、シンセベースの怪物として有名だった。どちらの電源を入れても、シンプルなサイン波ベースのデフォルト・サンプルが入っていて、それが初期ヒップホップと同義になった。
+（mat_musicradar-samplingtricks_まとめ.txt 189行目付近）
+</blockquote>
+<p>生ベースが起点になる作り方もある。Mike Elizondoは『The Real Slim Shady』が自分のベースラインから組み上がったと証言する。</p>
+<blockquote>
+&quot;I initially played a bass line on the song, and Dre, Tommy Coster Jr. and I built the track from there.&quot;
+訳：最初に私がその曲でベースラインを弾き、そこからDreとTommy Coster Jr.と私の3人でトラックを組み立てた。
+（hon_elizondo-songwriteruniverse_本人.txt 91行目付近）
+</blockquote>
+<h4>チューニング：808を曲に合わせるのが原則、ただし例外の理屈が論文で検証された</h4>
+<p>808は音程のある楽器なので、曲のキーと合っていないと和声が衝突する。実務の入口は「まず808のチューニング」という順序だ（Metro Boominのデモ観察記事）。</p>
+<blockquote>
+&quot;Start with tuning the 808. This must come first because every other low-end decision depends on it being in key.&quot;
+訳：まず808のチューニングから始める。これが最初でなければならない。低域の他のすべての判断は、808がキーに合っていることに依存するからだ。
+（ken_musco-metro808_観察.txt 50行目付近）
+</blockquote>
+<p>ところが、プロデューサーScott Storchは逆の手法を取ることで知られる。<strong>808以外の全トラックを移調して、曲のキーを808に合わせる</strong>。ISMIR 2024の論文（Deruty）はその理由を音響分析で検証し、要旨でこう結論づけた。</p>
+<blockquote>
+&quot;The primary constraint stems from the limited usable pitch range of the TR-808 bass drum if its characteristic sound is to be preserved.&quot;
+訳：（Storchの手法の）第一の制約は、TR-808バスドラムの特徴的な音を保とうとすれば、使用可能なピッチ域が限られることに由来する。
+（ron_deruty-808constraints_論文.txt 7行目付近）
+</blockquote>
+<p>808を無理に移調すると、音量が落ちたり音色の「居場所」（レジスター／フォルマント）がずれたりする。だから場合によっては曲全体を動かす方が被害が小さい。実務家の間では、808を使うときは調性そのものをDやE♭に寄せる例も報告されている。</p>
+<blockquote>
+&quot;In productions involving a TR-808 bass drum, HyperMusic’s producers often set the tonality to D or Eb to take full advantage of the bass drum’s character.&quot;
+訳：TR-808バスドラムを使う制作では、Hyper-Musicのプロデューサーたちはバスドラムのキャラクターを最大限に活かすため、曲の調性をDかE♭に設定することが多い。
+（ron_deruty-808constraints_論文.txt 438行目付近）
+</blockquote>
+<h4>棲み分け：時間軸と周波数軸の両方で「座席」を決める</h4>
+<p>現役ミキサーYang Tanは、キックとベースの関係を「周波数とトランジェント（音の立ち上がり）の関係」と定義し、最初に決めるべきは順番だと言う。</p>
+<blockquote>
+&quot;The key for both of them to shine is to decide which one should be heard first.&quot;
+訳：（キックとベース）両方を輝かせる鍵は、どちらを先に聞かせるかを決めることだ。
+（hon_tan-sim-songchecks_本人.txt 30行目付近）
+</blockquote>
+<blockquote>
+&quot;I want the kick&#x27;s attack, then follow that with the ‘boom’ of the 808.&quot;
+訳：私はキックのアタックを先に聞かせ、その後に808の『ブーム』を続けさせたい。
+（hon_tan-sim-songchecks_本人.txt 32行目付近）
+</blockquote>
+<p>重なる瞬間の処理は、808側の立ち上がりを削るか、サイドチェイン（キックが鳴る瞬間だけ相手を下げる処理）で沈める。</p>
+<blockquote>
+&quot;I&#x27;ll carve out the transient of the 808 that overlays with the kick, so whenever the kick plays, the 808 or bass dips just a little bit. It&#x27;s the same idea of using a sidechain.&quot;
+訳：キックと重なる808のトランジェントを削り、キックが鳴るたびに808やベースが少しだけ沈むようにする。サイドチェインと同じ発想だ。
+（hon_tan-sim-songchecks_本人.txt 34行目付近）
+</blockquote>
+<blockquote>
+&quot;Then I&#x27;ll set up a subtle sidechain between the kick and 808 that cleans up the low end and saves a lot of headroom for the mix. That&#x27;s my standard procedure&quot;
+訳：次にキックと808の間に控えめなサイドチェインを設定する。低域が片付き、ミックスのヘッドルームが大きく稼げる。それが私の標準手順だ。
+（hon_tan-sim-songchecks_本人.txt 43行目付近）
+</blockquote>
+<p>Metro BoominのFL Studioデモ（観察記事）では、処理ではなく音源段階の「カット設定」で重なり自体を消す方法が示された。原則は「同時に低域を支配するのは1要素だけ」だ。</p>
+<blockquote>
+&quot;Instead of stacking sounds and fixing them later, the approach ensures that only one low-frequency element dominates at any given moment.&quot;
+訳：音を重ねて後から直すのではなく、どの瞬間にも低域の要素は1つだけが支配するよう保証するアプローチだ。
+（ken_musco-metro808_観察.txt 29行目付近）
+</blockquote>
+<p>周波数軸では、Young Guruがサンプルを帯域ごとに分割して扱う方法を証言している。サンプル側のベースをどう残すかも、この分割の上で判断できる。</p>
+<blockquote>
+&quot;I may have bass, mid, and high, spread over three channels, so I can carve out what aspects of the sample I want to cut through in the track.&quot;
+訳：サンプルを低域・中域・高域に分けて3チャンネルに広げ、トラックの中で抜けてほしい要素を切り出せるようにすることもある。
+（hon_youngguru-sos_本人.txt 116行目付近）
+</blockquote>
+<h4>モノラル処理：低域は中央に寄せて再生互換を取る</h4>
+<p>Ableton公式マニュアルはUtilityのBass Monoをこう定義する。クラブ等の再生環境でモノラル化されても音が痩せないための処理だ。</p>
+<blockquote>
+&quot;The Bass Mono switch converts the low frequencies of the input signal to mono. This is useful for avoiding coloration of low frequencies when they are replayed in mono. You can use the Bass Mono Frequency slider to adjust the cutoff frequency between 50-500 Hz.&quot;
+訳：Bass Monoスイッチは入力信号の低域をモノラルに変換する。低域がモノラルで再生されたときの音の色付きを避けるのに役立つ。Bass Mono Frequencyスライダーでカットオフ周波数を50〜500Hzの間で調整できる。
+（kou_ableton-effectreference_公式.txt 1242行目付近）
+</blockquote>
+<h4>出し入れの判断：「鳴らさない」もベースの仕事</h4>
+<p>Young Guruは『Run This Town』の2つの808について、同時には鳴らさない設計だったと明かす。</p>
+<blockquote>
+&quot;There are two 808s, and they don&#x27;t play at the same time, they complement each other.&quot;
+訳：808は2つあるが、同時には鳴らない。互いに補い合っている。
+（hon_youngguru-sos_本人.txt 121行目付近）
+</blockquote>
+<p>同じ証言で、サンプルのベースラインは「減らすが、響きは残す」という中間の判断も語られている。</p>
+<blockquote>
+&quot;I did not want too much of the sample bass line, but I still wanted some of the rumble.&quot;
+訳：サンプルのベースラインは多くしすぎたくなかったが、ゴロゴロという響き（rumble）は少し残したかった。
+（hon_youngguru-sos_本人.txt 123行目付近）
+</blockquote>
+<p>なおYoung Guruは、808の個性は低域だけでなく高域にあるとも指摘する。低域だけを太らせる処理は、この「キャラクター」を消しかねない。</p>
+<blockquote>
+&quot;A lot of people miss the higher register of the 808, which actually gives it its character.&quot;
+訳：多くの人は808の高域を見落としているが、実はそこが808のキャラクターを作っている。
+（hon_youngguru-sos_本人.txt 121行目付近）
+</blockquote>
+<h3>Lv3 — 通説の修正と未決着点</h3>
+<h4>通説検証①「ベースはキックとユニゾンで鳴らす」→ 原文の裏付けなし。実像は「融合か、棲み分けか」の二択</h4>
+<p>「キックとベースはユニゾン（同じタイミングで一緒に鳴らす）のが原則」という言説を直接支持する一次資料は、今回の原文集合（22件）では見つからなかった。原文が示す実像はむしろ逆方向の2つだ。1つはトラップにおける<strong>融合</strong>：Deruty論文が引くRemi Kabaka Jr.の証言では、キックがベースを兼ねるようになり「2つが融合した」。もう1つは<strong>棲み分け</strong>：Yang Tan／Matt Simの本人証言とYoung Guruの「2つの808は同時に鳴らない」は、同時発音を避ける設計を標準としている。つまり一次資料の範囲では、「ユニゾン原則」ではなく「融合（1音で兼ねる）か、分離（同時に支配させない）か」が実際の選択肢だ。</p>
+<h4>通説検証②「低域は太ければ太いほど良い」→ 反証が複数。物差しは「太さ」でなく「重さ（heaviness）」と安定性</h4>
+<p>Burtonの修士論文は、低域の卓越を「低さと大きさ」では測れない概念として定義し直した。</p>
+<blockquote>
+&quot;I theorize sonic elements of bass prominence through the concept of heaviness—a multidimensional timbral definition that extends beyond mere prescriptions of lowness and loudness.&quot;
+訳：私はベースの卓越という音響的要素を『heaviness（重さ）』の概念で理論化する。それは単なる低さと大きさの規定を超えた、多面的な音色の定義である。
+（ron_burton-bassculture_論文.txt 123行目付近）
+</blockquote>
+<blockquote>
+&quot;Bass culture describes the shared affinity for excessive low frequency aesthetics.&quot;
+訳：ベース・カルチャーとは、過剰な低周波の美学への共有された親和性を指す。
+（ron_burton-bassculture_論文.txt 118行目付近）
+</blockquote>
+<p>Storchは808のピッチを動かしすぎない理由を、スピーカーの再現性から説明する。音ごとに音量が暴れるベースは、太くても成立しない。</p>
+<blockquote>
+&quot;for 808s [. . . ] I try to stay in the comfort zone of the speaker, so I don’t [...] have the volumes jumping out for different notes&quot;
+訳：808については、スピーカーの快適ゾーンの内に留まるようにしている。音ごとに音量が飛び出さないようにするためだ。
+（ron_deruty-808constraints_論文.txt 334行目付近）
+</blockquote>
+<blockquote>
+&quot;how loudness stability may take precedence over harmonic complexity&quot;
+訳：音量の安定性が、和声の複雑さに優先しうること。
+（ron_deruty-808constraints_論文.txt 339行目付近）
+</blockquote>
+<p>Deruty論文の総括は、現代の制作ではピッチ（音高そのもの）よりフォルマント（音色の位置）が優先される、という原則だ。</p>
+<blockquote>
+&quot;Pitch is subservient to spectral formants.&quot;
+訳：ピッチはスペクトルのフォルマントに従属する。
+（ron_deruty-808constraints_論文.txt 432行目付近）
+</blockquote>
+<p>「重ねれば太くなる」への反証もある（観察記事の水準ではあるが、Metro Boomin本人のデモに基づく）。</p>
+<blockquote>
+&quot;many producers over-layer bass elements. Adding more low-end sounds does not increase power. It reduces clarity.&quot;
+訳：多くのプロデューサーは低域の要素を重ねすぎる。低域の音を足しても力は増えない。明瞭さが減るだけだ。
+（ken_musco-metro808_観察.txt 34行目付近）
+</blockquote>
+<p>またDJ Quikは、身体に響く感覚＝808の低域だけ、という固定観念にも本人として異議を唱えている。</p>
+<blockquote>
+&quot;They think it&#x27;s the definitive sound. It wasn&#x27;t just that.&quot;
+訳：（今の作り手は808サンプルが）決定的な音だと思っている。だが、それだけじゃなかった。
+（hon_quik-fader_本人.txt 46行目付近）
+</blockquote>
+<blockquote>
+&quot;But you can make it sexual with a bassline, you can make it sexual with an SH-101&quot;
+訳：だがベースラインでも官能的にできる。SH-101でも官能的にできる。
+（hon_quik-fader_本人.txt 46行目付近）
+</blockquote>
+<p>判断基準として本人が言葉にしたものでは、DJ Quikの「どうグルーヴしたいか、どうバウンスしたいか」が最も直接的だ。</p>
+<blockquote>
+&quot;It&#x27;s really about how you want to groove, how you want to bounce, what you want to dance to.&quot;
+訳：結局は、どうグルーヴしたいか、どうバウンスしたいか、何に合わせて踊りたいか、だ。
+（hon_quik-fader_本人.txt 43行目付近）
+</blockquote>
+<blockquote>
+&quot;I try to get the biggest, loudest samples; the funkiest, heaviest drums; the brightest snares or claps&quot;
+訳：一番大きく太いサンプル、一番ファンキーで重いドラム、一番明るいスネアやクラップを集めるようにしている。
+（hon_quik-fader_本人.txt 43行目付近）
+</blockquote>
+<p>Yang Tanの物差しは「座席の決定」に集約される。</p>
+<blockquote>
+&quot;On the frequency spectrum, it&#x27;s always crucial to decide what frequency space the kick and bass sit. The low-end frequency space is tight, so we have to be careful with what goes into it.&quot;
+訳：周波数スペクトル上では、キックとベースがどの周波数空間に座るかを決めることが常に重要だ。低域の周波数空間は狭いので、そこに何を入れるか慎重でなければならない。
+（hon_tan-sim-songchecks_本人.txt 36行目付近）
+</blockquote>
+<h4>通説検証③ その他の修正点</h4>
+<ul>
+<li><strong>「808の歴史は『Planet Rock』（1982）から始まる」</strong>：Roland公式自身が修正している。公式は起点を大阪とCR-78（1978）に置く。</li>
+<blockquote>
+&quot;When people recount the history of the 808, it usually begins with “Planet Rock,” then spreads across the United States, eventually changing popular music forever. But it isn’t. The real story begins much earlier.&quot;
+訳：808の歴史はたいてい『Planet Rock』から語られ、アメリカ全土に広がってポピュラー音楽を永遠に変えた、とされる。しかし実際は違う。本当の物語はもっと早く始まる。
+（kou_roland-808ep01_公式.txt 28行目付近）
+</blockquote>
+<li><strong>「マイアミベースはチャート志向の派生形」</strong>：公式の記述は逆で、動機はベースそのものだった。</li>
+<blockquote>
+&quot;Producers weren’t chasing chart success—they were chasing bass.&quot;
+訳：（マイアミの）プロデューサーたちはチャートの成功を追っていたのではない。ベースを追っていたのだ。
+（kou_roland-808ep02_公式.txt 49行目付近）
+&quot;inspiring a wave of producers to push bass louder, deeper, and harder than ever before&quot;
+訳：ベースをこれまでになく大きく、深く、強く押し出すプロデューサーたちの波を生んだ。
+（kou_roland-808ep02_公式.txt 53行目付近）
+</blockquote>
+<li><strong>「『California Love』のRogerの声はサンプル」</strong>：Zapp側の本人が否定し、生演奏だったと証言する。</li>
+<blockquote>
+&quot;\&quot;California Love\&quot; was not sampled. That was chemistry. That was live action. There was no sampling at all.&quot;
+訳：『California Love』はサンプリングではない。あれはケミストリーだ。生演奏だった。サンプリングは一切なかった。
+（hon_zapp-rapstation_本人.txt 16行目付近）
+</blockquote>
+<li><strong>学術書『Low End Theory』とATCQの同名アルバムの混同</strong>：Jasenの学術書はヒップホップ中心の本ではなく、書評（Seibt）がその混同自体を指摘している。タイトルから内容を推測しないための注意として記録する。</li>
+<blockquote>
+&quot;although hip-hop plays a minor role in the last chapter&quot;
+訳：（Jasenの学術書では）ヒップホップは最終章で小さな役割を果たすにすぎない。
+（ron_seibt-jasenreview_論文.txt 45行目付近）
+&quot;And “A Tribe Called Quest” is not even listed in the index of the book.&quot;
+訳：そして『A Tribe Called Quest』はその本の索引にすら載っていない。
+（ron_seibt-jasenreview_論文.txt 50行目付近）
+</blockquote>
+<li><strong>バスドラムの役割の歴史的変化</strong>：Zeiner-Henriksenは、ロックではスネアがリズムの土台だったのに対し、ダンス音楽ではバスドラムがその役割を奪ったと分析する。「低域＝土台」は自明ではなく、ジャンルの歴史の中で起きた交代だ。</li>
+<blockquote>
+&quot;The bass drum, on the other hand, is elevated and emphasized and has seized the role in constituting the foundation.&quot;
+訳：一方バスドラムは格上げされ強調されるようになり、土台を構成する役割を奪い取った。
+（ron_zeinerhenriksen-bassdrum_論文.txt 65行目付近）
+</blockquote>
+</ul>
+<h4>未決着・未到達</h4>
+<ul>
+<li><strong>J Dillaのベースラインに関する本人証言</strong>：故人のため本人の記録が極めて少なく、今回の原文集合では取得できなかった（ドラム調査と同型の限界）。周辺証言での代替も今回は未実施</li>
+<li><strong>Dylan &#x27;3D&#x27; Dresdow のSOS証言</strong>（&quot;Boom Boom Pow&quot; の808処理）：掲載ページが HTTP 410、転載PDFもサーバ空応答で未到達</li>
+<li><strong>Werner他のDAFx-14論文</strong>（808バスドラム回路の通説誤解の検証）：ResearchGate／doczz が403、academia.edu は接続切断で未到達。808の音響的制約はDeruty論文で代替した</li>
+<li><strong>Bootsy Collins RBMA講演録の本文</strong>：講演テキスト原文は取得せず、RBMA制作記事（観察）での言及確認に留めた</li>
+<li><strong>書籍3冊</strong>（Jasen『Low End Theory』、Danielsen『Presence and Pleasure』、Schloss『Making Beats』）：有料のため本文未取得。Jasenは学術書評で間接確認、Danielsenは同著者のARP論文で代替</li>
+<li><strong>Mustard／Mike WiLL Made It／Lex Luger の本人一次資料</strong>：地図づくり段階で本人インタビューに届かず、未取得</li>
+<li><strong>「サイドチェインは必須」という言説</strong>：Matt Simは「標準手順」と語る一方、Metro Boominのデモではサイドチェインでなくカット設定が使われており、一次資料の範囲では「必須」ではなく「方法の一つ」が正確なところ。優劣を決める実測資料は未発見</li>
+</ul></details>
+<details class='card'><summary>原文一覧（22件）</summary><ul>
+<li><span class='tag'>本人</span>hon_elizondo-songwriteruniverse_本人.txt</li>
+<li><span class='tag'>本人</span>hon_peterock-hypetrak_本人.txt</li>
+<li><span class='tag'>本人</span>hon_quik-fader_本人.txt</li>
+<li><span class='tag'>本人</span>hon_quik-npr_本人.txt</li>
+<li><span class='tag'>本人</span>hon_tan-sim-songchecks_本人.txt</li>
+<li><span class='tag'>本人</span>hon_wolfe-dubcnn_本人.txt</li>
+<li><span class='tag'>本人</span>hon_youngguru-sos_本人.txt</li>
+<li><span class='tag'>本人</span>hon_zapp-rapstation_本人.txt</li>
+<li><span class='tag'>観察</span>ken_musco-metro808_観察.txt</li>
+<li><span class='tag'>観察</span>ken_okayplayer-bootsy_観察.txt</li>
+<li><span class='tag'>公式</span>kou_ableton-effectreference_公式.txt</li>
+<li><span class='tag'>公式</span>kou_roland-808ep01_公式.txt</li>
+<li><span class='tag'>公式</span>kou_roland-808ep02_公式.txt</li>
+<li><span class='tag'>公式</span>kou_roland-tr808story_公式.txt</li>
+<li><span class='tag'>まとめ</span>mat_ambrosia-wolfe_まとめ.txt</li>
+<li><span class='tag'>まとめ</span>mat_kenyon-lowpass_まとめ.txt</li>
+<li><span class='tag'>まとめ</span>mat_musicradar-samplingtricks_まとめ.txt</li>
+<li><span class='tag'>論文</span>ron_burton-bassculture_論文.txt</li>
+<li><span class='tag'>論文</span>ron_danielsen-nastygirl_論文.txt</li>
+<li><span class='tag'>論文</span>ron_deruty-808constraints_論文.txt</li>
+<li><span class='tag'>論文</span>ron_seibt-jasenreview_論文.txt</li>
+<li><span class='tag'>論文</span>ron_zeinerhenriksen-bassdrum_論文.txt</li>
+</ul></details></section>
 <section class='panel' data-slug='hiphop-drum-patterns' style='display:none'>
 <h2 style='margin:.2rem 0'>hiphopにおける、ドラムパターンと考え方 — 調査地図</h2>
-<div class='stats'><div class='stat'><b>6</b>トピック</div><div class='stat'><b>21</b>原文ファイル</div><div class='stat'><b>39</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>6</b>周回</div></div>
+<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>21</b>原文ファイル</div><div class='stat'><b>39</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>6</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き39件、全件照合OK）。G-funk固有の本人証言は薄く、Kajikawa書評＋Danielsen論文の東西海岸言及で補った範囲が限界 — digest の Lv3 に未決着として明記する。 新規検索（第2周のG-funk／Kajikawa検索）でも既出媒体への再着地が大半で、飽和にも近い。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 38</span> <span class='tag'>まとめ 7</span> <span class='tag'>論文 40</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
 <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
@@ -1626,9 +2440,9 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 </ul></details></section>
 <section class='panel' data-slug='hiphop-production-mix' style='display:none'>
 <h2 style='margin:.2rem 0'>hiphopにおける作成工程の主流と良いmixについて — 調査地図</h2>
-<div class='stats'><div class='stat'><b>6</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
+<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き45件、全件照合OK）。地図づくりの2系統が同じ媒体・人物へ高率で再着地しており、新規検索でも既出への再着地が大半と見込まれるため飽和にも近い。 論点6（学術）は AES 本文と学術書が届かず、公式・専門資料＋本人証言の範囲が限界 — digest の Lv3 に未決着として明記した。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 38</span> <span class='tag'>まとめ 7</span> <span class='tag'>論文 40</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
 <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
@@ -2413,8 +3227,8 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='kokeshi-shiroishi' style='display:none'>
 <h2 style='margin:.2rem 0'>調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）</h2>
-<div class='stats'><div class='stat'><b>6</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>30</b>抜き書き（照合済み）</div><div class='stat'><b>30</b>論点</div><div class='stat'><b>0</b>周回</div></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 38</span> <span class='tag'>まとめ 7</span> <span class='tag'>論文 40</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
+<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>30</b>抜き書き（照合済み）</div><div class='stat'><b>30</b>論点</div><div class='stat'><b>0</b>周回</div></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="sans-serif">
   <rect width="880" height="520" fill="#faf7f0"/>
@@ -2640,9 +3454,9 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='prompt-language-ja-en' style='display:none'>
 <h2 style='margin:.2rem 0'>日本語と英語のプロンプトでの精度について — 調査地図</h2>
-<div class='stats'><div class='stat'><b>6</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>40</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
+<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>40</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き40件、全件照合OK）。論点2・3・4・5は公式＋論文の複数原文で裏付けあり 論点1・6のうち「動画の日英差」「保持条件の言語別測定」は、2系統の検索と芋づる補完の両方で一次資料が見つからず、「見つからなかった」こと自体を結論として記録して停止する（一般論で埋めない） 新規検索でも既出の媒体・論文への再着地が大半で、飽和にも近い</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 38</span> <span class='tag'>まとめ 7</span> <span class='tag'>論文 40</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" font-family="sans-serif">
 <rect width="920" height="600" fill="#faf7f1"/>
@@ -3225,9 +4039,9 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='prompt-length-accuracy' style='display:none'>
 <h2 style='margin:.2rem 0'>動画や画像生成の際のプロンプト文字数と生成精度の関係性 — 調査地図</h2>
-<div class='stats'><div class='stat'><b>6</b>トピック</div><div class='stat'><b>23</b>原文ファイル</div><div class='stat'><b>46</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
+<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>23</b>原文ファイル</div><div class='stat'><b>46</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いたため停止する 論点4（通説の検証）は「実測が見つからなかった」こと自体を、2系統＋追加検索の記録とともに結論として記録した（未検証の通説） 論点6は Seedance 公式推奨（Volcengine）という直接の原文が取れたため、運用目安との整合を「言える範囲」で検証できた 残る未到達（Runway／Midjourney 公式ガイド、Seedance実測、矛盾単独の実測）は digest.md Lv3 に明記した</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 3</span> <span class='tag'>公式 38</span> <span class='tag'>まとめ 7</span> <span class='tag'>論文 40</span> <span class='tag'>本人 27</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="sans-serif">
 <rect width="920" height="500" fill="#faf7f1"/>
