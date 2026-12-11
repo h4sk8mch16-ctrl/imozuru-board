@@ -43,6 +43,7 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 <script src="./pwa.js" defer></script>
 </head><body><div class='layout'>
 <aside><div class='sb-head'><h1>IMOZURU BOARD</h1><button onclick='toggleSidebar(true)' aria-label='一覧を閉じる'>◀ 閉じる</button></div><div class='searchwrap'><input id='q' placeholder='トピック・論点を検索' oninput='filt(this.value)'><button id='q-clear' onclick='clearSearch()' aria-label='検索をクリア'>✕</button></div>
+<button class='topic' data-slug='connect-talent-community-hub' onclick="show('connect-talent-community-hub')">Connect Talent Community Hubについて。組織の理念、何をしているのか、参加のメリット、参加者の動機とその後 — 調査地図<small>原文 12件 / 抜き書き 40件 / 2周</small></button>
 <button class='topic' data-slug='dtm-eq' onclick="show('dtm-eq')">DTMにおけるEQの重要性と仕組みについて — 調査地図<small>原文 19件 / 抜き書き 45件 / 5周</small></button>
 <button class='topic' data-slug='hiphop-bassline' onclick="show('hiphop-bassline')">Hiphopにおけるベースラインの役割と楽曲への取り入れ方 — 調査地図<small>原文 22件 / 抜き書き 46件 / 3周</small></button>
 <button class='topic' data-slug='hiphop-drum-patterns' onclick="show('hiphop-drum-patterns')">hiphopにおける、ドラムパターンと考え方 — 調査地図<small>原文 21件 / 抜き書き 39件 / 6周</small></button>
@@ -51,11 +52,559 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 <button class='topic' data-slug='prompt-language-ja-en' onclick="show('prompt-language-ja-en')">日本語と英語のプロンプトでの精度について — 調査地図<small>原文 26件 / 抜き書き 40件 / 4周</small></button>
 <button class='topic' data-slug='prompt-length-accuracy' onclick="show('prompt-length-accuracy')">動画や画像生成の際のプロンプト文字数と生成精度の関係性 — 調査地図<small>原文 23件 / 抜き書き 46件 / 4周</small></button>
 <p class='muted' style='color:#a89f91'>原文は要約せず保存。抜き書きは全件機械照合済み。</p></aside><button id='sb-open' onclick='toggleSidebar(false)'>☰ 一覧を開く</button><main>
-<section class='panel' data-slug='dtm-eq' style='display:block'>
+<section class='panel' data-slug='connect-talent-community-hub' style='display:block'>
+<h2 style='margin:.2rem 0'>Connect Talent Community Hubについて。組織の理念、何をしているのか、参加のメリット、参加者の動機とその後 — 調査地図</h2>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>40</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>2</b>周回</div></div>
+<div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いたため停止する。 論点4・論点5は「原文が付かないこと自体」が検証結果である：ニーズ調査の原典は公開一次情報に存在せず（資料由来・未確認）、再入社・採用転換の実績数値も公開一次情報に公表がない。推測で埋めず、未確認・不存在として明記した。 追加検索でも既出の公式ページ・事例への再着地が大半で、飽和にも近い。</p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
+<h3>図解</h3><div class='grid'>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="sans-serif">
+<rect width="920" height="520" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#1c1a17">Hubの二重構造：参加者体験の層と、制度（タレントプール）の層</text>
+<text x="20" y="58" font-size="12" fill="#6b655c">公式の言葉では「『魅力的なコミュニティとしての拡大』と『タレントプールとしての充実』という2軸を同時に満たす設計」（No Company公式事例）</text>
+<!-- upper layer -->
+<g>
+<rect x="20" y="76" width="880" height="168" fill="#faf7f1" stroke="#c9a227" stroke-width="2"/>
+<text x="36" y="104" font-size="15" font-weight="bold" fill="#7a2d16">上層：参加者から見える層 ＝ 学び・交流の場（コミュニティとしての拡大）</text>
+<text x="36" y="132" font-size="12">・発想は「ファンクラブのようなコミュニティ」（創設リード三川氏、公式インタビュー）</text>
+<text x="36" y="154" font-size="12">・目指す姿は「ラウンジ」：いつでも立ち寄れ、テーブルごとにグループが自然に生まれる（同インタビュー）</text>
+<text x="36" y="176" font-size="12">・「運営が管理する場ではなく、集まった人が自分のために使える場」（No Company公式事例）</text>
+<text x="36" y="198" font-size="12">・参加者への理想は「自己実現の一つにしてもらえたら」（運営担当・川口氏、同事例）</text>
+<text x="36" y="220" font-size="12">・登録は無料。届くのはイベント案内・メルマガ等（公式サイトFAQ）</text>
+</g>
+<!-- lower layer -->
+<g>
+<rect x="20" y="262" width="880" height="168" fill="#f3efe7" stroke="#7a2d16" stroke-width="2"/>
+<text x="36" y="290" font-size="15" font-weight="bold" fill="#7a2d16">下層：会社側の仕組みの層 ＝ 将来の採用につなげる蓄積（タレントプールとしての充実）</text>
+<text x="36" y="318" font-size="12">・基盤はリクルート『Alumy』＝「タレントプール構築支援サービス」。入社に至らなかった候補者との</text>
+<text x="36" y="338" font-size="12">　「再マッチングの機会を創出するためのデータベース」（リクルート公式発表）</text>
+<text x="36" y="360" font-size="12">・登録者には求人情報や採用イベントの案内も届く（公式サイトFAQ）</text>
+<text x="36" y="382" font-size="12">・「転職を考えたときに、選択肢の上位に当社が入る可能性が高まる」ための設計（運営担当・結城氏）</text>
+<text x="36" y="404" font-size="12">・Alumyの費用構造は「カムバック採用が実現したタイミングで成果報酬」（リクルート公式発表）</text>
+</g>
+<text x="20" y="458" font-size="12" fill="#6b655c">2層は矛盾ではなく設計そのもの。「採用のためだけの場にはしたくない。けれど、いずれは採用にもつながってほしい」（No Company公式事例）</text>
+<text x="20" y="482" font-size="11" fill="#6b655c">根拠：kou_nocompany-case_公式.txt／kou_article1-sangawa_公式.txt／kou_recruit-alumy-prtimes_公式.txt／kou_talentcommunity-top_公式.txt</text>
+</svg>
+<p class='figcap'>図解：Hubの二重構造（参加者体験＝学び・交流の層と、制度＝タレントプールの層）｜根拠：kou_nocompany-case_公式.txt／kou_article1-sangawa_公式.txt／kou_recruit-alumy-prtimes_公式.txt／kou_talentcommunity-top_公式.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="sans-serif">
+<rect width="920" height="560" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#1c1a17">参加の入口と流れ：4つの入口 → 登録 → 活動 → 継続接点 → その先</text>
+<!-- entrances -->
+<g>
+<rect x="20" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="34" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口1 アルムナイ</text>
+<text x="34" y="104" font-size="12">コネクトの卒業生</text>
+<text x="34" y="124" font-size="12">（定年以外の離職者）</text>
+<text x="34" y="150" font-size="12">2024年3月に登録開始</text>
+</g>
+<g>
+<rect x="245" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="259" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口2 内定辞退者</text>
+<text x="259" y="104" font-size="12">新卒／キャリア採用で</text>
+<text x="259" y="124" font-size="12">内定を辞退した人</text>
+<text x="259" y="150" font-size="12">2024年6月に登録開始</text>
+</g>
+<g>
+<rect x="470" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="484" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口3 イベント参加者</text>
+<text x="484" y="104" font-size="12">会社説明会・インターン</text>
+<text x="484" y="124" font-size="12">シップ等の参加者</text>
+<text x="484" y="150" font-size="12">接点を持った人が対象</text>
+</g>
+<g>
+<rect x="695" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="709" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口4 学生</text>
+<text x="709" y="104" font-size="12">大学生・高専生・高校生</text>
+<text x="709" y="124" font-size="12">（産学連携の学習</text>
+<text x="709" y="144" font-size="12">プログラム参加者）</text>
+</g>
+<text x="450" y="200" font-size="16" fill="#7a2d16" text-anchor="middle">▼ 登録（無料） ▼</text>
+<!-- delivered -->
+<g>
+<rect x="20" y="216" width="880" height="96" fill="#f3efe7" stroke="#7a2d16"/>
+<text x="36" y="244" font-size="14" font-weight="bold" fill="#7a2d16">登録すると届くもの（継続接点の仕組み）</text>
+<text x="36" y="270" font-size="12">イベント・講演のお知らせ／求人情報・採用イベントの案内／アンケート／メールマガジン（公式サイトFAQ）</text>
+<text x="36" y="292" font-size="12">月1回の最新ニュース配信、希望者にはキャリア採用情報（公式インタビュー）</text>
+</g>
+<text x="450" y="338" font-size="16" fill="#7a2d16" text-anchor="middle">▼ 活動 ▼</text>
+<!-- activities -->
+<g>
+<rect x="20" y="354" width="280" height="96" fill="#faf7f1" stroke="#c9a227"/>
+<text x="34" y="380" font-size="13" font-weight="bold" fill="#7a2d16">CONNECT &amp; COLLEGE</text>
+<text x="34" y="402" font-size="12">Hubから生まれた学びの場の</text>
+<text x="34" y="422" font-size="12">シリーズ（講演・ワークショップ）</text>
+</g>
+<g>
+<rect x="320" y="354" width="280" height="96" fill="#faf7f1" stroke="#c9a227"/>
+<text x="334" y="380" font-size="13" font-weight="bold" fill="#7a2d16">アルムナイ系イベント</text>
+<text x="334" y="402" font-size="12">パーティ（約30名）／社員との</text>
+<text x="334" y="422" font-size="12">合同イベント（計31名）など</text>
+</g>
+<g>
+<rect x="620" y="354" width="280" height="96" fill="#faf7f1" stroke="#c9a227"/>
+<text x="634" y="380" font-size="13" font-weight="bold" fill="#7a2d16">学習プログラム</text>
+<text x="634" y="402" font-size="12">大学連携（立命館・早稲田・</text>
+<text x="634" y="422" font-size="12">神戸・奈良女子）など</text>
+</g>
+<text x="450" y="476" font-size="16" fill="#7a2d16" text-anchor="middle">▼ その先 ▼</text>
+<g>
+<rect x="20" y="490" width="880" height="52" fill="#ffffff" stroke="#b03a1e" stroke-dasharray="6 4"/>
+<text x="36" y="512" font-size="12">登録者：2025年3月時点で約150人 → 2026年8月時点で約400名超（公式）</text>
+<text x="36" y="532" font-size="12">再入社・協業は公式に「想定・期待」として語られるが、実現した件数などの実績数値は公開一次情報に公表なし（未確認）</text>
+</g>
+</svg>
+<p class='figcap'>図解：参加の入口と流れ（4つの入口→登録→届くもの→活動→継続接点と、その先の未確認部分）｜根拠：kou_pressrelease-2024_公式.txt／kou_talentcommunity-top_公式.txt／kou_article1-sangawa_公式.txt／kou_nocompany-case_公式.txt</p></div>
+<div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="sans-serif">
+<rect width="920" height="500" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#1c1a17">動機と満足度をめぐる数値：確認できたもの／できなかったもの</text>
+<!-- confirmed -->
+<g>
+<rect x="20" y="56" width="430" height="356" fill="#faf7f1" stroke="#c9a227" stroke-width="2"/>
+<text x="36" y="84" font-size="14" font-weight="bold" fill="#7a2d16">公開一次情報で確認できた数値</text>
+<text x="36" y="114" font-size="12" font-weight="bold">越境学習イベントのアンケート（No Company公式事例）</text>
+<text x="36" y="136" font-size="12">・総合満足度：平均9.1／10.0</text>
+<text x="36" y="158" font-size="12">・NPS（推奨度）：75.1ポイント</text>
+<text x="36" y="180" font-size="12">・「新しい視点や気付き」を得られた：100%</text>
+<text x="36" y="202" font-size="12">・「つながり」を感じられた：93.8%</text>
+<text x="36" y="232" font-size="12" font-weight="bold">アルムナイ×社員合同イベント（公式報道）</text>
+<text x="36" y="254" font-size="12">・参加者の90％以上が「大変満足」</text>
+<text x="36" y="274" font-size="12">　もしくは「やや満足」</text>
+<text x="36" y="304" font-size="12" font-weight="bold">登録の動き（公式）</text>
+<text x="36" y="326" font-size="12">・新卒内定辞退者は対象の約半数が登録</text>
+<text x="36" y="348" font-size="12">・登録者 約150人（2025年3月時点）</text>
+<text x="36" y="370" font-size="12">・登録者 約400名超（2026年8月時点）</text>
+<text x="36" y="396" font-size="11" fill="#6b655c">※いずれも主催・運営側の発表。独立調査ではない</text>
+</g>
+<!-- unconfirmed -->
+<g>
+<rect x="470" y="56" width="430" height="356" fill="#ffffff" stroke="#b03a1e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="486" y="84" font-size="14" font-weight="bold" fill="#b03a1e">公開一次情報で確認できなかったもの</text>
+<text x="486" y="114" font-size="12" font-weight="bold">ニーズ調査の数値（先方資料由来）</text>
+<text x="486" y="136" font-size="12">・期待のトップ「刺激やワクワク」17.3%</text>
+<text x="486" y="158" font-size="12">・参加しにくい理由「気後れ」17.3%</text>
+<text x="486" y="180" font-size="12">・「ひとり参加歓迎が分かる」41.0%</text>
+<text x="486" y="206" font-size="12">→ 公開された公式発表・公式サイト・事例を</text>
+<text x="486" y="226" font-size="12">　検索しても原典が見つからなかった。</text>
+<text x="486" y="246" font-size="12">　「資料由来・未確認」として扱う</text>
+<text x="486" y="276" font-size="12" font-weight="bold">参加後の実績数値</text>
+<text x="486" y="298" font-size="12">・Hub経由の再入社・採用転換の件数</text>
+<text x="486" y="320" font-size="12">→ 公表そのものが公開一次情報にない。</text>
+<text x="486" y="340" font-size="12">　推測で埋めず「ないこと自体」を結論とする</text>
+<text x="486" y="370" font-size="12" font-weight="bold">満足度の資料間の食い違い</text>
+<text x="486" y="392" font-size="12">・対象イベントが異なる数値が複数あり、</text>
+<text x="486" y="412" font-size="12">　単一の「満足度」として確定できない</text>
+</g>
+<text x="20" y="446" font-size="12" fill="#6b655c">動機について原文で言えるのは「関係を保ちたくて登録した」（参加者の声）、「転職するとしたらコネクトに」という運営側の観察まで。</text>
+<text x="20" y="470" font-size="11" fill="#6b655c">根拠：kou_nocompany-case_公式.txt／kou_alumni-event-osaka_公式.txt／kou_article1-sangawa_公式.txt／kou_talentcommunity-top_公式.txt</text>
+</svg>
+<p class='figcap'>図解：動機と満足度をめぐる数値の確認可否（確認できた数値と、資料由来・未確認の数値を分離）｜根拠：kou_nocompany-case_公式.txt／kou_alumni-event-osaka_公式.txt／kou_article1-sangawa_公式.txt／kou_talentcommunity-top_公式.txt</p></div>
+</div>
+<h3>論点ボード</h3><div class='grid'>
+<div class='card'><h3>1. 組織の理念：Hubが何のために存在するのか（公式の言葉）</h3>
+<blockquote>2024年3月より、過去一度接点を持った方と緩やかにつながり続けるタレントコミュニティ「Connect Talent Community Hub」を構築しました</blockquote>
+<p class='src'>出典: sources/kou_pressrelease-2024_公式.txt 162行目付近</p>
+<blockquote>求められたのは、「魅力的なコミュニティとしての拡大」と「タレントプールとしての充実」という2軸を同時に満たす設計でした</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 10行目付近</p>
+<blockquote>それらの活動を通じて当社に共感を持っていただいた方を集めた「ファンクラブのようなコミュニティ」をつくれないだろうか、という発想が「Connect Talent Community Hub」のスタートです</blockquote>
+<p class='src'>出典: sources/kou_article1-sangawa_公式.txt 55行目付近</p>
+<blockquote>「登録者にメリットがなければ、所属し続ける意味がありません。コミュニティを通じてパナソニック コネクトに好感を持っていただければ、その方が転職を考えたときに、選択肢の上位に当社が入る可能性が高まる。そのためにも、この場は魅力的であり続ける必要があります」</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 35行目付近</p>
+<blockquote>To transform encounters with people who have an interest in and affinity for Panasonic Connect into lasting relationships, we have established the “Connect Talent Community.” Through ongoing engagement with referral candidates, alumni, students, and current employees, we create opportunities to learn from one another and build connections both inside and outside the company. Through these activities, we are building a foundation that supports sustainable business growth.</blockquote>
+<p class='ja'>訳：パナソニック コネクトに関心や共感を持つ人々との出会いを持続的な関係へ変えるために、私たちは「Connect Talent Community」を設立しました。リファラル候補者、アルムナイ、学生、現役社員との継続的な関わりを通じて、互いに学び合い、社内外のつながりを築く機会を創出しています。こうした活動を通じて、持続的な事業成長を支える基盤を築いています。</p>
+<p class='src'>出典: sources/kou_sustainability-talent-portfolio_公式.txt 59行目付近</p>
+<blockquote>③ 応募・入社だけをゴールとせず、コミュニティを通じて将来の採用や協業まで関係をつなげる</blockquote>
+<p class='src'>出典: sources/kan_kouhoukaigi_観察.txt 22行目付近</p>
+</div>
+<div class='card'><h3>2. 何をしているのか：参加対象・活動の実態・登録者に届くもの</h3>
+<blockquote>接点を持っていただいた多くのみなさまと私たちとで、ゆるやかにつながり続けるコミュニティです</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 57行目付近</p>
+<blockquote>近年、各企業においてもアルムナイコミュニティの構築を注力しつつありますが、退職者以外に、内定ご辞退者、各種イベント参加者、大学生・高専生・高校生の方まで広げる取り組みは、先駆的なものとなります</blockquote>
+<p class='src'>出典: sources/kou_pressrelease-2024_公式.txt 165行目付近</p>
+<blockquote>さまざまな業界や職種の人々が集い、対話や交流を通じて新たな視点や気づきを得る開かれた学びの場です。人とのつながりをきっかけに、新たなチャレンジや一歩を踏み出す機会を生み出しています</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 84行目付近</p>
+<blockquote>パナソニック コネクトは、会社や組織の枠を越え、誰もが主体的に学び合い、つながることができる場づくりを推進しています。「CONNECT＆COLLEGE」は、社内外の多様な人々とのつながりを育むコミュニティ「Connect Talent Community Hub」から生まれた、開かれた学びの場を提供するシリーズです</blockquote>
+<p class='src'>出典: sources/kou_hrmos-connectcollege_公式.txt 15行目付近</p>
+<blockquote>アルムナイ向けや講演などのイベントのお知らせ、当社の求人情報や採用イベントの案内、アンケート、メールマガジン等の情報配信などとなります</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 150行目付近</p>
+<blockquote>イベント以外にも月1回、当社から最新ニュースを配信しています。希望者にはキャリア採用に関する情報もお知らせしています</blockquote>
+<p class='src'>出典: sources/kou_article1-sangawa_公式.txt 71行目付近</p>
+<blockquote>社員とアルムナイ計31名が参加し、イベントを通じて交流やキャリアに対する新しい視点について、両者で学びました</blockquote>
+<p class='src'>出典: sources/kou_alumni-event-osaka_公式.txt 158行目付近</p>
+<blockquote>卒業生同士や現役CONNECTer（パナソニック コネクト社員)とのネットワーキングを目的として、卒業生約30名を本社（東京都中央区銀座）にお招きしたアルムナイパーティを開催しました</blockquote>
+<p class='src'>出典: sources/kou_note-alumni_公式.txt 12行目付近</p>
+<blockquote>立命館大学大学院 テクノロジー・マネジメント研究科に所属する、大学院1年生5名に参加いただき、企業が抱える課題に取り組む、課題解決型企業実習を約4か月間という長期にわたって実施しました</blockquote>
+<p class='src'>出典: sources/kou_note-students_公式.txt 14行目付近</p>
+</div>
+<div class='card'><h3>3. 参加のメリット：公式の謳い文句と参加者の声（PR的コメント）</h3>
+<blockquote>夫の海外転勤に伴い退職したのですが、帰国後にまたコネクトと関わりを持ちたいと思いタレントコミュニティに登録しました。アルムナイイベントに参加して、アルムナイと交流し転職後の各自のキャリアを伺うことができ、とても有意義でした</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 124行目付近</p>
+<blockquote>一度内定を辞退しましたが、企業との関係を保ちたくてコミュニティに登録しました。コネクトの最新情報を得られ、未来のキャリアチャンスも見逃さないようにするため役立っています</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 127行目付近</p>
+<blockquote>学習プログラムに参加しました。最新の技術動向やスキルアップの機会に恵まれ、多くのプロフェッショナルに出会うことができました。個人的な成長を促進するための素晴らしいリソースです</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 130行目付近</p>
+<blockquote>「このコミュニティを、自己実現の一つにしてもらえたらいい。学びたいと思うなら学びに来ていただいて、つながりたいと思うならつながりに来ていただく。自分たちの良いように使っていただいて、その場を私たちが提供し続けているだけ、というのが理想的かなと思っています」</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 124行目付近</p>
+<blockquote>いいえ、登録は無料です</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 146行目付近</p>
+</div>
+<div class='card'><h3>4. 参加者の動機：数値の原典は確認できるか</h3>
+<blockquote>「転職するとしたらパナソニック コネクトに」と考えてくださる方や、就職先としては選んでいただけなかったけれど印象は良かったという方もいるようです</blockquote>
+<p class='src'>出典: sources/kou_article1-sangawa_公式.txt 75行目付近</p>
+<blockquote>2024年3月にアルムナイ、6月に新卒採用の内定辞退者の登録を始め、2025年3月時点で計約150人の登録者がいます</blockquote>
+<p class='src'>出典: sources/kou_article1-sangawa_公式.txt 74行目付近</p>
+<blockquote>新卒の内定辞退者は、参加資格がある方の約半数に登録していただきました</blockquote>
+<p class='src'>出典: sources/kou_article1-sangawa_公式.txt 75行目付近</p>
+<blockquote>「一度接点を持った企業からスカウトを受け取ることは好印象であり、逆にこういった機会がないと最後のコミュニケーションから時間が経ってしまった手前、採用選考に再応募することに心理的なハードルがある」</blockquote>
+<p class='src'>出典: sources/kou_recruit-alumy-prtimes_公式.txt 49行目付近</p>
+<blockquote>- 総合満足度：平均9.1／10.0</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 97行目付近</p>
+<blockquote>- NPS（友人や同僚への推奨度）：75.1ポイント（30以上で「優れている」とされる水準）</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 98行目付近</p>
+<blockquote>- 「新しい視点や気付き」を得られた：100%</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 99行目付近</p>
+<blockquote>- 学び合いに生きる「つながり」を感じられた：93.8%</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 100行目付近</p>
+<blockquote>ワークショップ後に実施した満足度アンケートでは参加者の90％以上が「大変満足」もしくは「やや満足」と大変好評でした</blockquote>
+<p class='src'>出典: sources/kou_alumni-event-osaka_公式.txt 164行目付近</p>
+</div>
+<div class='card'><h3>5. その後：再入社・採用転換の実績と、継続接点の仕組み</h3>
+<blockquote>今後はAlumyを通じてパナソニック コネクトとの接点や興味のある個人と緩やかにつながり続け、様々なライフステージにいる方に最適なタイミングで情報発信や働く機会等を提供したいと願っております</blockquote>
+<p class='src'>出典: sources/kou_pressrelease-2024_公式.txt 165行目付近</p>
+<blockquote>「採用候補者タレントプール」とは、新卒採用や中途採用における選考過程で、入社に至らなかったタレント（採用候補者）とのつながりをその場限りにせず、再マッチングの機会を創出するためのデータベース構築を支援する機能です</blockquote>
+<p class='src'>出典: sources/kou_recruit-alumy-prtimes_公式.txt 29行目付近</p>
+<blockquote>※ Alumyシステムの導入、利用には費用は発生しません。カムバック採用が実現したタイミングで成果報酬として決定フィーをいただきます</blockquote>
+<p class='src'>出典: sources/kou_recruit-alumy-prtimes_公式.txt 42行目付近</p>
+<blockquote>社員が転職しても、違う会社で成長したうえでここにまた戻ってきていただけるならうれしいですよね。たとえ転職されたとしても共に働いた仲間であることは生涯変わりませんので、また戻りたいと思っていただける魅力的な会社であり続けたいと思っています</blockquote>
+<p class='src'>出典: sources/kou_article1-sangawa_公式.txt 90行目付近</p>
+<blockquote>パナソニック コネクトが見据えているのは、登録者数の話ではありません（※コミュニティの登録者は、取り組みを始めた2025年度の約200名から、2026年8月時点で約400名を超えている）</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 126行目付近</p>
+<blockquote>「理想像を描きながら、きっとこれはいいだろうというところは、だいたいコンセンサスが取れています。ただ、どうなったらいい状態なのか、どこからどう攻めるべきなのか。そこはまだ各人に思いがあるところで、逆に言えば正解のない道です。KPIをどう設定するかは、実は課題感を持っています」（結城氏）</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 116行目付近</p>
+</div>
+<div class='card'><h3>6. 中核の総合：組織の理念、何をしているのか、参加のメリット、参加者の動機とその後（二重構造）</h3>
+<blockquote>学びたい人が学びに来られ、つながりたい人がつながりに来られる。そこで得たものを、社内外を問わず自分の次の一歩に活かしてもらえる。運営が管理する場ではなく、集まった人が自分のために使える場を目指していました</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 23行目付近</p>
+<blockquote>「一度接点を持った方とつながり続け、良いタイミングで一緒に働く仲間になっていただく。そうした思想のコミュニティ自体が、そもそも少ないんです。新しい取り組みだからこその難しさがありました」と川口氏はいいます</blockquote>
+<p class='src'>出典: sources/kou_nocompany-case_公式.txt 29行目付近</p>
+<blockquote>私たちはこの「Connect Talent Community Hub」を「ラウンジ」のような存在にしたいと考えています。いつでも立ち寄れるラウンジの中で、いくつかのテーブルにグループが自然に生まれ、いろんなビジネスのアイデアが出てくるというイメージです</blockquote>
+<p class='src'>出典: sources/kou_article1-sangawa_公式.txt 84行目付近</p>
+<blockquote>はい、こちらはパナソニックグループのアルムナイコミュニティとは別のグループです。アルムナイの方に関してはどちらにも参加することができます</blockquote>
+<p class='src'>出典: sources/kou_talentcommunity-top_公式.txt 148行目付近</p>
+<blockquote>なおパナソニックグループとして退職者を対象にハッカズーク社の「オフィシャル・アルムナイ・ドットコム」サービスも活用しております（上記コミュニティ窓口とは異なります）</blockquote>
+<p class='src'>出典: sources/kou_pressrelease-2024_公式.txt 182行目付近</p>
+</div>
+</div>
+<details class='card digest'><summary>詳細レポート Lv1〜Lv3 を開く</summary><p>原文12件（うち公式10件・観察1件・まとめ1件）に基づく解説。抜き書き40件は全件機械照合済み。引用はすべて原文ママで、英語引用の直下に日本語訳を付けた。抜き書きの一覧は report.html を参照。</p>
+<hr>
+<h3>Lv1 — 前提知識なし向け：辞めた人・辞退した人とも「つながり続ける」仕組み</h3>
+<p><strong>まず言葉だけ（前提知識ゼロで読むために）</strong>：この調査の対象は、パナソニック コネクト株式会社（家電のパナソニックとは別の、B2B＝企業向け事業の会社）が運営する <strong>Connect Talent Community Hub（コネクト・タレント・コミュニティ・ハブ）</strong> という仕組みだ。<strong>タレントコミュニティ</strong>とは、一度接点を持った人（元社員、採用で惜しくもご縁のなかった人、イベントに来た人、学生など）と、会社がゆるやかにつながり続けるための「場」のこと。<strong>アルムナイ</strong>とは「卒業生」の意味で、人事の世界では「定年以外の理由で会社を辞めた元社員」を指す。<strong>タレントプール</strong>とは、将来一緒に働くかもしれない人の情報を蓄えておく仕組みで、この Hub はそのプールを「名簿」ではなく「集まる場」として運営しているのが特徴だ。</p>
+<p>そもそも、なぜこんな仕組みが要るのか。公式発表は問題意識をこう書いている。</p>
+<blockquote>
+「これまでパナソニック コネクトにおいては退職や内定辞退等と共に企業と個人の関係性が失われていました」
+（kou_pressrelease-2024_公式.txt 165行目付近）
+</blockquote>
+<p>つまり、辞めたら終わり、内定を辞退したら終わり、だった関係を切らさないための仕組みである。公式発表の見出し文が定義そのものだ。</p>
+<blockquote>
+「2024年3月より、過去一度接点を持った方と緩やかにつながり続けるタレントコミュニティ「Connect Talent Community Hub」を構築しました」
+（kou_pressrelease-2024_公式.txt 162行目付近）
+</blockquote>
+<p>誰が入れるのか。公式サイトは対象をこう説明する。</p>
+<blockquote>
+「接点を持っていただいた多くのみなさまと私たちとで、ゆるやかにつながり続けるコミュニティです」
+（kou_talentcommunity-top_公式.txt 57行目付近）
+</blockquote>
+<p>具体的には、コネクトの卒業生（アルムナイ）、内定を辞退した人、イベント参加者、学習プログラムに参加した大学生・高専生・高校生の4種類。公式発表は、この広さ自体を売りにしている。</p>
+<blockquote>
+「退職者以外に、内定ご辞退者、各種イベント参加者、大学生・高専生・高校生の方まで広げる取り組みは、先駆的なものとなります」
+（kou_pressrelease-2024_公式.txt 165行目付近）
+</blockquote>
+<p>入ると何が起きるか。登録は無料で、案内が届くようになる。</p>
+<blockquote>
+「いいえ、登録は無料です」
+（kou_talentcommunity-top_公式.txt 146行目付近）
+</blockquote>
+<blockquote>
+「アルムナイ向けや講演などのイベントのお知らせ、当社の求人情報や採用イベントの案内、アンケート、メールマガジン等の情報配信などとなります」
+（kou_talentcommunity-top_公式.txt 150行目付近）
+</blockquote>
+<p>活動の中心はイベントだ。その代表格が CONNECT &amp; COLLEGE という学びのシリーズで、公式告知はこう位置づけている。</p>
+<blockquote>
+「「CONNECT＆COLLEGE」は、社内外の多様な人々とのつながりを育むコミュニティ「Connect Talent Community Hub」から生まれた、開かれた学びの場を提供するシリーズです」
+（kou_hrmos-connectcollege_公式.txt 15行目付近）
+</blockquote>
+<p>参加した人の声も公式サイトに載っている。ただし、これは会社が選んで載せているPR（宣伝）用のコメントで、独立した口コミではない、という前提で読む必要がある。</p>
+<blockquote>
+「夫の海外転勤に伴い退職したのですが、帰国後にまたコネクトと関わりを持ちたいと思いタレントコミュニティに登録しました。アルムナイイベントに参加して、アルムナイと交流し転職後の各自のキャリアを伺うことができ、とても有意義でした」
+（kou_talentcommunity-top_公式.txt 124行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="sans-serif">
+<rect width="920" height="560" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#1c1a17">参加の入口と流れ：4つの入口 → 登録 → 活動 → 継続接点 → その先</text>
+<!-- entrances -->
+<g>
+<rect x="20" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="34" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口1 アルムナイ</text>
+<text x="34" y="104" font-size="12">コネクトの卒業生</text>
+<text x="34" y="124" font-size="12">（定年以外の離職者）</text>
+<text x="34" y="150" font-size="12">2024年3月に登録開始</text>
+</g>
+<g>
+<rect x="245" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="259" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口2 内定辞退者</text>
+<text x="259" y="104" font-size="12">新卒／キャリア採用で</text>
+<text x="259" y="124" font-size="12">内定を辞退した人</text>
+<text x="259" y="150" font-size="12">2024年6月に登録開始</text>
+</g>
+<g>
+<rect x="470" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="484" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口3 イベント参加者</text>
+<text x="484" y="104" font-size="12">会社説明会・インターン</text>
+<text x="484" y="124" font-size="12">シップ等の参加者</text>
+<text x="484" y="150" font-size="12">接点を持った人が対象</text>
+</g>
+<g>
+<rect x="695" y="56" width="205" height="118" fill="#faf7f1" stroke="#c9a227"/>
+<text x="709" y="82" font-size="13" font-weight="bold" fill="#7a2d16">入口4 学生</text>
+<text x="709" y="104" font-size="12">大学生・高専生・高校生</text>
+<text x="709" y="124" font-size="12">（産学連携の学習</text>
+<text x="709" y="144" font-size="12">プログラム参加者）</text>
+</g>
+<text x="450" y="200" font-size="16" fill="#7a2d16" text-anchor="middle">▼ 登録（無料） ▼</text>
+<!-- delivered -->
+<g>
+<rect x="20" y="216" width="880" height="96" fill="#f3efe7" stroke="#7a2d16"/>
+<text x="36" y="244" font-size="14" font-weight="bold" fill="#7a2d16">登録すると届くもの（継続接点の仕組み）</text>
+<text x="36" y="270" font-size="12">イベント・講演のお知らせ／求人情報・採用イベントの案内／アンケート／メールマガジン（公式サイトFAQ）</text>
+<text x="36" y="292" font-size="12">月1回の最新ニュース配信、希望者にはキャリア採用情報（公式インタビュー）</text>
+</g>
+<text x="450" y="338" font-size="16" fill="#7a2d16" text-anchor="middle">▼ 活動 ▼</text>
+<!-- activities -->
+<g>
+<rect x="20" y="354" width="280" height="96" fill="#faf7f1" stroke="#c9a227"/>
+<text x="34" y="380" font-size="13" font-weight="bold" fill="#7a2d16">CONNECT &amp; COLLEGE</text>
+<text x="34" y="402" font-size="12">Hubから生まれた学びの場の</text>
+<text x="34" y="422" font-size="12">シリーズ（講演・ワークショップ）</text>
+</g>
+<g>
+<rect x="320" y="354" width="280" height="96" fill="#faf7f1" stroke="#c9a227"/>
+<text x="334" y="380" font-size="13" font-weight="bold" fill="#7a2d16">アルムナイ系イベント</text>
+<text x="334" y="402" font-size="12">パーティ（約30名）／社員との</text>
+<text x="334" y="422" font-size="12">合同イベント（計31名）など</text>
+</g>
+<g>
+<rect x="620" y="354" width="280" height="96" fill="#faf7f1" stroke="#c9a227"/>
+<text x="634" y="380" font-size="13" font-weight="bold" fill="#7a2d16">学習プログラム</text>
+<text x="634" y="402" font-size="12">大学連携（立命館・早稲田・</text>
+<text x="634" y="422" font-size="12">神戸・奈良女子）など</text>
+</g>
+<text x="450" y="476" font-size="16" fill="#7a2d16" text-anchor="middle">▼ その先 ▼</text>
+<g>
+<rect x="20" y="490" width="880" height="52" fill="#ffffff" stroke="#b03a1e" stroke-dasharray="6 4"/>
+<text x="36" y="512" font-size="12">登録者：2025年3月時点で約150人 → 2026年8月時点で約400名超（公式）</text>
+<text x="36" y="532" font-size="12">再入社・協業は公式に「想定・期待」として語られるが、実現した件数などの実績数値は公開一次情報に公表なし（未確認）</text>
+</g>
+</svg>
+<p class='figcap'>図解：参加の入口と流れ（4つの入口→登録→届くもの→活動→継続接点と、その先の未確認部分）｜根拠：kou_pressrelease-2024_公式.txt／kou_talentcommunity-top_公式.txt／kou_article1-sangawa_公式.txt／kou_nocompany-case_公式.txt</p></div>
+<p>なお大事な区別として、この Hub はパナソニックグループ全体のアルムナイコミュニティとは別物である。公式FAQが明言している。</p>
+<blockquote>
+「はい、こちらはパナソニックグループのアルムナイコミュニティとは別のグループです。アルムナイの方に関してはどちらにも参加することができます」
+（kou_talentcommunity-top_公式.txt 148行目付近）
+</blockquote>
+<hr>
+<h3>Lv2 — 近い分野を知る人向け：理念の二重構造と、動機・その後の実像</h3>
+<h4>理念は最初から二重構造として設計されている</h4>
+<p>Hub の理念は「交流の場」という一枚看板ではない。支援に入った No Company の公式事例は、依頼内容そのものをこう記録している。</p>
+<blockquote>
+「求められたのは、「魅力的なコミュニティとしての拡大」と「タレントプールとしての充実」という2軸を同時に満たす設計でした」
+（kou_nocompany-case_公式.txt 10行目付近）
+</blockquote>
+<p>参加者体験の層では、創設リードの三川智子氏は発想の原点をこう語る。</p>
+<blockquote>
+「それらの活動を通じて当社に共感を持っていただいた方を集めた「ファンクラブのようなコミュニティ」をつくれないだろうか、という発想が「Connect Talent Community Hub」のスタートです」
+（kou_article1-sangawa_公式.txt 55行目付近）
+</blockquote>
+<p>一方、制度の層では、基盤の Alumy が「タレントプール構築支援サービス」であり、その中核機能は再マッチングのデータベースだとリクルート自身が定義している。</p>
+<blockquote>
+「「採用候補者タレントプール」とは、新卒採用や中途採用における選考過程で、入社に至らなかったタレント（採用候補者）とのつながりをその場限りにせず、再マッチングの機会を創出するためのデータベース構築を支援する機能です」
+（kou_recruit-alumy-prtimes_公式.txt 29行目付近）
+</blockquote>
+<p>この2層を繋ぐ運営側の本音は、結城聡顕氏の言葉に集約される。</p>
+<blockquote>
+「「登録者にメリットがなければ、所属し続ける意味がありません。コミュニティを通じてパナソニック コネクトに好感を持っていただければ、その方が転職を考えたときに、選択肢の上位に当社が入る可能性が高まる。そのためにも、この場は魅力的であり続ける必要があります」」
+（kou_nocompany-case_公式.txt 35行目付近）
+</blockquote>
+<p>つまり「参加者にとって良い場であること」自体が、将来の採用のための投資として設計されている。英語のサステナビリティページも、結論部分では事業側の言葉で締めている。</p>
+<blockquote>
+&quot;Through these activities, we are building a foundation that supports sustainable business growth.&quot;
+訳：こうした活動を通じて、私たちは持続的な事業成長を支える基盤を築いています。
+（kou_sustainability-talent-portfolio_公式.txt 59行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family="sans-serif">
+<rect width="920" height="520" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#1c1a17">Hubの二重構造：参加者体験の層と、制度（タレントプール）の層</text>
+<text x="20" y="58" font-size="12" fill="#6b655c">公式の言葉では「『魅力的なコミュニティとしての拡大』と『タレントプールとしての充実』という2軸を同時に満たす設計」（No Company公式事例）</text>
+<!-- upper layer -->
+<g>
+<rect x="20" y="76" width="880" height="168" fill="#faf7f1" stroke="#c9a227" stroke-width="2"/>
+<text x="36" y="104" font-size="15" font-weight="bold" fill="#7a2d16">上層：参加者から見える層 ＝ 学び・交流の場（コミュニティとしての拡大）</text>
+<text x="36" y="132" font-size="12">・発想は「ファンクラブのようなコミュニティ」（創設リード三川氏、公式インタビュー）</text>
+<text x="36" y="154" font-size="12">・目指す姿は「ラウンジ」：いつでも立ち寄れ、テーブルごとにグループが自然に生まれる（同インタビュー）</text>
+<text x="36" y="176" font-size="12">・「運営が管理する場ではなく、集まった人が自分のために使える場」（No Company公式事例）</text>
+<text x="36" y="198" font-size="12">・参加者への理想は「自己実現の一つにしてもらえたら」（運営担当・川口氏、同事例）</text>
+<text x="36" y="220" font-size="12">・登録は無料。届くのはイベント案内・メルマガ等（公式サイトFAQ）</text>
+</g>
+<!-- lower layer -->
+<g>
+<rect x="20" y="262" width="880" height="168" fill="#f3efe7" stroke="#7a2d16" stroke-width="2"/>
+<text x="36" y="290" font-size="15" font-weight="bold" fill="#7a2d16">下層：会社側の仕組みの層 ＝ 将来の採用につなげる蓄積（タレントプールとしての充実）</text>
+<text x="36" y="318" font-size="12">・基盤はリクルート『Alumy』＝「タレントプール構築支援サービス」。入社に至らなかった候補者との</text>
+<text x="36" y="338" font-size="12">　「再マッチングの機会を創出するためのデータベース」（リクルート公式発表）</text>
+<text x="36" y="360" font-size="12">・登録者には求人情報や採用イベントの案内も届く（公式サイトFAQ）</text>
+<text x="36" y="382" font-size="12">・「転職を考えたときに、選択肢の上位に当社が入る可能性が高まる」ための設計（運営担当・結城氏）</text>
+<text x="36" y="404" font-size="12">・Alumyの費用構造は「カムバック採用が実現したタイミングで成果報酬」（リクルート公式発表）</text>
+</g>
+<text x="20" y="458" font-size="12" fill="#6b655c">2層は矛盾ではなく設計そのもの。「採用のためだけの場にはしたくない。けれど、いずれは採用にもつながってほしい」（No Company公式事例）</text>
+<text x="20" y="482" font-size="11" fill="#6b655c">根拠：kou_nocompany-case_公式.txt／kou_article1-sangawa_公式.txt／kou_recruit-alumy-prtimes_公式.txt／kou_talentcommunity-top_公式.txt</text>
+</svg>
+<p class='figcap'>図解：Hubの二重構造（参加者体験＝学び・交流の層と、制度＝タレントプールの層）｜根拠：kou_nocompany-case_公式.txt／kou_article1-sangawa_公式.txt／kou_recruit-alumy-prtimes_公式.txt／kou_talentcommunity-top_公式.txt</p></div>
+<h4>参加者の動機：原文で言える範囲は意外に狭い</h4>
+<p>参加者がなぜ登録するのか。一次資料で直接確認できるのは、公式サイト掲載の声（PR的コメント）と、運営側の観察だけである。内定辞退者については、三川氏がこう観察している。</p>
+<blockquote>
+「新卒の内定辞退者は、参加資格がある方の約半数に登録していただきました」
+（kou_article1-sangawa_公式.txt 75行目付近）
+</blockquote>
+<blockquote>
+「「転職するとしたらパナソニック コネクトに」と考えてくださる方や、就職先としては選んでいただけなかったけれど印象は良かったという方もいるようです」
+（kou_article1-sangawa_公式.txt 75行目付近）
+</blockquote>
+<p>動機の裏側（参加への心理的ハードル）については、Alumy の開発背景としてリクルートが引く「個人の声」が、最も近い一次情報である。ただしこれは Hub 参加者への調査ではなく、Alumy というサービス一般の開発経緯の声である点に注意が要る。</p>
+<blockquote>
+「「一度接点を持った企業からスカウトを受け取ることは好印象であり、逆にこういった機会がないと最後のコミュニケーションから時間が経ってしまった手前、採用選考に再応募することに心理的なハードルがある」」
+（kou_recruit-alumy-prtimes_公式.txt 49行目付近）
+</blockquote>
+<p>満足度については、対象イベントを特定できる数値が2系統ある。No Company 事例の越境学習イベントでは、</p>
+<blockquote>
+「- 総合満足度：平均9.1／10.0」
+（kou_nocompany-case_公式.txt 97行目付近）
+</blockquote>
+<blockquote>
+「- 「新しい視点や気付き」を得られた：100%」
+（kou_nocompany-case_公式.txt 99行目付近）
+</blockquote>
+<p>公式報道のアルムナイ×社員合同イベント（2024年9月、大阪）では、</p>
+<blockquote>
+「ワークショップ後に実施した満足度アンケートでは参加者の90％以上が「大変満足」もしくは「やや満足」と大変好評でした」
+（kou_alumni-event-osaka_公式.txt 164行目付近）
+</blockquote>
+<p>いずれも主催・運営側の発表であり、独立した調査ではない。</p>
+<h4>その後：仕組みは原文で追えるが、実績数値は公表されていない</h4>
+<p>登録のその先について、公式発表は意図をこう述べるに留まる。</p>
+<blockquote>
+「今後はAlumyを通じてパナソニック コネクトとの接点や興味のある個人と緩やかにつながり続け、様々なライフステージにいる方に最適なタイミングで情報発信や働く機会等を提供したいと願っております」
+（kou_pressrelease-2024_公式.txt 165行目付近）
+</blockquote>
+<p>仕組み面では、Alumy の料金構造が「その後」の設計を物語っている。</p>
+<blockquote>
+「※ Alumyシステムの導入、利用には費用は発生しません。カムバック採用が実現したタイミングで成果報酬として決定フィーをいただきます」
+（kou_recruit-alumy-prtimes_公式.txt 42行目付近）
+</blockquote>
+<p>登録者数の推移は公表されている。</p>
+<blockquote>
+「パナソニック コネクトが見据えているのは、登録者数の話ではありません（※コミュニティの登録者は、取り組みを始めた2025年度の約200名から、2026年8月時点で約400名を超えている）」
+（kou_nocompany-case_公式.txt 126行目付近）
+</blockquote>
+<p>しかし、Hub を通じて実際に再入社した人数や採用に転換した件数は、今回たどった公開一次情報のどこにも公表がなかった。運営側自身も、成果の測り方を課題として公言している。</p>
+<blockquote>
+「「理想像を描きながら、きっとこれはいいだろうというところは、だいたいコンセンサスが取れています。ただ、どうなったらいい状態なのか、どこからどう攻めるべきなのか。そこはまだ各人に思いがあるところで、逆に言えば正解のない道です。KPIをどう設定するかは、実は課題感を持っています」（結城氏）」
+（kou_nocompany-case_公式.txt 116行目付近）
+</blockquote>
+<div class='fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="sans-serif">
+<rect width="920" height="500" fill="#ffffff"/>
+<text x="20" y="34" font-size="19" font-weight="bold" fill="#1c1a17">動機と満足度をめぐる数値：確認できたもの／できなかったもの</text>
+<!-- confirmed -->
+<g>
+<rect x="20" y="56" width="430" height="356" fill="#faf7f1" stroke="#c9a227" stroke-width="2"/>
+<text x="36" y="84" font-size="14" font-weight="bold" fill="#7a2d16">公開一次情報で確認できた数値</text>
+<text x="36" y="114" font-size="12" font-weight="bold">越境学習イベントのアンケート（No Company公式事例）</text>
+<text x="36" y="136" font-size="12">・総合満足度：平均9.1／10.0</text>
+<text x="36" y="158" font-size="12">・NPS（推奨度）：75.1ポイント</text>
+<text x="36" y="180" font-size="12">・「新しい視点や気付き」を得られた：100%</text>
+<text x="36" y="202" font-size="12">・「つながり」を感じられた：93.8%</text>
+<text x="36" y="232" font-size="12" font-weight="bold">アルムナイ×社員合同イベント（公式報道）</text>
+<text x="36" y="254" font-size="12">・参加者の90％以上が「大変満足」</text>
+<text x="36" y="274" font-size="12">　もしくは「やや満足」</text>
+<text x="36" y="304" font-size="12" font-weight="bold">登録の動き（公式）</text>
+<text x="36" y="326" font-size="12">・新卒内定辞退者は対象の約半数が登録</text>
+<text x="36" y="348" font-size="12">・登録者 約150人（2025年3月時点）</text>
+<text x="36" y="370" font-size="12">・登録者 約400名超（2026年8月時点）</text>
+<text x="36" y="396" font-size="11" fill="#6b655c">※いずれも主催・運営側の発表。独立調査ではない</text>
+</g>
+<!-- unconfirmed -->
+<g>
+<rect x="470" y="56" width="430" height="356" fill="#ffffff" stroke="#b03a1e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="486" y="84" font-size="14" font-weight="bold" fill="#b03a1e">公開一次情報で確認できなかったもの</text>
+<text x="486" y="114" font-size="12" font-weight="bold">ニーズ調査の数値（先方資料由来）</text>
+<text x="486" y="136" font-size="12">・期待のトップ「刺激やワクワク」17.3%</text>
+<text x="486" y="158" font-size="12">・参加しにくい理由「気後れ」17.3%</text>
+<text x="486" y="180" font-size="12">・「ひとり参加歓迎が分かる」41.0%</text>
+<text x="486" y="206" font-size="12">→ 公開された公式発表・公式サイト・事例を</text>
+<text x="486" y="226" font-size="12">　検索しても原典が見つからなかった。</text>
+<text x="486" y="246" font-size="12">　「資料由来・未確認」として扱う</text>
+<text x="486" y="276" font-size="12" font-weight="bold">参加後の実績数値</text>
+<text x="486" y="298" font-size="12">・Hub経由の再入社・採用転換の件数</text>
+<text x="486" y="320" font-size="12">→ 公表そのものが公開一次情報にない。</text>
+<text x="486" y="340" font-size="12">　推測で埋めず「ないこと自体」を結論とする</text>
+<text x="486" y="370" font-size="12" font-weight="bold">満足度の資料間の食い違い</text>
+<text x="486" y="392" font-size="12">・対象イベントが異なる数値が複数あり、</text>
+<text x="486" y="412" font-size="12">　単一の「満足度」として確定できない</text>
+</g>
+<text x="20" y="446" font-size="12" fill="#6b655c">動機について原文で言えるのは「関係を保ちたくて登録した」（参加者の声）、「転職するとしたらコネクトに」という運営側の観察まで。</text>
+<text x="20" y="470" font-size="11" fill="#6b655c">根拠：kou_nocompany-case_公式.txt／kou_alumni-event-osaka_公式.txt／kou_article1-sangawa_公式.txt／kou_talentcommunity-top_公式.txt</text>
+</svg>
+<p class='figcap'>図解：動機と満足度をめぐる数値の確認可否（確認できた数値と、資料由来・未確認の数値を分離）｜根拠：kou_nocompany-case_公式.txt／kou_alumni-event-osaka_公式.txt／kou_article1-sangawa_公式.txt／kou_talentcommunity-top_公式.txt</p></div>
+<hr>
+<h3>Lv3 — 専門家向け：通説の修正・未決着点</h3>
+<h4>修正1：「ファンクラブ」という理念は、採用投資と不可分に設計されている</h4>
+<p>対外発信の主語は「学び合い・つながり」だが、一次資料を並べると、理念の原文は常に2層で書かれている。参加者体験の層（ファンクラブ／ラウンジ／自己実現）と、制度の層（タレントプール／再マッチングDB／転職時の選択肢の上位化）であり、後者は運営責任者の発言として No Company 公式事例に明記されている。「採用のためだけの場にはしたくない。けれど、会社として続けるなら、いずれは採用にもつながってほしい」が設計の出発点であり、Why を語る際はこの二重構造を落とさないことが正確さの条件になる。運営の理想像として川口実紗氏はこう語る。</p>
+<blockquote>
+「「このコミュニティを、自己実現の一つにしてもらえたらいい。学びたいと思うなら学びに来ていただいて、つながりたいと思うならつながりに来ていただく。自分たちの良いように使っていただいて、その場を私たちが提供し続けているだけ、というのが理想的かなと思っています」（川口氏）」
+（kou_nocompany-case_公式.txt 124行目付近）
+</blockquote>
+<p>同時に川口氏は、制度側の狙いも隠していない。</p>
+<blockquote>
+「「一度接点を持った方とつながり続け、良いタイミングで一緒に働く仲間になっていただく。そうした思想のコミュニティ自体が、そもそも少ないんです。新しい取り組みだからこその難しさがありました」と川口氏はいいます」
+（kou_nocompany-case_公式.txt 29行目付近）
+</blockquote>
+<h4>修正2：先方資料のニーズ調査数値は、公開一次情報で裏が取れない</h4>
+<p>先方資料（No Company作成の構成企画PDF）で使われていたニーズ調査の速報値——期待のトップ「刺激やワクワク」17.3%、参加しにくい理由「気後れ」17.3%、参加条件「ひとり参加歓迎が分かる」41.0% など——は、今回、公式発表・公式サイト・公式note・No Company公式事例・広報会議記事のいずれにも原典が見つからなかった。<strong>資料由来・未確認</strong>として扱うべき数値である。満足度についても、越境学習イベントの「平均9.1／10.0」「NPS 75.1」（No Company公式事例）と、大阪合同イベントの「90％以上が満足」（公式報道）では対象イベントが異なり、資料間で数字が食い違うという従来の整理は、今回の原文確認でも裏付けられた。単一の「Hubの満足度」として引用できる数値は存在しない。</p>
+<h4>未決着・未到達</h4>
+<ul>
+<li><strong>再入社・採用転換の実績数値</strong>：公開一次情報に公表なし。「その後」の成果は、登録者数の推移（約150人→約400名）と定性的な声までしか一次資料で追えない。</li>
+<li><strong>参加者動機の独立データ</strong>：公式掲載の「参加者の声」は編集されたPR的コメントであり、独立した参加者調査は公開されていない。動機の定量像は未確認のまま残る。</li>
+<li><strong>『広報会議』記事の後半</strong>：購読者限定で未到達。無料公開分（要点3点と結城氏発言の一部）のみ取得。</li>
+<li><strong>公式サステナビリティ日本語ページ</strong>：HTTP 403 で未到達。英語ページで代替した。</li>
+<li><strong>No Company事例の取得方法</strong>：fetch_source.py では本文が取れず（JS描画）、同一URLのテキスト抽出で代替した例外がある（log.md に記録）。</li>
+<li><strong>一般の人が直接登録できる範囲</strong>：公式サイトは「接点を持った方」を対象とする一方、CONNECT &amp; COLLEGE 等は接点のない人にも開かれており、入口の開き具合は一次情報の間でも表現が揺れている。確定扱いしない。</li>
+</ul></details>
+<details class='card'><summary>原文一覧（12件）</summary><ul>
+<li><span class='tag'>原文</span>kan_kouhoukaigi_観察.txt</li>
+<li><span class='tag'>公式</span>kou_alumni-event-osaka_公式.txt</li>
+<li><span class='tag'>公式</span>kou_article1-sangawa_公式.txt</li>
+<li><span class='tag'>公式</span>kou_hrmos-connectcollege_公式.txt</li>
+<li><span class='tag'>公式</span>kou_nocompany-case_公式.txt</li>
+<li><span class='tag'>公式</span>kou_note-alumni_公式.txt</li>
+<li><span class='tag'>公式</span>kou_note-students_公式.txt</li>
+<li><span class='tag'>公式</span>kou_pressrelease-2024_公式.txt</li>
+<li><span class='tag'>公式</span>kou_recruit-alumy-prtimes_公式.txt</li>
+<li><span class='tag'>公式</span>kou_sustainability-talent-portfolio_公式.txt</li>
+<li><span class='tag'>公式</span>kou_talentcommunity-top_公式.txt</li>
+<li><span class='tag'>まとめ</span>mat_ruckcareer-note_まとめ.txt</li>
+</ul></details></section>
+<section class='panel' data-slug='dtm-eq' style='display:none'>
 <h2 style='margin:.2rem 0'>DTMにおけるEQの重要性と仕組みについて — 調査地図</h2>
-<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>19</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>19</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き45件、全件照合OK）。論点5の「コンプとの前後」の原則論と、エンジニア本人証言は原文集合内で取れず、digest の Lv3 に未確認・未到達として明記した範囲が限界。 新規検索でも既出媒体への再着地が大半で、飽和にも近い。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="sans-serif">
 <rect width="920" height="430" fill="#ffffff"/>
@@ -747,9 +1296,9 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 </ul></details></section>
 <section class='panel' data-slug='hiphop-bassline' style='display:none'>
 <h2 style='margin:.2rem 0'>Hiphopにおけるベースラインの役割と楽曲への取り入れ方 — 調査地図</h2>
-<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>22</b>原文ファイル</div><div class='stat'><b>46</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>3</b>周回</div></div>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>22</b>原文ファイル</div><div class='stat'><b>46</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>3</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点すべてに原文の場所（抜き書き）が付いたため停止。論点5の「キックとユニゾン原則」は、原文集合内で裏付けが見つからなかったこと自体を結論として記録した（一般論で埋めていない） 未到達は log.md 第1周の FAIL 記録の通り（Dresdow証言、Werner論文、Bootsy講演録本文、書籍3冊、Dilla本人証言）。新規検索でも既出媒体への再着地が大半で、飽和にも近い</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="sans-serif">
 <rect width="920" height="500" fill="#ffffff"/>
@@ -1560,9 +2109,9 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 </ul></details></section>
 <section class='panel' data-slug='hiphop-drum-patterns' style='display:none'>
 <h2 style='margin:.2rem 0'>hiphopにおける、ドラムパターンと考え方 — 調査地図</h2>
-<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>21</b>原文ファイル</div><div class='stat'><b>39</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>6</b>周回</div></div>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>21</b>原文ファイル</div><div class='stat'><b>39</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>6</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き39件、全件照合OK）。G-funk固有の本人証言は薄く、Kajikawa書評＋Danielsen論文の東西海岸言及で補った範囲が限界 — digest の Lv3 に未決着として明記する。 新規検索（第2周のG-funk／Kajikawa検索）でも既出媒体への再着地が大半で、飽和にも近い。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
 <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
@@ -2440,9 +2989,9 @@ details.card summary{cursor:pointer;font-weight:700;color:#7a2d16}
 </ul></details></section>
 <section class='panel' data-slug='hiphop-production-mix' style='display:none'>
 <h2 style='margin:.2rem 0'>hiphopにおける作成工程の主流と良いmixについて — 調査地図</h2>
-<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>45</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>5</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き45件、全件照合OK）。地図づくりの2系統が同じ媒体・人物へ高率で再着地しており、新規検索でも既出への再着地が大半と見込まれるため飽和にも近い。 論点6（学術）は AES 本文と学術書が届かず、公式・専門資料＋本人証言の範囲が限界 — digest の Lv3 に未決着として明記した。</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
 <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#b03a1e"/></marker></defs>
@@ -3227,8 +3776,8 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='kokeshi-shiroishi' style='display:none'>
 <h2 style='margin:.2rem 0'>調査マップ：こけし・白石市・全日本こけしコンクール（年輪モチーフ制作の判断材料）</h2>
-<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>30</b>抜き書き（照合済み）</div><div class='stat'><b>30</b>論点</div><div class='stat'><b>0</b>周回</div></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>12</b>原文ファイル</div><div class='stat'><b>30</b>抜き書き（照合済み）</div><div class='stat'><b>30</b>論点</div><div class='stat'><b>0</b>周回</div></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="sans-serif">
   <rect width="880" height="520" fill="#faf7f0"/>
@@ -3454,9 +4003,9 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='prompt-language-ja-en' style='display:none'>
 <h2 style='margin:.2rem 0'>日本語と英語のプロンプトでの精度について — 調査地図</h2>
-<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>40</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>26</b>原文ファイル</div><div class='stat'><b>40</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いた（抜き書き40件、全件照合OK）。論点2・3・4・5は公式＋論文の複数原文で裏付けあり 論点1・6のうち「動画の日英差」「保持条件の言語別測定」は、2系統の検索と芋づる補完の両方で一次資料が見つからず、「見つからなかった」こと自体を結論として記録して停止する（一般論で埋めない） 新規検索でも既出の媒体・論文への再着地が大半で、飽和にも近い</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" font-family="sans-serif">
 <rect width="920" height="600" fill="#faf7f1"/>
@@ -4039,9 +4588,9 @@ Tidal: -14 LUFS</blockquote>
 </ul></details></section>
 <section class='panel' data-slug='prompt-length-accuracy' style='display:none'>
 <h2 style='margin:.2rem 0'>動画や画像生成の際のプロンプト文字数と生成精度の関係性 — 調査地図</h2>
-<div class='stats'><div class='stat'><b>7</b>トピック</div><div class='stat'><b>23</b>原文ファイル</div><div class='stat'><b>46</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
+<div class='stats'><div class='stat'><b>8</b>トピック</div><div class='stat'><b>23</b>原文ファイル</div><div class='stat'><b>46</b>抜き書き（照合済み）</div><div class='stat'><b>6</b>論点</div><div class='stat'><b>4</b>周回</div></div>
 <div class='card'><h3>終了理由</h3><p>全6論点に原文の場所が付いたため停止する 論点4（通説の検証）は「実測が見つからなかった」こと自体を、2系統＋追加検索の記録とともに結論として記録した（未検証の通説） 論点6は Seedance 公式推奨（Volcengine）という直接の原文が取れたため、運用目安との整合を「言える範囲」で検証できた 残る未到達（Runway／Midjourney 公式ガイド、Seedance実測、矛盾単独の実測）は digest.md Lv3 に明記した</p></div>
-<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>観察 5</span> <span class='tag'>公式 42</span> <span class='tag'>まとめ 10</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span> <span class='tag'>原文 12</span></p></div>
+<div class='card'><h3>原文の取得元（ラベル別）</h3><p><span class='tag'>原文 13</span> <span class='tag'>公式 52</span> <span class='tag'>まとめ 11</span> <span class='tag'>観察 5</span> <span class='tag'>論文 45</span> <span class='tag'>本人 35</span></p></div>
 <h3>図解</h3><div class='grid'>
 <div class='card fig'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="sans-serif">
 <rect width="920" height="500" fill="#faf7f1"/>
